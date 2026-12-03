@@ -1,26 +1,47 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:25:20+0000",
+  "time_stamp": "2026-12-03T08:07:52+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30420",
-        "N2": 20090310,
+        "N2": 20260707,
         "alteration_flag": " ",
-        "transmission_identification": "3135"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30420001",
-            "N2": 20090310,
+            "N2": 20260707,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 15,
             "N2": 0
           },
+          "TITLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "A method for the direct measurement of relative capture",
+                " rates in 232Th, 238U containing lattices"
+              ]
+            }
+          ],
+          "AUTHOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "R.Chawla"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "INSTITUTE": [
             {
               "pointer": "",
@@ -36,10 +57,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "J,ANE,4,135,197703",
+                "code": "J,ANE,4,135,1977",
                 "code_unit": [
                   {
-                    "unit": "J,ANE,4,135,197703",
+                    "unit": "J,ANE,4,135,1977",
                     "doi": "10.1016/0306-4549(77)90010-X",
                     "field": {
                       "reference_type": "J",
@@ -51,7 +72,7 @@
                         "issue": null,
                         "page": "135"
                       },
-                      "date": 197703
+                      "date": 1977
                     }
                   }
                 ],
@@ -64,10 +85,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "J,ANS,24,456,197611",
+                "code": "J,ANS,24,456,1976",
                 "code_unit": [
                   {
-                    "unit": "J,ANS,24,456,197611",
+                    "unit": "J,ANS,24,456,1976",
                     "doi": null,
                     "field": {
                       "reference_type": "J",
@@ -79,7 +100,7 @@
                         "issue": null,
                         "page": "456"
                       },
-                      "date": 197611
+                      "date": 1976
                     }
                   }
                 ],
@@ -87,27 +108,6 @@
               },
               "free_text": [
                 " short note."
-              ]
-            }
-          ],
-          "AUTHOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "R.Chawla"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "TITLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "A method for the direct measurement of relative capture",
-                "rates in Th-232, U-238 containing lattices."
               ]
             }
           ],
@@ -121,8 +121,7 @@
                 "institute": "3INDTRM"
               },
               "free_text": [
-                " Apsara reactor's thermal column at the",
-                "Bhabha Atomic Research Centre, Trombay."
+                " Apsara reactor"
               ]
             }
           ],
@@ -146,7 +145,7 @@
               "coded_information": null,
               "free_text": [
                 "Maxwellian neutron spectrum, with the cadmium ratio for",
-                "gold being measured to be larger than 10**4."
+                " gold being measured to be larger than 10**4."
               ]
             }
           ],
@@ -155,30 +154,11 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Thorium and uranium metal foils of the diameter,12.5 mm",
-                "and the thicknesses between 0.12 and 0.25 mm.",
-                ".Np-237,Am-243 used were of about 0.05 micro-Curie with",
-                "deposited diameters of 12.5mm, 0.5mm thick stainless",
-                "steel."
-              ]
-            }
-          ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Direct measurement of the neutron capture rate for",
-                "232Th relative to that for 238U, with simultaneous use",
-                "of Np-237 and 243Am as the long-lived and",
-                "alpha-emitting parents of Pa-233 and of Np-239,",
-                "respectively. See the decay chains,",
-                "                            Np-237(alpha-emitter)",
-                "                                  ' (downward)",
-                " Th232 + n --- Th-233 --(B-)-- 'Pa-233' --(B-)-- U-233",
-                " U-238 + n ---  U-239 --(B-)-- 'Np-239' --(B-)-- Pu-239",
-                "                                  ' (upward)",
-                "                                Am-243(alpha-emitter)"
+                "Thorium and uranium metal foils of 12.5 mm diameter,",
+                " and the thicknesses between 0.12 and 0.25 mm.",
+                "The 237Np, 243Am used were of about 0.05 micro-Curie",
+                " with deposited diameters of 12.5 mm, 0.5 mm thick",
+                " stainless steel."
               ]
             }
           ],
@@ -190,7 +170,28 @@
               ],
               "free_text": [
                 " 60 cc, coaxial Ge(Li) detector.",
-                ".Low geometry alpha counter."
+                "Low geometry alpha counter."
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Direct measurement of the neutron capture rate for",
+                " 232Th relative to that for 238U, with simultaneous use",
+                " of Np-237 and 243Am as the long-lived and",
+                " alpha-emitting parents of Pa-233 and of Np-239,",
+                " respectively. See the decay chains,",
+                "+-----------------------------------------------------+",
+                "                            Np-237(alpha-emitter)",
+                "                                  ' (downward)",
+                " Th232 + n --- Th-233 --(B-)-- 'Pa-233' --(B-)-- U-233",
+                " U-238 + n ---  U-239 --(B-)-- 'Np-239' --(B-)-- Pu-239",
+                "                                  ' (upward)",
+                "                                Am-243(alpha-emitter)",
+                "+-----------------------------------------------------+"
               ]
             }
           ],
@@ -318,7 +319,7 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "95-AM-243-G",
+                "nuclide": "95-AM-243",
                 "half-life": {
                   "value": 8000.0,
                   "unit": "YR"
@@ -338,25 +339,13 @@
               ]
             }
           ],
-          "PART-DET": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "DG"
-              ],
-              "free_text": [
-                " Decay gammas.  312 keV photopeak from Pa-233 and",
-                "278 keV photopeak from Np-239."
-              ]
-            }
-          ],
           "COMMENT": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Average corrected value of (1.182+-0.005) was obtained",
-                "for the ratio of the strength of alpha sources",
+                "Average corrected value of (1.182+/-0.005) was obtained",
+                " for the ratio of the strength of alpha sources",
                 "  (Np-237)/(Am-243)."
               ]
             }
@@ -369,11 +358,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "R.Chawla",
+                "reference": {
+                  "code": "J,ANE,4,135,1977",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ANE",
+                      "number": null,
+                      "volume": "4",
+                      "part": null,
+                      "issue": null,
+                      "page": "135"
+                    },
+                    "date": 1977
+                  }
+                }
               },
               "free_text": [
-                " Data from Annals of Nuclear Energy,4(1977)135."
+                " Table 1"
               ]
             },
             {
@@ -388,6 +391,55 @@
               },
               "free_text": [
                 " Approved by author, 78/03/28"
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-T",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Total uncertainty 0.9% propagated from:"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-SYS",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Systematic uncertainties 0.5% are due to:",
+                ". effects of uncertainties in decay constants 0.3%",
+                ". impurity corrections in alpha counting sources 0.2%",
+                ". relative self-absorption correction in gamma counting",
+                "  of foils 0.2%",
+                ". natural activity and fission Product effects in",
+                " gamma-counting 0.2%",
+                ". relative flux perturbation correction for foils 0.2%"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-S",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Statistical uncertainties 0.8% are due to:",
+                ". statistics of relative alpha-counting sources 0.4%",
+                ". statistics of relative gamma-counting of foils and",
+                "    sources 0.6%",
+                ". relative foil weights 0.3%"
               ]
             }
           ],
@@ -419,7 +471,18 @@
                 "history": "A"
               },
               "free_text": [
-                " SD:Updated to new date formats,lower case."
+                " SD: Updated to new date formats, lower case"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260707,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Revision in 002. DECAY-DATA:",
+                " 95-AM-243-G->95-AM-243 replaced in 001"
               ]
             }
           ],
@@ -439,9 +502,9 @@
         {
           "SUBENT": {
             "N1": "30420002",
-            "N2": 20090310,
+            "N2": 20260707,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 2,
@@ -451,7 +514,7 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "(90-TH-232(N,G)90-TH-233,,SIG,,MXW)/(92-U-235(N,G)92-U-236,,SIG,,MXW)",
+                "code": "(90-TH-232(N,G)90-TH-233,,SIG,,MXW)/(92-U-238(N,G)92-U-239,,SIG,,MXW)",
                 "code_unit": [
                   {
                     "unit": "90-TH-232(N,G)90-TH-233,,SIG,,MXW",
@@ -468,13 +531,13 @@
                     }
                   },
                   {
-                    "unit": "92-U-235(N,G)92-U-236,,SIG,,MXW",
+                    "unit": "92-U-238(N,G)92-U-239,,SIG,,MXW",
                     "field": {
-                      "reaction": "92-U-235(N,G)92-U-236",
-                      "target": "92-U-235",
+                      "reaction": "92-U-238(N,G)92-U-239",
+                      "target": "92-U-238",
                       "projectile": "N",
                       "process": "G",
-                      "product": "92-U-236",
+                      "product": "92-U-239",
                       "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": "MXW",
@@ -489,55 +552,16 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-T",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "date": 20260707,
+                "history": "U"
               },
               "free_text": [
-                " Total error is given."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "ERR-SYS",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                " Systematic",
-                "Source of error(%) is,",
-                " -systematic-             net systematic error = 0.5",
-                "1.effects of uncertainties in decay constants      0.3",
-                "2.impurity corrections in alpha counting(sources)  0.2",
-                "3.rel.Self-absorp. Correct'n in gamma counts(foils)0.2",
-                "4.nat.Activity+fiss.-Prod. Effects in g-counting   0.2",
-                "5.relative flux perturbation correct'n for foils   0.2"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                " Statistical error.",
-                "Source of error(%) is,",
-                " -statistical-           net statistical error = 0.8",
-                "1.statistics of relat. Alpha-counting(sources)     0.4",
-                "2.statistics of relat. Gamma-counting",
-                "                             (foils and sources)   0.6",
-                "3.relative foil weights                            0.3,",
-                " and total error is +-0.9%."
+                " VT. DATA: fixed floating number expression",
+                " restored."
               ]
             }
           ],

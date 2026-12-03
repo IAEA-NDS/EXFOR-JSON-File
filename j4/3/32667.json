@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:38:54+0000",
+  "time_stamp": "2026-12-03T08:08:17+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "32667",
-        "N2": 20180522,
+        "N2": 20260806,
         "alteration_flag": " ",
-        "transmission_identification": "3185"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "32667001",
-            "N2": 20180522,
+            "N2": 20260806,
             "alteration_flag": " ",
-            "transmission_identification": "3185"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 12,
+            "N1": 9,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Yields of short-lived  fission products in the",
-                " 235U(nth,f)"
+                "Yields of short-lived fission products in 235U(nth,f)"
               ]
             }
           ],
@@ -51,7 +50,7 @@
                 "3SARSAR"
               ],
               "free_text": [
-                " National Ctr Sci."
+                " National Center for Science and Technology"
               ]
             },
             {
@@ -105,17 +104,20 @@
                 "institute": "3CHFTHU"
               },
               "free_text": [
-                ""
+                " 500W THOR facility"
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "92-U-235",
+                "field_identifier": "ENR",
+                "value": 0.39
+              },
               "free_text": [
-                "The 39% enriched uranium was irradiated in the 500W",
-                " THOR facility in Taiwan"
+                ""
               ]
             }
           ],
@@ -131,52 +133,18 @@
               ]
             }
           ],
-          "INC-SOURCE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "incident_source": [
-                  "REAC"
-                ],
-                "reaction": null
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "INC-SPECT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Samples was irradiated"
-              ]
-            }
-          ],
-          "ANALYSIS": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Fission yields were obtained from measured photopeak",
-                "areas and fission rates"
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-T",
+                "heading": "DATA-ERR",
                 "minimum_value": null,
                 "maximum_value": null,
                 "correlation_property": null
               },
               "free_text": [
-                " The total uncertainty of CFY is counted as",
-                " the square  root of th sum of square of individual",
-                " error,ranging  from 9% to 37%."
+                " Square root of the sum of square of",
+                " individual error"
               ]
             }
           ],
@@ -199,6 +167,16 @@
               },
               "free_text": [
                 " On. AUTHOR corrected."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " On. Major revision in 002."
               ]
             }
           ],
@@ -234,25 +212,25 @@
         {
           "SUBENT": {
             "N1": "32667002",
-            "N2": 20060628,
+            "N2": 20260806,
             "alteration_flag": " ",
-            "transmission_identification": "3121"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "92-U-232(N,F)ELEM/MASS,CUM,FY,,MXW",
+                "code": "92-U-235(N,F)ELEM/MASS,CUM,FY,,MXW",
                 "code_unit": [
                   {
-                    "unit": "92-U-232(N,F)ELEM/MASS,CUM,FY,,MXW",
+                    "unit": "92-U-235(N,F)ELEM/MASS,CUM,FY,,MXW",
                     "field": {
-                      "reaction": "92-U-232(N,F)ELEM/MASS",
-                      "target": "92-U-232",
+                      "reaction": "92-U-235(N,F)ELEM/MASS",
+                      "target": "92-U-235",
                       "projectile": "N",
                       "process": "F",
                       "product": "ELEM/MASS",
@@ -278,11 +256,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.A.Hasan+",
+                "reference": {
+                  "code": "J,ANS,49,209,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ANS",
+                      "number": null,
+                      "volume": "49",
+                      "part": null,
+                      "issue": null,
+                      "page": "209"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                "Data taken from Table2"
+                " Table 2"
               ]
             }
           ],
@@ -488,6 +480,18 @@
               ]
             }
           ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " On. REACTION(SF1): 92-U-232 -> 92-U-235."
+              ]
+            }
+          ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
@@ -512,7 +516,7 @@
               "ELEMENT",
               "ISOMER",
               "DATA",
-              "ERR-T",
+              "DATA-ERR",
               "DECAY-FLAG"
             ],
             "unit": [

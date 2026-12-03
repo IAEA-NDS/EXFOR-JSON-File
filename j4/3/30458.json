@@ -1,73 +1,33 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:26:01+0000",
+  "time_stamp": "2026-12-03T08:07:53+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30458",
-        "N2": 20090420,
+        "N2": 20260611,
         "alteration_flag": " ",
-        "transmission_identification": "3135"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30458001",
-            "N2": 20090420,
+            "N2": 20260611,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 13,
             "N2": 0
           },
-          "INSTITUTE": [
+          "TITLE": [
             {
               "pointer": "",
-              "coded_information": [
-                "3BULBLA"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "3DDRZFI"
-              ],
-              "free_text": [
-                " 1st author's address."
-              ]
-            }
-          ],
-          "REFERENCE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "J,RCA,23,(3),127,1976",
-                "code_unit": [
-                  {
-                    "unit": "J,RCA,23,(3),127,1976",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "J",
-                      "reference": {
-                        "code": "RCA",
-                        "number": null,
-                        "volume": "23",
-                        "part": null,
-                        "issue": "3",
-                        "page": "127"
-                      },
-                      "date": 1976
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " in German."
+                "Determination of the cross-sections of several (n,p)-",
+                " and (n,a)-reactions for fission neutrons"
               ]
             }
           ],
@@ -83,13 +43,59 @@
               ]
             }
           ],
-          "TITLE": [
+          "INSTITUTE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "3BULBLA",
+                "3DDRZFI"
+              ],
               "free_text": [
-                "-Determination of the cross-sections of several (n,p)-",
-                "and (n,a)-reactions for fission neutrons.-"
+                ""
+              ]
+            }
+          ],
+          "REFERENCE": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "J,RCA,23,127,1976",
+                "code_unit": [
+                  {
+                    "unit": "J,RCA,23,127,1976",
+                    "doi": "10.1524/ract.1976.23.34.127",
+                    "field": {
+                      "reference_type": "J",
+                      "reference": {
+                        "code": "RCA",
+                        "number": null,
+                        "volume": "23",
+                        "part": null,
+                        "issue": null,
+                        "page": "127"
+                      },
+                      "date": 1976
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                " in German."
+              ]
+            }
+          ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "REAC"
+                ],
+                "institute": "3BULBLA"
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -107,35 +113,18 @@
               ]
             }
           ],
-          "FACILITY": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "facility": [
-                  "REAC"
-                ],
-                "institute": "3BULBLA"
-              },
-              "free_text": [
-                " Research reactor at Institut fuer",
-                "Kernforschung u.Kernenergetik, Bulgarian Academy",
-                "                                    of Science, Sofia."
-              ]
-            }
-          ],
           "INC-SPECT": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The ratios of thermal and fast component in the neutron",
-                "beam were determined to be,",
-                "  ''5.08+-0.08'' and ''5.34+-0.13''at beam hole-4.using",
+                " beam were determined to be,",
+                "  5.08+/-0.08 and 5.34+/-0.13 at beam hole-4. using",
                 " the reactions of P-31(n,g)P-32 and S-32(n,p)P-32, and",
-                "                  Na-23(n,g)Na-24.and Al-27(n,a)Na-24,",
-                " respectively, and",
-                "  ''7.31+-0.12'',at pneumatic position, using the",
-                " reactions of P-31(n,g)P-32 and S-32(n,p)P-32."
+                " Na-23(n,g)Na-24.and Al-27(n,a)Na-24, respectively, and",
+                " 7.31+/-0.12,at pneumatic position, using the reactions",
+                "  of P-31(n,g)P-32 and S-32(n,p)P-32."
               ]
             }
           ],
@@ -148,11 +137,10 @@
               ],
               "free_text": [
                 "",
-                " (n,g) reaction leading to the same residual nuclide of",
-                " (n,p) or (n,a) reaction was used for comparison.",
-                "After irradiation of the mixed sample, radio-chemical",
-                "separation was performed and the specific gamma peaks",
-                "from the residual nuclide were measured by Ge(Li)."
+                " (n,g) reaction producing the same residual nuclide as",
+                " the (n,p) or (n,a) reaction was used for comparison.",
+                "After irradiation, radiochemical separation was",
+                " performed."
               ]
             }
           ],
@@ -176,14 +164,30 @@
                 "is deduced from the following equation.",
                 " Sig(S)=sig(t)*(f(t)/f(S))*(1/p)*(r/(r-1))*(1/r') ,",
                 "where",
-                ".sig(t) = (n,g)cross-section for thermal neutron.",
+                ".sig(t) = (n,g) cross-section for thermal neutron.",
                 ".f(t)/f(S) = flux ratio of thermal to fission neutron",
                 ".p = isotopic distribution coef. which is defined",
-                "  as a ratio of amounts of the target(for threshold",
-                "  reaction) and the standard(for (n,g)reaction) yield-",
-                " ing same activities of the daughter nuclide considered",
+                "  as a ratio of amounts of the target (for threshold",
+                "  reaction) and the standard (for (n,g) reaction)",
+                "  yielding same activities of the daughter nuclide",
+                "  considered",
                 ".r= cadmium ratio (n,g) reaction,",
                 ".r'=cadmium ratio of threshold((n,p)or (n,a)) reaction."
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "DATA-ERR",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Standard deviation of the mean value from",
+                " several experimental runs"
               ]
             }
           ],
@@ -231,23 +235,19 @@
                 "history": "A"
               },
               "free_text": [
-                " SD:Updated to new date formats,lower case.",
+                " SD: Updated to new date formats, lower case",
                 "  OS. MONITOR coding revised."
               ]
-            }
-          ],
-          "ERR-ANALYS": [
+            },
             {
               "pointer": "",
               "coded_information": {
-                "heading": "DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "date": 20260611,
+                "history": "A"
               },
               "free_text": [
-                " Standard deviation of the mean value from",
-                "several experimental runs."
+                " VT. Entry revised. Issue number deleted",
+                " from 001"
               ]
             }
           ],
@@ -267,12 +267,12 @@
         {
           "SUBENT": {
             "N1": "30458002",
-            "N2": 20090420,
+            "N2": 20260611,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -303,16 +303,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "High purity silicon 70 to 100 mg, together with 0.4 to",
-                "0.8 mg aluminium as the standard sample."
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -334,6 +324,16 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "High-purity silicon (70-100 mg), together with",
+                " 0.4-0.8 mg of aluminum."
               ]
             }
           ],
@@ -365,7 +365,7 @@
               },
               "free_text": [
                 "",
-                " 232 mb,r(Cd) = 95.5"
+                " R(Cd)=95.5"
               ]
             },
             {
@@ -395,7 +395,7 @@
               },
               "free_text": [
                 "",
-                " 190 mb,r(Cd) = 68."
+                " RCd)=68"
               ]
             },
             {
@@ -425,7 +425,7 @@
               },
               "free_text": [
                 "",
-                " 69 mb,r(Cd) = .1."
+                " R(Cd)=1"
               ]
             }
           ],
@@ -457,9 +457,9 @@
               "free_text": [
                 "",
                 " all from R.Sher,Tech.Rep.Ser.IAEA-156,p.1 (1974)",
-                ".P-31(n,g)P-32 and S-32(n,p)P-32, reactions were used",
-                "to determine  the flux ratio of thermal and fission",
-                "neutrons"
+                " .P-31(n,g)P-32 and S-32(n,p)P-32, reactions were used",
+                " to determine the flux ratio of thermal and fission",
+                " neutrons"
               ]
             }
           ],
@@ -471,11 +471,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "G.Pfrepper+",
+                "reference": {
+                  "code": "J,RCA,23,127,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "23",
+                      "part": null,
+                      "issue": null,
+                      "page": "127"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " From Table 2 of Radiochimica Acta 23(1976)127."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -549,12 +576,12 @@
         {
           "SUBENT": {
             "N1": "30458003",
-            "N2": 20090420,
+            "N2": 20260611,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -585,16 +612,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                " (NH(4))(2)-HPO(4), 200 to 300 mg, together with 0.4 to",
-                "0.8 mg aluminium as the standard sample."
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -616,6 +633,16 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                " (NH4)2HPO4 (200-300 mg), together with 0.4-0.8 mg of",
+                " aluminum"
               ]
             }
           ],
@@ -647,7 +674,7 @@
               },
               "free_text": [
                 "",
-                " 232 mb,r(Cd) = 95.5"
+                " R(Cd)=95.5"
               ]
             },
             {
@@ -677,7 +704,7 @@
               },
               "free_text": [
                 "",
-                " 190 mb,r(Cd) = 68."
+                " R(Cd)=68"
               ]
             },
             {
@@ -707,7 +734,7 @@
               },
               "free_text": [
                 "",
-                " 69 mb,r(Cd) = .1."
+                " R(Cd)=1"
               ]
             }
           ],
@@ -740,8 +767,8 @@
                 "",
                 " all from R.Sher,Tech.Rep.Ser.IAEA-156,p.1 (1974)",
                 ".P-31(n,g)P-32 and S-32(n,p)P-32  reactions were used",
-                "to determine  the flux ratio of thermal and fission",
-                "neutrons."
+                " to determine the flux ratio of thermal and fission",
+                " neutrons."
               ]
             }
           ],
@@ -753,11 +780,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "G.Pfrepper+",
+                "reference": {
+                  "code": "J,RCA,23,127,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "23",
+                      "part": null,
+                      "issue": null,
+                      "page": "127"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " From Table 3 of Radiochimica Acta 23(1976)127."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: fixed floating number expression3",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -831,12 +885,12 @@
         {
           "SUBENT": {
             "N1": "30458004",
-            "N2": 20090420,
+            "N2": 20260611,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -864,16 +918,6 @@
               },
               "free_text": [
                 ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "High purity silicon 70 to 100 mg, together with 0.5 to",
-                "0.6 mg magnesium as the standard sample."
               ]
             }
           ],
@@ -910,6 +954,16 @@
               ]
             }
           ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "High-purity silicon (70-100 mg), together with",
+                " 0.5-0.6 mg of magnesium"
+              ]
+            }
+          ],
           "MONITOR": [
             {
               "pointer": "",
@@ -938,7 +992,7 @@
               },
               "free_text": [
                 "",
-                " 38 mb,r(Cd) = 91.2"
+                " R(Cd)=91.2"
               ]
             },
             {
@@ -968,7 +1022,7 @@
               },
               "free_text": [
                 "",
-                " 190 mb,r(Cd) = 68."
+                " R(Cd)=68"
               ]
             },
             {
@@ -998,7 +1052,7 @@
               },
               "free_text": [
                 "",
-                " 69 mb,r(Cd) =  1."
+                " R(Cd)=1"
               ]
             }
           ],
@@ -1031,8 +1085,8 @@
                 "",
                 " all from r.Sher,tech.Rep.Ser.IAEA-156,p.1 (1974)",
                 ".P-31(n,g)P-32 and S-32(n,p)P-32  reactions were used",
-                "to determine  the flux ratio of thermal and fission",
-                "neutrons."
+                " to determine the flux ratio of thermal and fission",
+                " neutrons."
               ]
             }
           ],
@@ -1044,11 +1098,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "G.Pfrepper+",
+                "reference": {
+                  "code": "J,RCA,23,127,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "23",
+                      "part": null,
+                      "issue": null,
+                      "page": "127"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " From Table 4 of Radiochimica Acta 23(1976)127."
+                " Table 4"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: fixed floating number expression3",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -1122,12 +1203,12 @@
         {
           "SUBENT": {
             "N1": "30458005",
-            "N2": 20090420,
+            "N2": 20260611,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -1158,17 +1239,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Zn-SO(4)-7H(2)-O or Zn-(NO(3)(2)) 500 to 700 mg ,",
-                "together with 5 to 10 mg metallic copper as the",
-                "standard sample."
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -1193,6 +1263,16 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "ZnSO4-7H2O or Zn(NO3)2 (500-700 mg), together with",
+                " 5-10 mg of metallic copper"
               ]
             }
           ],
@@ -1224,7 +1304,7 @@
               },
               "free_text": [
                 "",
-                " 2200 mb,r(Cd) = 66.4"
+                " R(Cd)=66.4"
               ]
             },
             {
@@ -1254,7 +1334,7 @@
               },
               "free_text": [
                 "",
-                " 190 mb,r(Cd) = 68."
+                " R(Cd)=68"
               ]
             },
             {
@@ -1284,7 +1364,7 @@
               },
               "free_text": [
                 "",
-                " 69 mb,r(Cd) =  1."
+                " R(Cd)= 1"
               ]
             }
           ],
@@ -1317,8 +1397,8 @@
                 "",
                 " all from R.Sher,Tech.Rep.Ser.IAEA-156,p.1 (1974)",
                 ".P-31(n,g)P-32 and S-32(n,p)P-32  reactions were used",
-                "to determine  the flux ratio of thermal and fission",
-                "neutrons."
+                " to determine the flux ratio of thermal and fission",
+                " neutrons."
               ]
             }
           ],
@@ -1330,11 +1410,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "G.Pfrepper+",
+                "reference": {
+                  "code": "J,RCA,23,127,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "23",
+                      "part": null,
+                      "issue": null,
+                      "page": "127"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " From Table 5 of Rradiochimica Acta 23(1976)127."
+                " Table 5"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: fixed floating number expression3",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -1408,78 +1515,39 @@
         {
           "SUBENT": {
             "N1": "30458006",
-            "N2": 20090420,
+            "N2": 20260611,
             "alteration_flag": " ",
-            "transmission_identification": "3135"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
             {
-              "pointer": "1",
-              "coded_information": {
-                "code": "30-ZN-64(N,P)29-CU-64,,SIG,,FIS",
-                "code_unit": [
-                  {
-                    "unit": "30-ZN-64(N,P)29-CU-64,,SIG,,FIS",
-                    "field": {
-                      "reaction": "30-ZN-64(N,P)29-CU-64",
-                      "target": "30-ZN-64",
-                      "projectile": "N",
-                      "process": "P",
-                      "product": "29-CU-64",
-                      "quantity": ",SIG",
-                      "data_type": null,
-                      "general_quantity_modifier": "FIS",
-                      "quantity_236": ",SIG"
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                "",
-                " at the pneumatic position."
-              ]
-            },
-            {
-              "pointer": "2",
-              "coded_information": {
-                "code": "30-ZN-64(N,P)29-CU-64,,SIG,,FIS",
-                "code_unit": [
-                  {
-                    "unit": "30-ZN-64(N,P)29-CU-64,,SIG,,FIS",
-                    "field": {
-                      "reaction": "30-ZN-64(N,P)29-CU-64",
-                      "target": "30-ZN-64",
-                      "projectile": "N",
-                      "process": "P",
-                      "product": "29-CU-64",
-                      "quantity": ",SIG",
-                      "data_type": null,
-                      "general_quantity_modifier": "FIS",
-                      "quantity_236": ",SIG"
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                "",
-                " At the beam hole no.4."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "code": "30-ZN-64(N,P)29-CU-64,,SIG,,FIS",
+                "code_unit": [
+                  {
+                    "unit": "30-ZN-64(N,P)29-CU-64,,SIG,,FIS",
+                    "field": {
+                      "reaction": "30-ZN-64(N,P)29-CU-64",
+                      "target": "30-ZN-64",
+                      "projectile": "N",
+                      "process": "P",
+                      "product": "29-CU-64",
+                      "quantity": ",SIG",
+                      "data_type": null,
+                      "general_quantity_modifier": "FIS",
+                      "quantity_236": ",SIG"
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
               "free_text": [
-                "Zn-SO(4)-7H(2)-O or Zn-(NO(3)(2) 200 to 300 mg,",
-                "together with 5 to 10 mg metallic copper as the",
-                "standard sample."
+                ""
               ]
             }
           ],
@@ -1505,6 +1573,16 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "ZnSO4-7H2O or Zn(NO3)2, 200-300 mg, together with",
+                " 5-10 mg of metallic copper"
               ]
             }
           ],
@@ -1536,11 +1614,11 @@
               },
               "free_text": [
                 "",
-                " 4400 mb,r(Cd) = 35.2"
+                " R(Cd)=35.2"
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": "MONIT2",
                 "reaction": {
@@ -1566,11 +1644,11 @@
               },
               "free_text": [
                 "",
-                " 190 mb,r(Cd) = 68."
+                " R(Cd)=68."
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": "MONIT3",
                 "reaction": {
@@ -1596,11 +1674,11 @@
               },
               "free_text": [
                 "",
-                " 69 mb,r(Cd) =  1."
+                "  R(Cd)= 1."
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": "MONIT4",
                 "reaction": {
@@ -1626,11 +1704,11 @@
               },
               "free_text": [
                 "",
-                " 528 mb,r(Cd) = 62."
+                " R(Cd)=62."
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": "MONIT5",
                 "reaction": {
@@ -1656,7 +1734,7 @@
               },
               "free_text": [
                 "",
-                " 0.725mb,r(Cd) =  1."
+                "  R(Cd)= 1."
               ]
             }
           ],
@@ -1688,9 +1766,29 @@
               "free_text": [
                 "",
                 "All monitor values are taken from R.Sher,IAEA-156(1974)",
-                ".P-31(n,g),S-32(n,p), Na 23(n,g),Al-27(n,a) reactions",
-                "were used to determine the flux ratio of thermal and",
-                "fission neutrons."
+                " .P-31(n,g),S-32(n,p), Na 23(n,g),Al-27(n,a) reactions",
+                " were used to determine the flux ratio of thermal and",
+                " fission neutrons."
+              ]
+            }
+          ],
+          "FLAG": [
+            {
+              "pointer": "",
+              "coded_information": [
+                1.0
+              ],
+              "free_text": [
+                " At the pneumatic position."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                2.0
+              ],
+              "free_text": [
+                " At the beam hole no.4."
               ]
             }
           ],
@@ -1702,11 +1800,39 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "G.Pfrepper+",
+                "reference": {
+                  "code": "J,RCA,23,127,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "23",
+                      "part": null,
+                      "issue": null,
+                      "page": "127"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " From Table 6 of Radiochimica Acta,23(1976)127."
+                " Table 6"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: Pointer deleted; FLAG added.",
+                " DATA: fixed floating number expression restored.",
+                " STATUS updated"
               ]
             }
           ],
@@ -1715,18 +1841,22 @@
             "N2": 0
           },
           "COMMON": {
-            "N1": 1,
+            "N1": 2,
             "N2": 0,
             "pointer": [
+              "",
               ""
             ],
             "heading": [
+              "EN-DUMMY",
               "MONIT1"
             ],
             "unit": [
+              "MEV",
               "MB"
             ],
             "value": [
+              2.0,
               4400.0
             ]
           },
@@ -1735,52 +1865,53 @@
             "N2": 0
           },
           "DATA": {
-            "N1": 9,
-            "N2": 1,
+            "N1": 7,
+            "N2": 2,
             "pointer": [
               "",
-              "1",
-              "1",
-              "1",
-              "1",
-              "2",
-              "2",
-              "2",
-              "2"
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
             ],
             "heading": [
-              "EN-DUMMY",
               "DATA",
               "DATA-ERR",
               "MONIT2",
               "MONIT3",
-              "DATA",
-              "DATA-ERR",
               "MONIT4",
-              "MONIT5"
+              "MONIT5",
+              "FLAG"
             ],
             "unit": [
-              "MEV",
               "MB",
               "MB",
               "MB",
               "MB",
               "MB",
               "MB",
-              "MB",
-              "MB"
+              "NO-DIM"
             ],
             "value": [
               [
-                2.0,
                 27.4,
                 0.8,
                 190.0,
                 69.0,
+                null,
+                null,
+                1.0
+              ],
+              [
                 28.5,
                 1.7,
+                null,
+                null,
                 528.0,
-                0.725
+                0.725,
+                2.0
               ]
             ]
           },

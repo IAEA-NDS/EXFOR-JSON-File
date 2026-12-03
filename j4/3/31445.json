@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:32:16+0000",
+  "time_stamp": "2026-12-03T08:08:06+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31445",
-        "N2": 20180525,
+        "N2": 20260513,
         "alteration_flag": " ",
-        "transmission_identification": "3185"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31445001",
-            "N2": 20180525,
+            "N2": 20260513,
             "alteration_flag": " ",
-            "transmission_identification": "3185"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 14,
@@ -128,16 +128,22 @@
               "free_text": [
                 "Cylindrical natural iron (3 cm diam., 7 cm long)",
                 " at 17 cm from the neutron production target and",
-                " 90 deg relative to the deuteron beam axis."
-              ]
-            },
-            {
-              "pointer": "A",
-              "coded_information": null,
-              "free_text": [
-                " sample rotation technique provides the capability of",
+                " 90 deg relative to the deuteron beam axis.",
+                "A sample rotation technique provides the capability of",
                 "measuring scattering neutrons over an angular range",
                 "from 20 deg to 160 deg."
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "SCIN"
+              ],
+              "free_text": [
+                " BC-501A liquid scintillator (10 cm thick,",
+                " 25.0 cm diam.)"
               ]
             }
           ],
@@ -166,19 +172,7 @@
                 "PHD"
               ],
               "free_text": [
-                " To select threshold proerply."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "SCIN"
-              ],
-              "free_text": [
-                " BC-501A liquid scintillator (10 cm thick,",
-                " 25.0 cm diam.)"
+                " To select threshold properly."
               ]
             }
           ],
@@ -253,14 +247,12 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The background was determined by measuring the 'sam-",
-                "p1e-out' spectrum after each 'sample-in' measurement.",
-                "Corrections have been made to the number of neutrons",
-                "incident on the iron sample relative to the polyethy-",
-                "lene sample at each scattering angle, for air scatte-",
-                "ring in flight, for multiple scattering in the iron",
-                "and polyethylene samples, for the continuous low ener-",
-                "gy part of the incident neutron spectrum."
+                "The background was determined from the sample-out",
+                " spectrum measured after each sample-in measurement.",
+                " Corrections were applied for differences in incident",
+                " neutron numbers, air scattering, multiple scattering,",
+                " and the continuous low-energy component of the",
+                " incident neutron spectrum."
               ]
             }
           ],
@@ -272,11 +264,26 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "T.Vilaithong+",
+                "reference": {
+                  "code": "J,NIM/A,332,561,1993",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/A",
+                      "number": null,
+                      "volume": "332",
+                      "part": null,
+                      "issue": null,
+                      "page": "561"
+                    },
+                    "date": 1993
+                  }
+                }
               },
               "free_text": [
-                " Obtained from authors via private communication"
+                " Obtained",
+                " from authors via private communication"
               ]
             }
           ],
@@ -298,7 +305,7 @@
                 "history": "U"
               },
               "free_text": [
-                " SD: Updated to new date formats,lower case."
+                " SD: Updated to new date formats, lower case"
               ]
             },
             {
@@ -309,6 +316,16 @@
               },
               "free_text": [
                 " On. 002-014 merged into 002"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260513,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. SAMPLE corrected in 001"
               ]
             }
           ],

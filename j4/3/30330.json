@@ -1,43 +1,58 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:23:46+0000",
+  "time_stamp": "2026-12-03T08:07:46+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30330",
-        "N2": 20090115,
+        "N2": 20260612,
         "alteration_flag": " ",
-        "transmission_identification": "3134"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30330001",
-            "N2": 20090115,
+            "N2": 20260612,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 16,
             "N2": 0
           },
-          "INSTITUTE": [
+          "TITLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "The neutron capture cross-section of natural silicon"
+              ]
+            }
+          ],
+          "AUTHOR": [
             {
               "pointer": "",
               "coded_information": [
-                "3AULAUA"
+                "J.W.Boldeman",
+                "B.J.Allen",
+                "A.R.De L.Musgrove",
+                "R.L.Macklin"
               ],
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "INSTITUTE": [
             {
               "pointer": "",
               "coded_information": [
+                "3AULAUA",
                 "1USAORL"
               ],
               "free_text": [
-                " Last author's address."
+                ""
               ]
             }
           ],
@@ -151,31 +166,8 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "No correction factor for neutron",
-                " capture cross-section is required."
-              ]
-            }
-          ],
-          "AUTHOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "J.W.Boldeman",
-                "B.J.Allen",
-                "A.R.de L.Musgrove",
-                "R.L.Macklin"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "TITLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "The neutron capture cross-section of natural silicon."
+                " No correction factor for",
+                " neutron capture cross-section is required."
               ]
             }
           ],
@@ -203,7 +195,7 @@
                 "reaction": null
               },
               "free_text": [
-                " Photo-neutrons"
+                ""
               ]
             }
           ],
@@ -213,7 +205,22 @@
               "coded_information": null,
               "free_text": [
                 "Natural silicon target, thickness 0.027 and 0.112 atoms",
-                "per barns."
+                " per barns."
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "SCIN"
+              ],
+              "free_text": [
+                " A pair of non-hydrogenous liquid scintillators.",
+                " Low neutron sensitivity. The capture detection",
+                " efficiency depends only on the total energy of the",
+                " decay and is insensitive to the specific details of",
+                " the gamma-ray cascade."
               ]
             }
           ],
@@ -228,21 +235,6 @@
               ]
             }
           ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "SCIN"
-              ],
-              "free_text": [
-                " A pair of non-hydrogenous liquid scintillators.",
-                "Low neutron sensitivity.    The capture detection",
-                "efficiency depends only on the total energy of the",
-                "decay and is insensitive to the specific details of the",
-                "gamma-ray cascade."
-              ]
-            }
-          ],
           "ANALYSIS": [
             {
               "pointer": "",
@@ -251,8 +243,8 @@
               ],
               "free_text": [
                 " Monte Carlo area analysis using a modified",
-                "version of the RPI/ORNL code of Sullivan et al.,Report",
-                "RPI-328-155(1969)"
+                " version of the RPI/ORNL code of Sullivan et al.,Report",
+                " RPI-328-155(1969)"
               ]
             }
           ],
@@ -284,12 +276,12 @@
               },
               "free_text": [
                 " Uttely.,3rd Conf.Neutr. Cross-",
-                "sections + Tech.,Knoxville 1971,p.551 below 100 keV.",
+                " sections + Tech.,Knoxville 1971,p.551 below 100 keV.",
                 "Fort and Marquette,Neutron Stand.Ref.Data,IAEA(1974)113",
                 "Coates et al.,Ibid.110, and Poenitz,Z.Phys,268(1974)359",
                 " above 100 keV energy.",
-                "79-Au-197(n,g)79-Au-198 peak C/S at 4.9eV resonance for",
-                "normalization of the efficiency of the capture detector"
+                "197Au(n,g)198Au peak C/S at 4.9 eV resonance for",
+                " normalization of the efficiency of capture detector"
               ]
             }
           ],
@@ -300,7 +292,7 @@
                 "G"
               ],
               "free_text": [
-                " Gammas."
+                ""
               ]
             }
           ],
@@ -314,15 +306,13 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The accuracies stated in te tables have",
-                "following components:",
-                "  * The statistical accuracy is neglected for all",
-                "resonances in tables 5 to 7, sub entry 002, as it is",
-                "always less than 5%.",
-                "  * Normalization error including the error in the",
-                "Li6(n,a) cross-section is estimated to be about 10%",
-                "below 400keV, about 10 to 20% between 400 and 1200 keV",
-                "and increasing to approx. 50% at 1500 keV."
+                " The accuracies stated in the tables have",
+                " following components:",
+                ". The statistical accuracy is always less than 5%.",
+                ". Normalization error including the error in the",
+                " Li6(n,a) cross-section is estimated to be about 10%",
+                " below 400 keV, about 10 to 20% between 400 and",
+                " 1200 keV and increasing to approx. 50% at 1500 keV."
               ]
             }
           ],
@@ -331,8 +321,18 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Capture yields are presented,not capture cross-section.",
-                " (Compiler)"
+                "By Compiler: Capture yields are presented, not capture",
+                " cross-section."
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Analysis includes the self-shielding and multiple-",
+                " scattering corrections."
               ]
             }
           ],
@@ -354,7 +354,7 @@
                 "history": "U"
               },
               "free_text": [
-                " KO. -Add. (Aprvd) and note in subentry .002"
+                " KO. -Add. (Parv) and note in subentry .002"
               ]
             },
             {
@@ -407,15 +407,16 @@
               "free_text": [
                 " BIB section updated"
               ]
-            }
-          ],
-          "CORRECTION": [
+            },
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20260612,
+                "history": "A"
+              },
               "free_text": [
-                "Analysis includes the self-shielding and multiple-",
-                "scattering corrections."
+                " VT. Entry revised. STATUS code corrected",
+                " in 002"
               ]
             }
           ],
@@ -435,12 +436,12 @@
         {
           "SUBENT": {
             "N1": "30330002",
-            "N2": 20090115,
+            "N2": 20260612,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -606,11 +607,12 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Resonance energy, ''796 keV'', was determined.  It was",
-                "either small resonance or asymmetry on 806 keV",
-                "resonance.",
+                "Resonance energy, ''796 keV'', was determined. It was",
+                " either small resonance or asymmetry on 806 keV",
+                " resonance.",
                 "Following neutron-widths are cited from J.Kenny et al.",
                 " (priv.comm.to author) and BNL-325 3rd ed.for analysis.",
+                "+-----------------------------------------------------+",
                 "Res.en.(keV)  n-width(keV) * Res.en.(keV)  n-width(keV)",
                 "  67.71       0.01         *  950.         0.5",
                 "  86.9        0.05         *  955.        90. (BNL-325)",
@@ -628,6 +630,7 @@
                 " 843.         2.5 (BNL-325)* 1510.         0.5",
                 " 870.         0.2 (Assumed)* 1520.         3.5(BNL-325)",
                 " 907.         3.0 (BNL-325)*",
+                "+-----------------------------------------------------+",
                 "Radiation-width = 1.0 eV are assumed for analysis at",
                 " resonance energy of 31.74 and 70.8 eV.",
                 " Note by compiler:",
@@ -635,19 +638,6 @@
                 " in Nucl. Phys. In case of doubt, the values from",
                 " tables 5,6 and 7 were compiled preferably rather",
                 " than those from Table 2."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "APRVD"
-              ],
-              "free_text": [
-                " Approved by the author, 28/04/1976",
-                " The author has confirmed that the gamma-width at 67.71",
-                " keV res is to be 1.29 eV, but the neutron-width at",
-                " 183 keV res is correct as in table 2 (50+-10 keV) not",
-                " 56keV (in table 5).  28/04/1976."
               ]
             }
           ],
@@ -676,15 +666,61 @@
               "pointer": "",
               "coded_information": {
                 "status": [
-                  "TABLE"
+                  "APRVD"
                 ],
                 "subentry_number": null,
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                " Data from tables 2,5,6 and 7 of",
-                "                            Nucl.Phys.252A(1975)62."
+                " Approved by the author, 28/04/1976",
+                " The author has confirmed that the gamma-width at 67.71",
+                " keV res is to be 1.29 eV, but the neutron-width at",
+                " 183 keV res is correct as in table 2 (50+-10 keV) not",
+                " 56 keV (in table 5).  28/04/1976."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,252,62,197511",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "252",
+                      "part": null,
+                      "issue": null,
+                      "page": "62"
+                    },
+                    "date": 197511
+                  }
+                }
+              },
+              "free_text": [
+                "",
+                " Tables 2,5,6 and 7"
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-S",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Statistical uncertainty"
               ]
             }
           ],
@@ -697,6 +733,17 @@
               },
               "free_text": [
                 " DG.-Convert.from ISO-QUANT to REACTION form"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260612,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS corrected"
               ]
             }
           ],
@@ -1366,9 +1413,9 @@
         {
           "SUBENT": {
             "N1": "30330003",
-            "N2": 20090115,
+            "N2": 20260612,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -1436,11 +1483,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,252,62,197511",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "252",
+                      "part": null,
+                      "issue": null,
+                      "page": "62"
+                    },
+                    "date": 197511
+                  }
+                }
               },
               "free_text": [
-                " Data from Table 8 of Nucl.Phys.,A252(1975)62."
+                " Table 8"
               ]
             }
           ],
@@ -1453,6 +1514,17 @@
               },
               "free_text": [
                 " DG.-Convert.from ISO-QUANT to REACTION form"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260612,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -1527,9 +1599,9 @@
         {
           "SUBENT": {
             "N1": "30330004",
-            "N2": 20090115,
+            "N2": 20260612,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 4,
@@ -1621,10 +1693,12 @@
               "coded_information": null,
               "free_text": [
                 "Following neutron-widths are assumed for area analysis",
+                "+----------------------------------------------------+",
                 " Res.en.(keV)  n-width(eV) * Res.en.(keV)  n-width(eV)",
                 " 159.5+-0.3    100.        * 340.2+-0.8    200.",
                 " 184.3+-0.4    100.        * 388.8+-0.8    200.",
-                "Spin assignment of 38.82keV resonance as L=1 is cited",
+                "+----------------------------------------------------+",
+                "Spin assignment of 38.82 keV resonance as L=1 is cited",
                 "from Kenny et al. priv.comm.  to the authors."
               ]
             }
@@ -1637,11 +1711,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,252,62,197511",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "252",
+                      "part": null,
+                      "issue": null,
+                      "page": "62"
+                    },
+                    "date": 197511
+                  }
+                }
               },
               "free_text": [
-                " Data from Table 3 of Nucl.Phys.,A252(1975)62."
+                " Table 3"
               ]
             }
           ],
@@ -1654,6 +1742,17 @@
               },
               "free_text": [
                 " DG.-Convert.from ISO-QUANT to REACTION form"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260612,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -1815,9 +1914,9 @@
         {
           "SUBENT": {
             "N1": "30330005",
-            "N2": 20090115,
+            "N2": 20260612,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 4,
@@ -1884,8 +1983,10 @@
               "free_text": [
                 "Following neutron-widths are assumed for area analysis",
                 " Res.en.(keV)  n-width(eV) * Res.en.(keV)  n-width(eV)",
-                "  15.14+-0.03     5.       * 235.3+-0.5     200.",
-                " 190.6 +-0.4    100.       * 422.+- 1.      200."
+                "+----------------------------------------------------+",
+                "  15.14+/-0.03     5.       * 235.3+/-0.5     200.",
+                " 190.6 +/-0.4    100.       * 422.+/- 1.      200.",
+                "+-----------------------------------------------------+"
               ]
             }
           ],
@@ -1897,11 +1998,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,252,62,197511",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "252",
+                      "part": null,
+                      "issue": null,
+                      "page": "62"
+                    },
+                    "date": 197511
+                  }
+                }
               },
               "free_text": [
-                " Data from Table 4 of Nucl.Phys.,A252(1975)62."
+                " Table 4"
               ]
             }
           ],
@@ -1914,6 +2029,17 @@
               },
               "free_text": [
                 " DG.-Convert.from ISO-QUANT to REACTION form"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260612,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],

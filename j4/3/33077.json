@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:42:55+0000",
+  "time_stamp": "2026-12-03T08:08:36+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "33077",
-        "N2": 20150220,
+        "N2": 20260615,
         "alteration_flag": " ",
-        "transmission_identification": "3169"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "33077001",
-            "N2": 20150220,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3169"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 11,
+            "N1": 10,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Relative cross-section of (n,p)-reaction in 27Al and",
-                "24Mg"
+                "Relative cross-section of (n,p) reaction in 27Al and",
+                " 24Mg"
               ]
             }
           ],
@@ -82,34 +82,34 @@
               "free_text": [
                 ""
               ]
-            }
-          ],
-          "REL-REF": [
+            },
             {
               "pointer": "",
               "coded_information": {
-                "code": "R",
-                "subentry_number": null,
-                "author": "N.K.Saha+",
-                "reference": {
-                  "code": "J,IJP,27,244,1953",
-                  "field": {
-                    "reference_type": "J",
-                    "reference": {
-                      "code": "IJP",
-                      "number": null,
-                      "volume": "27",
-                      "part": null,
-                      "issue": null,
-                      "page": "244"
-                    },
-                    "date": 1953
+                "code": "J,IJP,27,244,1953",
+                "code_unit": [
+                  {
+                    "unit": "J,IJP,27,244,1953",
+                    "doi": null,
+                    "field": {
+                      "reference_type": "J",
+                      "reference": {
+                        "code": "IJP",
+                        "number": null,
+                        "volume": "27",
+                        "part": null,
+                        "issue": null,
+                        "page": "244"
+                      },
+                      "date": 1953
+                    }
                   }
-                }
+                ],
+                "unit_combination": "(%)"
               },
               "free_text": [
-                " 32S(n,p)32P initial",
-                "activity (79 cps) given."
+                "",
+                "Initial activity for 32S(n,p)32P: 79 cps."
               ]
             }
           ],
@@ -121,18 +121,7 @@
               ],
               "free_text": [
                 " A thin walled beta-ray G-M tube counter",
-                "mounted in a fixed position."
-              ]
-            }
-          ],
-          "ANALYSIS": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "DECAY"
-              ],
-              "free_text": [
-                ""
+                " mounted in a fixed position."
               ]
             }
           ],
@@ -147,7 +136,29 @@
               },
               "free_text": [
                 " Fast neutrons from the 100 mg Ra-Be neutron",
-                "source filtered through 1 mm cadmium."
+                " source filtered through 1 mm cadmium."
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                ". self-absorption of beta-rays in the active layer",
+                ". unsaturated period of exposure to neutron source",
+                ". for the isotopic composition of the irradiated",
+                " substances."
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "No sources of uncertainty given except that there is",
+                "a probable error of 10-15%"
               ]
             }
           ],
@@ -159,12 +170,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.K.Nandi+",
+                "reference": {
+                  "code": "J,IJP,28,396,1954",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "IJP",
+                      "number": null,
+                      "volume": "28",
+                      "part": null,
+                      "issue": null,
+                      "page": "396"
+                    },
+                    "date": 1954
+                  }
+                }
               },
               "free_text": [
-                " Numerical data given in the text of Ind. J.",
-                "Phys. 28(1954)396"
+                " Text (Abstract)"
               ]
             }
           ],
@@ -178,15 +202,16 @@
               "free_text": [
                 " Compiled by H. Lalremruata"
               ]
-            }
-          ],
-          "ERR-ANALYS": [
+            },
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
               "free_text": [
-                "No sources of uncertainty given except that there is",
-                "a probable error of 10-15%"
+                " VT. Revision in 002-003. STATUS updated",
+                " in 001"
               ]
             }
           ],
@@ -222,22 +247,22 @@
         {
           "SUBENT": {
             "N1": "33077002",
-            "N2": 20150224,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3169"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "(13-AL-27(N,P)12-MG-27,,SIG,,SPA,DERIV)/(16-S-32(N,P)15-P-32,,SIG,,SPA,DERIV)",
+                "code": "(13-AL-27(N,P)12-MG-27,,SIG,,SPA)/(16-S-32(N,P)15-P-32,,SIG,,SPA)",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(N,P)12-MG-27,,SIG,,SPA,DERIV",
+                    "unit": "13-AL-27(N,P)12-MG-27,,SIG,,SPA",
                     "field": {
                       "reaction": "13-AL-27(N,P)12-MG-27",
                       "target": "13-AL-27",
@@ -245,13 +270,13 @@
                       "process": "P",
                       "product": "12-MG-27",
                       "quantity": ",SIG",
-                      "data_type": "DERIV",
+                      "data_type": null,
                       "general_quantity_modifier": "SPA",
                       "quantity_236": ",SIG"
                     }
                   },
                   {
-                    "unit": "16-S-32(N,P)15-P-32,,SIG,,SPA,DERIV",
+                    "unit": "16-S-32(N,P)15-P-32,,SIG,,SPA",
                     "field": {
                       "reaction": "16-S-32(N,P)15-P-32",
                       "target": "16-S-32",
@@ -259,7 +284,7 @@
                       "process": "P",
                       "product": "15-P-32",
                       "quantity": ",SIG",
-                      "data_type": "DERIV",
+                      "data_type": null,
                       "general_quantity_modifier": "SPA",
                       "quantity_236": ",SIG"
                     }
@@ -302,7 +327,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "200 gm pure aluminium powder"
+                "200 gm pure aluminum powder"
               ]
             }
           ],
@@ -318,24 +343,16 @@
               ]
             }
           ],
-          "ANALYSIS": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
               "free_text": [
-                "Measured initial activity was divided by 32S(n,p)32P",
-                "initial activity (79 cps) reported by N.K.Saha et al.",
-                "Ind. J. Phys. 27(1953)244 to derive the cross section",
-                "ratio."
-              ]
-            }
-          ],
-          "CORRECTION": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Self-absorption of beta-rays in the active layer"
+                " VT. ANALYSIS and CORRECRTION shifted to",
+                " 001."
               ]
             }
           ],
@@ -377,22 +394,22 @@
         {
           "SUBENT": {
             "N1": "33077003",
-            "N2": 20150224,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3169"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "(12-MG-24(N,P)11-NA-24,,SIG,,SPA,DERIV)/(16-S-32(N,P)15-P-32,,SIG,,SPA,DERIV)",
+                "code": "(12-MG-24(N,P)11-NA-24,,SIG,,SPA)/(16-S-32(N,P)15-P-32,,SIG,,SPA)",
                 "code_unit": [
                   {
-                    "unit": "12-MG-24(N,P)11-NA-24,,SIG,,SPA,DERIV",
+                    "unit": "12-MG-24(N,P)11-NA-24,,SIG,,SPA",
                     "field": {
                       "reaction": "12-MG-24(N,P)11-NA-24",
                       "target": "12-MG-24",
@@ -400,13 +417,13 @@
                       "process": "P",
                       "product": "11-NA-24",
                       "quantity": ",SIG",
-                      "data_type": "DERIV",
+                      "data_type": null,
                       "general_quantity_modifier": "SPA",
                       "quantity_236": ",SIG"
                     }
                   },
                   {
-                    "unit": "16-S-32(N,P)15-P-32,,SIG,,SPA,DERIV",
+                    "unit": "16-S-32(N,P)15-P-32,,SIG,,SPA",
                     "field": {
                       "reaction": "16-S-32(N,P)15-P-32",
                       "target": "16-S-32",
@@ -414,7 +431,7 @@
                       "process": "P",
                       "product": "15-P-32",
                       "quantity": ",SIG",
-                      "data_type": "DERIV",
+                      "data_type": null,
                       "general_quantity_modifier": "SPA",
                       "quantity_236": ",SIG"
                     }
@@ -456,9 +473,9 @@
             {
               "pointer": "",
               "coded_information": {
-                "nuclide": null,
-                "field_identifier": null,
-                "value": null
+                "nuclide": "12-MG-24",
+                "field_identifier": "NAT",
+                "value": 0.774
               },
               "free_text": [
                 " 300 gm of natural Magnesium"
@@ -476,45 +493,16 @@
               ]
             }
           ],
-          "ANALYSIS": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
               "free_text": [
-                "Measured initial activity was divided by 32S(n,p)32P",
-                "initial activity (79 cps) reported by N.K.Saha et al.",
-                "Ind. J. Phys. 27(1953)244 to derive the cross section",
-                "ratio."
-              ]
-            }
-          ],
-          "CORRECTION": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "1"
-              ],
-              "free_text": [
-                " self-absorption of beta-rays in the active layer"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "2"
-              ],
-              "free_text": [
-                " unsaturated period of exposure to neutron source"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "3"
-              ],
-              "free_text": [
-                " for the isotopic composition of the irradiated",
-                "substances."
+                " VT. SAPMPLE corrected. ANALYSIS and",
+                " CORRECRTION shifted to 001."
               ]
             }
           ],

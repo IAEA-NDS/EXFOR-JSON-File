@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:27:15+0000",
+  "time_stamp": "2026-12-03T08:07:58+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30536",
-        "N2": 20240216,
+        "N2": 20260928,
         "alteration_flag": " ",
-        "transmission_identification": "3211"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30536001",
-            "N2": 20240216,
+            "N2": 20260928,
             "alteration_flag": " ",
-            "transmission_identification": "3211"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 9,
@@ -230,6 +230,16 @@
               "free_text": [
                 " On. REFERENCE(CNP): Issue number deleted."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260928,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002 and Subent 003 created."
+              ]
             }
           ],
           "ENDBIB": {
@@ -248,12 +258,12 @@
         {
           "SUBENT": {
             "N1": "30536002",
-            "N2": 20090321,
+            "N2": 20260928,
             "alteration_flag": " ",
-            "transmission_identification": "3137"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -290,22 +300,8 @@
               "coded_information": null,
               "free_text": [
                 "The final detection efficiency for the neutrons from",
-                "spontaneous fission of Cf-252 is 0.5818 +- 0.0022."
-              ]
-            }
-          ],
-          "ERR-ANALYS": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                " Corrections and errors in efficiency",
-                "and Nu(pr) are following.",
+                "spontaneous fission of Cf-252 is 0.5818 +- 0.0022.",
+                "The corrections in efficiency and Nu(pr) are following.",
                 " ** Efficiency **",
                 "                     Correction(%)  Relative error(%)",
                 " Counting statistics                    +- 0.10",
@@ -315,16 +311,93 @@
                 " Proton multiple scat.     -0.5         +- 0.1",
                 " Fission n-spectrum                     +- 0.23",
                 " Anisotroric effect        -1.75        +- 0.26",
-                "    == Sum ==              -2.39        +- 0.388",
-                " ** Spontaneous fission **",
-                "                     Correction(%)  Relative error(%)",
-                " Counting statistics                    +- 0.15",
-                " Pulse pile-up              1.02        +- 0.10",
-                " False gate                 0.             0.",
-                " Efficiency                +2.39        +- 0.388",
-                " Delay gamma-rays          -0.3         +- 0.07",
-                " French effect             -0.39        +- 0.2",
-                "    == Sum ==              +2.7         +- 0.48"
+                "    == Sum ==              -2.39        +- 0.388"
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-T",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Total uncertainty of 0.48% due to:"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-S",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Counting statistics (0.15%)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-1",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Pulse pile-up (0.10%)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-2",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Efficiency  (0.388%)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-3",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Delay gamma-rays  (0.07%)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-4",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                "  French effect (0.2%)"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260928,
+                "history": "S"
+              },
+              "free_text": [
+                " VT. Restored data to original fixed values."
               ]
             }
           ],
@@ -332,7 +405,39 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 5,
+            "N2": 0,
+            "pointer": [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "ERR-S",
+              "ERR-1",
+              "ERR-2",
+              "ERR-3",
+              "ERR-4"
+            ],
+            "unit": [
+              "PER-CENT",
+              "PER-CENT",
+              "PER-CENT",
+              "PER-CENT",
+              "PER-CENT"
+            ],
+            "value": [
+              0.15,
+              0.1,
+              0.388,
+              0.07,
+              0.2
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -345,7 +450,7 @@
             ],
             "heading": [
               "DATA",
-              "DATA-ERR"
+              "ERR-T"
             ],
             "unit": [
               "PRT/FIS",
@@ -366,10 +471,183 @@
             "N1": 0,
             "N2": 0
           }
+        },
+        {
+          "SUBENT": {
+            "N1": "30536003",
+            "N2": 20260928,
+            "alteration_flag": " ",
+            "transmission_identification": "3225"
+          },
+          "BIB": {
+            "N1": 4,
+            "N2": 0
+          },
+          "REACTION": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "98-CF-252(N,F),NUM,NU",
+                "code_unit": [
+                  {
+                    "unit": "98-CF-252(N,F),NUM,NU",
+                    "field": {
+                      "reaction": "98-CF-252(N,F)",
+                      "target": "98-CF-252",
+                      "projectile": "N",
+                      "process": "F",
+                      "product": "",
+                      "quantity": "NUM,NU",
+                      "data_type": null,
+                      "general_quantity_modifier": null,
+                      "quantity_236": "NUM,NU"
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "ADD-RES": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "var(nu)=1.593+/-0.096"
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "DATA-ERR",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " No information on sources of uncertainty"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260928,
+                "history": "C"
+              },
+              "free_text": [
+                " VT"
+              ]
+            }
+          ],
+          "ENDBIB": {
+            "N1": 0,
+            "N2": 0
+          },
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-DUMMY"
+            ],
+            "unit": [
+              "EV"
+            ],
+            "value": [
+              0.0253
+            ]
+          },
+          "ENDCOMMON": {
+            "N1": 0,
+            "N2": 0
+          },
+          "DATA": {
+            "N1": 3,
+            "N2": 9,
+            "pointer": [
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "PART-OUT",
+              "DATA",
+              "DATA-ERR"
+            ],
+            "unit": [
+              "NO-DIM",
+              "NO-DIM",
+              "NO-DIM"
+            ],
+            "value": [
+              [
+                0.0,
+                0.00025,
+                0.00026
+              ],
+              [
+                1.0,
+                0.0277,
+                0.0014
+              ],
+              [
+                2.0,
+                0.1315,
+                0.0033
+              ],
+              [
+                3.0,
+                0.2713,
+                0.0039
+              ],
+              [
+                4.0,
+                0.3113,
+                0.0037
+              ],
+              [
+                5.0,
+                0.1714,
+                0.0036
+              ],
+              [
+                6.0,
+                0.0738,
+                0.0031
+              ],
+              [
+                7.0,
+                0.0091,
+                0.0013
+              ],
+              [
+                8.0,
+                0.0038,
+                0.0004
+              ]
+            ]
+          },
+          "ENDDATA": {
+            "N1": 0,
+            "N2": 0
+          },
+          "ENDSUBENT": {
+            "N1": 0,
+            "N2": 0
+          }
         }
       ],
       "ENDENTRY": {
-        "N1": 2,
+        "N1": 3,
         "N2": 0
       }
     }

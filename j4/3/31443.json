@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:32:15+0000",
+  "time_stamp": "2026-12-03T08:08:06+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31443",
-        "N2": 20240216,
+        "N2": 20260929,
         "alteration_flag": " ",
-        "transmission_identification": "3211"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31443001",
-            "N2": 20240216,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "3211"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 14,
+            "N1": 13,
             "N2": 0
           },
           "TITLE": [
@@ -169,8 +169,8 @@
               ],
               "free_text": [
                 " Fission fragments detected by a",
-                " paralell-plate ionization chamber operated in",
-                " multisegment mode and filled with pure methane at",
+                " parallel-plate ionization chamber operated in",
+                " multisegmented mode and filled with pure methane at",
                 " 4.3 atm."
               ]
             },
@@ -244,36 +244,6 @@
               ]
             }
           ],
-          "STATUS": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": "Li An-li+",
-                "reference": {
-                  "code": "J,CNP,16,255,1994",
-                  "field": {
-                    "reference_type": "J",
-                    "reference": {
-                      "code": "CNP",
-                      "number": null,
-                      "volume": "16",
-                      "part": null,
-                      "issue": null,
-                      "page": "255"
-                    },
-                    "date": 1994
-                  }
-                }
-              },
-              "free_text": [
-                " Table 1"
-              ]
-            }
-          ],
           "HISTORY": [
             {
               "pointer": "",
@@ -314,6 +284,16 @@
               "free_text": [
                 " On. REFERENCE(CNP): Issue number deleted."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002 and subent 003 created"
+              ]
             }
           ],
           "ENDBIB": {
@@ -332,12 +312,12 @@
         {
           "SUBENT": {
             "N1": "31443002",
-            "N2": 20100306,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "3144"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -368,6 +348,36 @@
               ]
             }
           ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "Li An-li+",
+                "reference": {
+                  "code": "J,CNP,16,255,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CNP",
+                      "number": null,
+                      "volume": "16",
+                      "part": null,
+                      "issue": null,
+                      "page": "255"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table 1"
+              ]
+            }
+          ],
           "HISTORY": [
             {
               "pointer": "",
@@ -378,6 +388,16 @@
               "free_text": [
                 " SD: REACTION code was changed",
                 "    according to EXFOR rules."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS added."
               ]
             }
           ],
@@ -428,10 +448,408 @@
             "N1": 0,
             "N2": 0
           }
+        },
+        {
+          "SUBENT": {
+            "N1": "31443003",
+            "N2": 20260929,
+            "alteration_flag": " ",
+            "transmission_identification": "3225"
+          },
+          "BIB": {
+            "N1": 3,
+            "N2": 0
+          },
+          "REACTION": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "92-U-238(N,F),PR,NU/DE,,MXD",
+                "code_unit": [
+                  {
+                    "unit": "92-U-238(N,F),PR,NU/DE,,MXD",
+                    "field": {
+                      "reaction": "92-U-238(N,F)",
+                      "target": "92-U-238",
+                      "projectile": "N",
+                      "process": "F",
+                      "product": "",
+                      "quantity": "PR,NU/DE,,MXD",
+                      "data_type": null,
+                      "general_quantity_modifier": null,
+                      "quantity_236": "PR,NU/DE,,MXD"
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "Li An-li+",
+                "reference": {
+                  "code": "J,CNP,16,255,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CNP",
+                      "number": null,
+                      "volume": "16",
+                      "part": null,
+                      "issue": null,
+                      "page": "255"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Fig.4(a-b)"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "C"
+              },
+              "free_text": [
+                " VT"
+              ]
+            }
+          ],
+          "ENDBIB": {
+            "N1": 0,
+            "N2": 0
+          },
+          "NOCOMMON": {
+            "N1": 0,
+            "N2": 0
+          },
+          "DATA": {
+            "N1": 5,
+            "N2": 39,
+            "pointer": [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "KT-NRM",
+              "E",
+              "DATA",
+              "DATA-ERR"
+            ],
+            "unit": [
+              "MEV",
+              "MEV",
+              "MEV",
+              "NO-DIM",
+              "NO-DIM"
+            ],
+            "value": [
+              [
+                10.17,
+                1.4,
+                0.7477,
+                0.869,
+                0.173
+              ],
+              [
+                10.17,
+                1.4,
+                0.8856,
+                0.826,
+                0.146
+              ],
+              [
+                10.17,
+                1.4,
+                1.072,
+                0.881,
+                0.058
+              ],
+              [
+                10.17,
+                1.4,
+                1.318,
+                0.867,
+                0.056
+              ],
+              [
+                10.17,
+                1.4,
+                1.531,
+                0.94,
+                0.04
+              ],
+              [
+                10.17,
+                1.4,
+                1.779,
+                0.984,
+                0.044
+              ],
+              [
+                10.17,
+                1.4,
+                2.011,
+                1.029,
+                0.04
+              ],
+              [
+                10.17,
+                1.4,
+                2.304,
+                1.058,
+                0.056
+              ],
+              [
+                10.17,
+                1.4,
+                2.684,
+                1.053,
+                0.054
+              ],
+              [
+                10.17,
+                1.4,
+                3.127,
+                1.053,
+                0.05
+              ],
+              [
+                10.17,
+                1.4,
+                3.667,
+                1.008,
+                0.044
+              ],
+              [
+                10.17,
+                1.4,
+                4.157,
+                0.996,
+                0.04
+              ],
+              [
+                10.17,
+                1.4,
+                4.762,
+                1.0,
+                0.037
+              ],
+              [
+                10.17,
+                1.4,
+                5.202,
+                1.025,
+                0.04
+              ],
+              [
+                10.17,
+                1.4,
+                5.738,
+                0.984,
+                0.04
+              ],
+              [
+                10.17,
+                1.4,
+                6.397,
+                0.991,
+                0.05
+              ],
+              [
+                10.17,
+                1.4,
+                7.304,
+                1.008,
+                0.054
+              ],
+              [
+                10.17,
+                1.4,
+                8.253,
+                0.998,
+                0.102
+              ],
+              [
+                10.17,
+                1.4,
+                9.199,
+                0.99,
+                0.113
+              ],
+              [
+                10.17,
+                1.4,
+                10.15,
+                0.972,
+                0.125
+              ],
+              [
+                10.17,
+                1.4,
+                11.39,
+                0.999,
+                0.156
+              ],
+              [
+                12.12,
+                1.47,
+                0.8765,
+                0.891,
+                0.115
+              ],
+              [
+                12.12,
+                1.47,
+                1.089,
+                0.903,
+                0.095
+              ],
+              [
+                12.12,
+                1.47,
+                1.304,
+                0.877,
+                0.062
+              ],
+              [
+                12.12,
+                1.47,
+                1.519,
+                0.902,
+                0.047
+              ],
+              [
+                12.12,
+                1.47,
+                1.759,
+                0.964,
+                0.037
+              ],
+              [
+                12.12,
+                1.47,
+                2.003,
+                1.018,
+                0.038
+              ],
+              [
+                12.12,
+                1.47,
+                2.286,
+                1.0,
+                0.038
+              ],
+              [
+                12.12,
+                1.47,
+                2.619,
+                1.028,
+                0.035
+              ],
+              [
+                12.12,
+                1.47,
+                3.051,
+                1.024,
+                0.038
+              ],
+              [
+                12.12,
+                1.47,
+                3.665,
+                1.022,
+                0.036
+              ],
+              [
+                12.12,
+                1.47,
+                4.183,
+                1.023,
+                0.04
+              ],
+              [
+                12.12,
+                1.47,
+                4.663,
+                1.016,
+                0.04
+              ],
+              [
+                12.12,
+                1.47,
+                5.197,
+                0.997,
+                0.044
+              ],
+              [
+                12.12,
+                1.47,
+                5.641,
+                1.046,
+                0.04
+              ],
+              [
+                12.12,
+                1.47,
+                6.286,
+                1.008,
+                0.029
+              ],
+              [
+                12.12,
+                1.47,
+                7.201,
+                1.018,
+                0.059
+              ],
+              [
+                12.12,
+                1.47,
+                8.107,
+                0.989,
+                0.104
+              ],
+              [
+                12.12,
+                1.47,
+                9.157,
+                0.937,
+                0.142
+              ]
+            ]
+          },
+          "ENDDATA": {
+            "N1": 0,
+            "N2": 0
+          },
+          "ENDSUBENT": {
+            "N1": 0,
+            "N2": 0
+          }
         }
       ],
       "ENDENTRY": {
-        "N1": 2,
+        "N1": 3,
         "N2": 0
       }
     }

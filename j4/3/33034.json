@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:42:30+0000",
+  "time_stamp": "2026-12-03T08:08:33+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "33034",
-        "N2": 20120821,
+        "N2": 20260615,
         "alteration_flag": " ",
-        "transmission_identification": "3157"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "33034001",
-            "N2": 20120821,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3157"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 14,
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Systematic study of (n, p) reaction cross sections",
-                " from the reaction threshold to 20 MeV"
+                "Systematic study of (n,p) reaction cross sections from",
+                " the reaction threshold to 20 MeV"
               ]
             }
           ],
@@ -116,7 +116,33 @@
               "free_text": [
                 " An 8.6-Ci tritium target was bombarded",
                 " by deuterium ions of energy ~150 keV at a deuteron",
-                " beam current ~ 100 uA."
+                " beam current ~100 uA."
+              ]
+            }
+          ],
+          "INC-SOURCE": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "incident_source": [
+                  "D-T"
+                ],
+                "reaction": null
+              },
+              "free_text": [
+                " 14 MeV neutrons from 3H(d,n)4He reaction.",
+                " The flux of the neutron has been observed to be",
+                " constant within 2% and the nominal neutron flux was",
+                " ~5 x 107 neutrons/cm2/s."
+              ]
+            }
+          ],
+          "INC-SPECT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Samples were irradiated at 0 degrees to deuteron beam"
               ]
             }
           ],
@@ -156,32 +182,6 @@
               ]
             }
           ],
-          "INC-SOURCE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "incident_source": [
-                  "D-T"
-                ],
-                "reaction": null
-              },
-              "free_text": [
-                " 14 MeV neutrons from 3H(d,n)4He reaction.",
-                "The flux of the neutron has been observed to be",
-                " constant within 2% and the nominal neutron flux was",
-                " ~5 x 107 neutrons/cm2/s."
-              ]
-            }
-          ],
-          "INC-SPECT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Samples were irradiated at 0 degrees to deuteron beam"
-              ]
-            }
-          ],
           "ADD-RES": [
             {
               "pointer": "",
@@ -204,7 +204,7 @@
               },
               "free_text": [
                 " Total uncertainties were estimated in",
-                " quadrature by taking the square  root of the sum of",
+                " quadrature by taking the square root of the sum of",
                 " the squares of the individual uncertainties."
               ]
             },
@@ -317,11 +317,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "B.Lalremruata+",
+                "reference": {
+                  "code": "J,PR/C,85,024624,2012",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "85",
+                      "part": null,
+                      "issue": null,
+                      "page": "024624"
+                    },
+                    "date": 2012
+                  }
+                }
               },
               "free_text": [
-                " Table V of Phys.Rev.C85(2012)024624"
+                " Table V"
               ]
             },
             {
@@ -379,6 +393,17 @@
               "free_text": [
                 " On. ADD-RES: COMP added"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002,004,006-009,012 and",
+                " STATUS updated in 001."
+              ]
             }
           ],
           "ENDBIB": {
@@ -433,12 +458,12 @@
         {
           "SUBENT": {
             "N1": "33034002",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
@@ -520,18 +545,18 @@
               ]
             }
           ],
-          "CORRECTION": [
+          "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The isotopic 52Cr(n,p)52V reaction cross section has",
-                "been derived by subtracting",
-                "53Cr(n,np)52V+53Cr(n,d)52V cross section (see",
-                "ASSUMED) multiplied by the 53Cr isotopic abundance",
-                "from the present elemental measured reaction cross",
-                "section of natCr(n,x) 52V and then dividing by 52Cr",
-                "isotopic abundance."
+                " been derived by subtracting",
+                " 53Cr(n,np)52V+53Cr(n,d)52V cross section (see",
+                " ASSUMED) multiplied by the 53Cr isotopic abundance",
+                " from the present elemental measured reaction cross",
+                " section of natCr(n,x) 52V and then dividing by 52Cr",
+                " isotopic abundance."
               ]
             }
           ],
@@ -591,7 +616,7 @@
               },
               "free_text": [
                 "",
-                "53Cr(n,np)52V+53Cr(n,d)52V  cross section given"
+                "53Cr(n,np)52V+53Cr(n,d)52V cross section given"
               ]
             }
           ],
@@ -608,6 +633,18 @@
               },
               "free_text": [
                 " Elemental cross section given"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. CORRECTION->ANALYSIS replaced."
               ]
             }
           ],
@@ -916,12 +953,12 @@
         {
           "SUBENT": {
             "N1": "33034004",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -1003,17 +1040,17 @@
               ]
             }
           ],
-          "CORRECTION": [
+          "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The isotopic 66Zn(n,p)66Cu cross section has been",
-                "derived by subtracting literature 67Zn(n,x)66Cu cross",
-                "section (see ASSUMED) multiplied by 67Zn isotopic",
-                "abundance from the present measured elemental",
-                "natZn(n,x)66Cu cross section and then dividing by",
-                "66Zn isotopic abundance."
+                " derived by subtracting literature 67Zn(n,x)66Cu cross",
+                " section (see ASSUMED) multiplied by 67Zn isotopic",
+                " abundance from the present measured elemental",
+                " natZn(n,x)66Cu cross section and then dividing by",
+                " 66Zn isotopic abundance."
               ]
             }
           ],
@@ -1073,7 +1110,7 @@
               },
               "free_text": [
                 "",
-                "53Cr(n,np)52V+53Cr(n,d)52V  cross section given"
+                "53Cr(n,np)52V+53Cr(n,d)52V cross section given"
               ]
             }
           ],
@@ -1100,6 +1137,18 @@
               },
               "free_text": [
                 " Elemental cross section given"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. CORRECTION->ANALYSIS replaced."
               ]
             }
           ],
@@ -1398,12 +1447,12 @@
         {
           "SUBENT": {
             "N1": "33034006",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -1485,25 +1534,17 @@
               ]
             }
           ],
-          "CORRECTION": [
+          "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The isotopic 97Mo(n,p)97Nbg cross section has been",
-                "derived by subtracting the literature 98Mo(n,x)97Nbg"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "see ASSUMED"
-              ],
-              "free_text": [
-                " cross section multiplied by 98Mo",
-                "isotopic abundance from the present measured",
-                "natMo(n,x)97Nbg cross section and then dividing by",
-                "97Mo isotopic abundance."
+                " derived by subtracting the literature 98Mo(n,x)97Nbg",
+                " (see ASSUMED) cross section multiplied by 98Mo",
+                " isotopic abundance from the present measured",
+                " natMo(n,x)97Nbg cross section and then dividing by",
+                " 97Mo isotopic abundance."
               ]
             }
           ],
@@ -1572,7 +1613,7 @@
               "coded_information": null,
               "free_text": [
                 "Total uncertainty printed in the article(1.3 mb) is",
-                "wrong. (B.Lalremruata, 2012-03-15)"
+                " wrong. (B.Lalremruata, 2012-03-15)"
               ]
             }
           ],
@@ -1589,6 +1630,18 @@
               },
               "free_text": [
                 " Elemental cross section given"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. CORRECTION moved to ANALYSIS"
               ]
             }
           ],
@@ -1646,12 +1699,12 @@
         {
           "SUBENT": {
             "N1": "33034007",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
@@ -1733,25 +1786,17 @@
               ]
             }
           ],
-          "CORRECTION": [
+          "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The isotopic 97Mo(n,p)97Nbm cross section has been",
-                "derived by subtracting the literature 98Mo(n,x)97Nbm"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "see ASSUMED"
-              ],
-              "free_text": [
-                " cross section multiplied by 98Mo",
-                "isotopic abundance from the present measured",
-                "natMo(n,x)97Nbm cross section and then dividing by",
-                "97Mo isotopic abundance."
+                " derived by subtracting the literature 98Mo(n,x)97Nbm",
+                " (see ASSUMED) cross section multiplied by 98Mo",
+                " isotopic abundance from the present measured",
+                " natMo(n,x)97Nbm cross section and then dividing by",
+                " 97Mo isotopic abundance."
               ]
             }
           ],
@@ -1830,6 +1875,19 @@
               ]
             }
           ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. CORRECTION: Open parenthesis removed.",
+                " CORRECTION moved to ANALYSIS."
+              ]
+            }
+          ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
@@ -1884,12 +1942,12 @@
         {
           "SUBENT": {
             "N1": "33034008",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
@@ -1925,7 +1983,7 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "49-IN-116-M",
+                "nuclide": "49-IN-116-M1",
                 "half-life": {
                   "value": 54.29,
                   "unit": "MIN"
@@ -1971,17 +2029,17 @@
               ]
             }
           ],
-          "CORRECTION": [
+          "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The isotopic 116Sn(n,p)116Inm1+m2 cross section has",
-                "been derived by subtracting the literature",
-                "117Sn(n,x)116Inm1+m2 (see ASSUMED) cross section",
-                "multiplied by 117Sn isotopic abundance from the",
-                "present measured natSn(n,x)116Inm1+m2 cross section",
-                "and then dividing by 116Sn isotopic abundance."
+                " been derived by subtracting the literature",
+                " 117Sn(n,x)116Inm1+m2 (see ASSUMED) cross section",
+                " multiplied by 117Sn isotopic abundance from the",
+                " present measured natSn(n,x)116Inm1+m2 cross section",
+                " and then dividing by 116Sn isotopic abundance."
               ]
             }
           ],
@@ -2060,6 +2118,18 @@
               ]
             }
           ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: M->M1 replaced."
+              ]
+            }
+          ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
@@ -2114,12 +2184,12 @@
         {
           "SUBENT": {
             "N1": "33034009",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
@@ -2201,7 +2271,7 @@
               ]
             }
           ],
-          "CORRECTION": [
+          "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
@@ -2287,6 +2357,18 @@
               },
               "free_text": [
                 " Elemental cross section given"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. CORRECTION->ANALYSIS replaced."
               ]
             }
           ],
@@ -2875,9 +2957,9 @@
         {
           "SUBENT": {
             "N1": "33034012",
-            "N2": 20120315,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "3154"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 8,
@@ -2905,6 +2987,33 @@
                   }
                 ],
                 "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "55-CS-138-G",
+                "half-life": {
+                  "value": 33.41,
+                  "unit": "MIN"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1436.0
+                    ],
+                    "intensity": 0.763
+                  }
+                ]
               },
               "free_text": [
                 ""
@@ -2999,33 +3108,6 @@
               ]
             }
           ],
-          "DECAY-DATA": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "55-CS-138",
-                "half-life": {
-                  "value": 33.41,
-                  "unit": "MIN"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      1436.0
-                    ],
-                    "intensity": 0.763
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
@@ -3059,6 +3141,17 @@
               },
               "free_text": [
                 " B.Lalremruata"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DEACY-DATA: 55-CS-138->55-CS-138-G",
+                " replaced."
               ]
             }
           ],

@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:35:13+0000",
+  "time_stamp": "2026-12-03T08:08:10+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31713",
-        "N2": 20110923,
+        "N2": 20260618,
         "alteration_flag": " ",
-        "transmission_identification": "3153"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31713001",
-            "N2": 20110923,
+            "N2": 20260618,
             "alteration_flag": " ",
-            "transmission_identification": "3153"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 16,
@@ -49,15 +49,7 @@
             {
               "pointer": "",
               "coded_information": [
-                "3VN VN"
-              ],
-              "free_text": [
-                " Vietnam Atomic Energy Institute, Hanoi"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
+                "3VN NNR",
                 "3VN DAL"
               ],
               "free_text": [
@@ -135,18 +127,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "ACTIV",
-                "FNB"
-              ],
-              "free_text": [
-                " Irradiated for 48 hours"
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
@@ -203,6 +183,33 @@
               ]
             }
           ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "79-AU-198-G",
+                "half-life": {
+                  "value": 2.6952,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      411.8
+                    ],
+                    "intensity": 0.956
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "MONIT-REF": [
             {
               "pointer": "",
@@ -233,30 +240,15 @@
               ]
             }
           ],
-          "DECAY-MON": [
+          "METHOD": [
             {
               "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "79-AU-198",
-                "half-life": {
-                  "value": 2.6952,
-                  "unit": "D"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      411.8
-                    ],
-                    "intensity": 0.956
-                  }
-                ]
-              },
+              "coded_information": [
+                "ACTIV",
+                "FNB"
+              ],
               "free_text": [
-                ""
+                " Irradiated for 48 hours"
               ]
             }
           ],
@@ -266,10 +258,10 @@
               "coded_information": null,
               "free_text": [
                 "Corrected for",
-                "- self-shielding",
-                "- multiple scattering",
-                "- resonance capture in low energy background",
-                "with MCNP5 code."
+                ". self-shielding",
+                ". multiple scattering",
+                ". resonance capture in low energy background",
+                " with MCNP5 code."
               ]
             }
           ],
@@ -295,7 +287,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " - statistics               (0.1%-1.0%)"
+                " statistics (0.1%-1.0%)"
               ]
             },
             {
@@ -307,7 +299,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                "     - reference cross section       (3.0%)"
+                " reference cross section (3.0%)"
               ]
             },
             {
@@ -319,7 +311,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                "         - gamma-ray detector efficiency (2.7%)"
+                " gamma-ray detector efficiency (2.7%)"
               ]
             },
             {
@@ -331,7 +323,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                "         - corrections                   (3.0%)"
+                " corrections (3.0%)"
               ]
             }
           ],
@@ -343,11 +335,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "V.H.Tan+",
+                "reference": {
+                  "code": "J,KPS,59,1757,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "KPS",
+                      "number": null,
+                      "volume": "59",
+                      "part": null,
+                      "issue": null,
+                      "page": "1757"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Korean Phys.Soc.59(2011)1757"
+                " Table 5"
               ]
             },
             {
@@ -375,13 +381,44 @@
               "free_text": [
                 " On"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260618,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002-003. DECAY-MON: -G",
+                " added and STATUS updated"
+              ]
             }
           ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 2,
+            "N2": 0,
+            "pointer": [
+              "",
+              ""
+            ],
+            "heading": [
+              "ERR-1",
+              "ERR-2"
+            ],
+            "unit": [
+              "PER-CENT",
+              "PER-CENT"
+            ],
+            "value": [
+              2.7,
+              3.0
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -393,28 +430,28 @@
         {
           "SUBENT": {
             "N1": "31713002",
-            "N2": 20110923,
+            "N2": 20260618,
             "alteration_flag": " ",
-            "transmission_identification": "3153"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "75-RE-185(N,G)75-RE-186,,SIG",
+                "code": "75-RE-185(N,G)75-RE-186-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "75-RE-185(N,G)75-RE-186,,SIG",
+                    "unit": "75-RE-185(N,G)75-RE-186-G,,SIG",
                     "field": {
-                      "reaction": "75-RE-185(N,G)75-RE-186",
+                      "reaction": "75-RE-185(N,G)75-RE-186-G",
                       "target": "75-RE-185",
                       "projectile": "N",
                       "process": "G",
-                      "product": "75-RE-186",
+                      "product": "75-RE-186-G",
                       "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
@@ -434,7 +471,7 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "75-RE-186",
+                "nuclide": "75-RE-186-G",
                 "half-life": {
                   "value": 3.7183,
                   "unit": "D"
@@ -453,6 +490,19 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260618,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4: -G added and DECAY-DAYA:",
+                " -G added (By: Pham Ngoc Son, 2025-04-23)"
               ]
             }
           ],
@@ -546,12 +596,12 @@
         {
           "SUBENT": {
             "N1": "31713003",
-            "N2": 20110923,
+            "N2": 20160618,
             "alteration_flag": " ",
-            "transmission_identification": "3153"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -587,7 +637,7 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "75-RE-188",
+                "nuclide": "75-RE-188-G",
                 "half-life": {
                   "value": 17.005,
                   "unit": "HR"
@@ -606,6 +656,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260618,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DEACY-DATA: -G added."
               ]
             }
           ],

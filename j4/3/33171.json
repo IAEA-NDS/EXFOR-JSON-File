@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:44:28+0000",
+  "time_stamp": "2026-12-03T08:08:38+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "33171",
-        "N2": 20220311,
+        "N2": 20260930,
         "alteration_flag": " ",
-        "transmission_identification": "3207"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "33171001",
-            "N2": 20220311,
+            "N2": 20260930,
             "alteration_flag": " ",
-            "transmission_identification": "3207"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 12,
@@ -27,8 +27,8 @@
               "coded_information": null,
               "free_text": [
                 "Cross-section of (n,2n) reaction for niobium and",
-                "strontium isotopes between 13.97 to 20.02 MeV neutron",
-                "energies"
+                " strontium isotopes between 13.97 to 20.02 MeV neutron",
+                " energies"
               ]
             }
           ],
@@ -58,6 +58,7 @@
               "pointer": "",
               "coded_information": [
                 "3INDBDA",
+                "3INDGND",
                 "3INDTRM"
               ],
               "free_text": [
@@ -70,17 +71,8 @@
                 "3INDIND"
               ],
               "free_text": [
-                " Institute for Plasma Research, Gandinagar"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "3INDIND"
-              ],
-              "free_text": [
                 " Homi Bhabha National Institute,",
-                "Anushaktinagar, Mumbai"
+                " Anushaktinagar, Mumbai"
               ]
             },
             {
@@ -90,7 +82,7 @@
               ],
               "free_text": [
                 " Brno University of Technology, Brno, Czech",
-                "Republic"
+                " Republic"
               ]
             },
             {
@@ -140,7 +132,7 @@
                 "facility": [
                   "VDGT"
                 ],
-                "institute": "3INDTRM"
+                "institute": "3INDTAT"
               },
               "free_text": [
                 " 14UD BARC-TIFR Pelletron"
@@ -158,11 +150,11 @@
               },
               "free_text": [
                 " Natural lithium foil of thickness ~6.8 mg/cm2",
-                "was used as target, sandwich between two tantalum",
-                "foils of thickness ~4 mg/cm2 front side and 0.1 mm in",
-                "back side of Li to stop the proton beams. The proton",
-                "beam energies were 16, 19 and 22 MeV.",
-                "The beam current was 120 and 200 nA."
+                " was used as target, sandwich between two tantalum",
+                " foils of thickness ~4 mg/cm2 front side and 0.1 mm in",
+                " back side of Li to stop the proton beams. The proton",
+                " beam energies were 16, 19 and 22 MeV.",
+                " The beam current was 120 and 200 nA."
               ]
             }
           ],
@@ -174,7 +166,7 @@
               ],
               "free_text": [
                 " 80-cc HPGe (1.82 keV energy resolution for",
-                "1332 keV gammas)"
+                " 1332 keV gammas)"
               ]
             }
           ],
@@ -186,7 +178,7 @@
               ],
               "free_text": [
                 " The Al-Nb-Sr stack samples were irradiated",
-                "for 5-7 hours."
+                " for 5-7 hours."
               ]
             }
           ],
@@ -306,7 +298,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Weight, Nb,Sr"
+                " Weight, Nb, Sr"
               ]
             },
             {
@@ -404,6 +396,16 @@
               "free_text": [
                 " VT"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260930,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002"
+              ]
             }
           ],
           "ENDBIB": {
@@ -446,12 +448,12 @@
         {
           "SUBENT": {
             "N1": "33171002",
-            "N2": 20220311,
+            "N2": 20260930,
             "alteration_flag": " ",
-            "transmission_identification": "3207"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
@@ -514,10 +516,10 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Natural Nb foil (10 X 10 mm2 area, 0.8 mm thick).",
+                "Natural Nb foil (10 X 10 mm2 area, 0.8 mm thick)",
+                "  wrapped in 0.025 mm Al foil.",
                 "The Al foil (10 X 10 mm2 area, 0.1 mm thick) used as",
-                "flux monitor.",
-                "The Nb sample wrapped in 0.025 mm Al foil."
+                " flux monitor."
               ]
             }
           ],
@@ -529,11 +531,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Mehta+",
+                "reference": {
+                  "code": "J,ARI,182,110142,2022",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ARI",
+                      "number": null,
+                      "volume": "182",
+                      "part": null,
+                      "issue": null,
+                      "page": "110142"
+                    },
+                    "date": 2022
+                  }
+                }
               },
               "free_text": [
-                " Table 6 of Appl.Rad.Isot.182(2022)110142"
+                " Table 6"
               ]
             },
             {
@@ -548,6 +564,18 @@
               },
               "free_text": [
                 " Neutron spectra"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260930,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: Cross-section values corrected."
               ]
             }
           ],
@@ -626,7 +654,7 @@
               [
                 13.97,
                 0.68,
-                1.361,
+                0.39875,
                 5.0029,
                 122.54,
                 0.48148,
@@ -638,7 +666,7 @@
               [
                 20.02,
                 0.58,
-                5.466,
+                0.2166,
                 5.2114,
                 38.061,
                 1.3189,

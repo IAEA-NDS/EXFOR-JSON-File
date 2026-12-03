@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:29:38+0000",
+  "time_stamp": "2026-12-03T08:07:59+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30797",
-        "N2": 20200217,
+        "N2": 20260818,
         "alteration_flag": " ",
-        "transmission_identification": "3195"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30797001",
-            "N2": 20200217,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "3195"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 14,
+            "N1": 11,
             "N2": 0
           },
           "TITLE": [
@@ -206,6 +206,17 @@
               ]
             }
           ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "GE-IN"
+              ],
+              "free_text": [
+                " 45 cm3, resolution of 1.8 keV at 1332 keV"
+              ]
+            }
+          ],
           "METHOD": [
             {
               "pointer": "",
@@ -233,109 +244,9 @@
                 "GSPEC"
               ],
               "free_text": [
-                "",
-                "Fission rate determination: by 97Zr and 104Tc monitors;",
-                "Chemical yield determination: by 106Ru tracer."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GE-IN"
-              ],
-              "free_text": [
-                " 45 cm3, resolution of 1.8 keV at 1332 keV"
-              ]
-            }
-          ],
-          "ANALYSIS": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Gamma-spectrum photopeak analysis; decay of samples",
-                " was checked for correct half lives and radiochemical",
-                " purity. Standard equations were used for calculation",
-                " of activities from photopeak areas and for buildup",
-                " and decay."
-              ]
-            }
-          ],
-          "DECAY-MON": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "40-ZR-97",
-                "half-life": null,
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      743.0
-                    ],
-                    "intensity": null
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "43-TC-104",
-                "half-life": null,
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      358.0
-                    ],
-                    "intensity": null
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "MONIT-REF": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "subentry_number": null,
-                "author": "B.F.Rider",
-                "reference": {
-                  "code": "R,NEDO-12154-3(C),1981",
-                  "field": {
-                    "reference_type": "R",
-                    "reference": {
-                      "code": "NEDO-",
-                      "number": "12154-3(C)",
-                      "volume": null,
-                      "part": null,
-                      "issue": null,
-                      "page": null,
-                      "version": null,
-                      "material_number": null
-                    },
-                    "date": 1981
-                  }
-                }
-              },
-              "free_text": [
-                ""
+                " Fission rate determination: by 97Zr and 104Tc",
+                " monitors; Chemical yield determination: by 106Ru",
+                " tracer."
               ]
             }
           ],
@@ -343,14 +254,15 @@
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
+                "heading": "DATA-ERR",
                 "minimum_value": null,
                 "maximum_value": null,
                 "correlation_property": null
               },
               "free_text": [
-                " 1 standard deviation on the average of 4",
-                " detereminations for each target"
+                " No information on the source of uncertainty.",
+                " One standard deviation on the average of 4",
+                " determinations for each target"
               ]
             }
           ],
@@ -395,6 +307,16 @@
               "free_text": [
                 " On. REFERENCE: P,BARC-1381,57,1987 added."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised"
+              ]
             }
           ],
           "ENDBIB": {
@@ -429,12 +351,12 @@
         {
           "SUBENT": {
             "N1": "30797002",
-            "N2": 20090821,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "3139"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -525,6 +447,82 @@
               ]
             }
           ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "40-ZR-97",
+                "half-life": null,
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      743.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "43-TC-104",
+                "half-life": null,
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      358.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "MONIT-REF": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "subentry_number": null,
+                "author": "B.F.Rider",
+                "reference": {
+                  "code": "R,NEDO-12154-3(C),1981",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "NEDO-",
+                      "number": "12154-3(C)",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null,
+                      "version": null,
+                      "material_number": null
+                    },
+                    "date": 1981
+                  }
+                }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -585,11 +583,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.G.C.Nair+",
+                "reference": {
+                  "code": "J,JRN,91,73,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "91",
+                      "part": null,
+                      "issue": null,
+                      "page": "73"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                " data taken from Table 2 of main publication."
+                " Table 2"
               ]
             }
           ],
@@ -602,6 +614,17 @@
               },
               "free_text": [
                 " SD:decay-data were added from Subent 1"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: ERR-S-> DATA-ERR replaced.",
+                " STATUS updated."
               ]
             }
           ],
@@ -641,7 +664,7 @@
             "heading": [
               "MASS",
               "DATA",
-              "ERR-S",
+              "DATA-ERR",
               "DECAY-FLAG"
             ],
             "unit": [
@@ -677,12 +700,12 @@
         {
           "SUBENT": {
             "N1": "30797003",
-            "N2": 20010629,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -721,11 +744,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.G.C.Nair+",
+                "reference": {
+                  "code": "J,JRN,91,73,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "91",
+                      "part": null,
+                      "issue": null,
+                      "page": "73"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                " data taken from Table 3 of main publication."
+                " Table 3"
               ]
             },
             {
@@ -739,13 +776,36 @@
                 "reference": null
               },
               "free_text": [
-                " derived from cumulative yields using",
-                "Wahl's charge distribution systematics and constant",
-                "distribution width of 0.56 (A.C.Wahl et al, 2nd IAEA",
-                "Symposium on Physics and Chemistry of Fission,",
-                "Vienna, Austria, 28 July-1 August 1969, proceedings,",
-                "page 813) and Zp calculated according to C.D.Coryell",
-                "et al (Can.J.Chem.39(1961)646)."
+                " Cumulative yield"
+              ]
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "CHGDS"
+              ],
+              "free_text": [
+                " Wahl's charge distribution systematics and",
+                " constant distribution width of 0.56 (A.C.Wahl et al,",
+                " 2nd IAEA Symposium on Physics and Chemistry of",
+                " Fission, Vienna, Austria, 28 July-1 August 1969,",
+                " proceedings, page 813) and Zp calculated according",
+                " to C.D.Coryell et al (Can.J.Chem.39(1961)646)."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: ERR-S-> DATA-ERR replaced.",
+                " ANALYSIS added. STATUS updated."
               ]
             }
           ],
@@ -768,7 +828,7 @@
             "heading": [
               "MASS",
               "DATA",
-              "ERR-S"
+              "DATA-ERR"
             ],
             "unit": [
               "NO-DIM",
@@ -800,12 +860,12 @@
         {
           "SUBENT": {
             "N1": "30797004",
-            "N2": 20090821,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "3139"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -896,6 +956,82 @@
               ]
             }
           ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "40-ZR-97",
+                "half-life": null,
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      743.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "43-TC-104",
+                "half-life": null,
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      358.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "MONIT-REF": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "subentry_number": null,
+                "author": "B.F.Rider",
+                "reference": {
+                  "code": "R,NEDO-12154-3(C),1981",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "NEDO-",
+                      "number": "12154-3(C)",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null,
+                      "version": null,
+                      "material_number": null
+                    },
+                    "date": 1981
+                  }
+                }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -981,11 +1117,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.G.C.Nair+",
+                "reference": {
+                  "code": "J,JRN,91,73,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "91",
+                      "part": null,
+                      "issue": null,
+                      "page": "73"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                " data taken from Table 2 of main publication."
+                " Table 2"
               ]
             }
           ],
@@ -998,6 +1148,17 @@
               },
               "free_text": [
                 " SD:decay-data were added from Subent 1"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: ERR-S-> DATA-ERR replaced.",
+                " STATUS updated."
               ]
             }
           ],
@@ -1037,7 +1198,7 @@
             "heading": [
               "MASS",
               "DATA",
-              "ERR-S",
+              "DATA-ERR",
               "DECAY-FLAG"
             ],
             "unit": [
@@ -1079,12 +1240,12 @@
         {
           "SUBENT": {
             "N1": "30797005",
-            "N2": 20010629,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -1123,11 +1284,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.G.C.Nair+",
+                "reference": {
+                  "code": "J,JRN,91,73,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "91",
+                      "part": null,
+                      "issue": null,
+                      "page": "73"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                " data taken from Table 3 of main publication."
+                " Table 3"
               ]
             },
             {
@@ -1141,13 +1316,36 @@
                 "reference": null
               },
               "free_text": [
-                " derived from cumulative yields using",
-                "Wahl's charge distribution systematics and constant",
-                "distribution width of 0.56 (A.C.Wahl et al, 2nd IAEA",
-                "Symposium on Physics and Chemistry of Fission,",
-                "Vienna, Austria, 28 July-1 August 1969, proceedings,",
-                "page 813) and Zp calculated according to C.D.Coryell",
-                "et al (Can.J.Chem.39(1961)646)."
+                " Cumulative yield"
+              ]
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "CHGDS"
+              ],
+              "free_text": [
+                " Wahl's charge distribution systematics and",
+                " constant distribution width of 0.56 (A.C.Wahl et al,",
+                " 2nd IAEA Symposium on Physics and Chemistry of",
+                " Fission, Vienna, Austria, 28 July-1 August 1969,",
+                " proceedings, page 813) and Zp calculated according",
+                " to C.D.Coryell et al (Can.J.Chem.39(1961)646)."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: ERR-S-> DATA-ERR replaced.",
+                " ANALYSIS added. STATUS updated."
               ]
             }
           ],
@@ -1170,7 +1368,7 @@
             "heading": [
               "MASS",
               "DATA",
-              "ERR-S"
+              "DATA-ERR"
             ],
             "unit": [
               "NO-DIM",
@@ -1207,12 +1405,12 @@
         {
           "SUBENT": {
             "N1": "30797006",
-            "N2": 20090821,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "3139"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
@@ -1303,6 +1501,82 @@
               ]
             }
           ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "40-ZR-97",
+                "half-life": null,
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      743.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "43-TC-104",
+                "half-life": null,
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      358.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "MONIT-REF": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "subentry_number": null,
+                "author": "B.F.Rider",
+                "reference": {
+                  "code": "R,NEDO-12154-3(C),1981",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "NEDO-",
+                      "number": "12154-3(C)",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null,
+                      "version": null,
+                      "material_number": null
+                    },
+                    "date": 1981
+                  }
+                }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -1388,12 +1662,26 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.G.C.Nair+",
+                "reference": {
+                  "code": "J,JRN,91,73,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "91",
+                      "part": null,
+                      "issue": null,
+                      "page": "73"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                " data taken from Table 2 of main publication",
-                " except the error for the Ru-109 yield, which was",
+                " Table 2",
+                " The error for the Ru-109 yield, which was",
                 " taken from the 83Mysore conf (see COMMENT)."
               ]
             }
@@ -1403,12 +1691,12 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "by compiler: the error for the Ru-109 yield given",
-                "in Table 2 of the main publication was 0.98 which",
-                "seems to be wromg as it is unreasonably high,",
-                "differs from the ones given in the other",
-                "publications and is in conflict with the error",
-                "of the chain yield."
+                "By compiler: the error for the Ru-109 yield given",
+                " in Table 2 of the main publication was 0.98 which",
+                " seems to be wrong as it is unreasonably high,",
+                " differs from the ones given in the other",
+                " publications and is in conflict with the error",
+                " of the chain yield."
               ]
             }
           ],
@@ -1421,6 +1709,17 @@
               },
               "free_text": [
                 " SD:decay-data were added from Subent 1"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: ERR-S-> DATA-ERR replaced.",
+                " STATUS updated."
               ]
             }
           ],
@@ -1460,7 +1759,7 @@
             "heading": [
               "MASS",
               "DATA",
-              "ERR-S",
+              "DATA-ERR",
               "DECAY-FLAG"
             ],
             "unit": [
@@ -1502,25 +1801,25 @@
         {
           "SUBENT": {
             "N1": "30797007",
-            "N2": 20010629,
+            "N2": 20260818,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "92-U-235(N,F)MASS,CHN,FY,,SPA",
+                "code": "94-PU-239(N,F)MASS,CHN,FY,,SPA",
                 "code_unit": [
                   {
-                    "unit": "92-U-235(N,F)MASS,CHN,FY,,SPA",
+                    "unit": "94-PU-239(N,F)MASS,CHN,FY,,SPA",
                     "field": {
-                      "reaction": "92-U-235(N,F)MASS",
-                      "target": "92-U-235",
+                      "reaction": "94-PU-239(N,F)MASS",
+                      "target": "94-PU-239",
                       "projectile": "N",
                       "process": "F",
                       "product": "MASS",
@@ -1546,11 +1845,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "A.G.C.Nair+",
+                "reference": {
+                  "code": "J,JRN,91,73,1985",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "91",
+                      "part": null,
+                      "issue": null,
+                      "page": "73"
+                    },
+                    "date": 1985
+                  }
+                }
               },
               "free_text": [
-                " data taken from Table 3 of main publication."
+                " Table 3"
               ]
             },
             {
@@ -1564,13 +1877,37 @@
                 "reference": null
               },
               "free_text": [
-                " derived from cumulative yields using",
-                "Wahl's charge distribution systematics and constant",
-                "distribution width of 0.56 (A.C.Wahl et al, 2nd IAEA",
-                "Symposium on Physics and Chemistry of Fission,",
-                "Vienna, Austria, 28 July-1 August 1969, proceedings,",
-                "page 813) and Zp calculated according to C.D.Coryell",
-                "et al (Can.J.Chem.39(1961)646)."
+                " Cumulative yields"
+              ]
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "CHGDS"
+              ],
+              "free_text": [
+                " Wahl's charge distribution systematics and",
+                " constant distribution width of 0.56 (A.C.Wahl et al,",
+                " 2nd IAEA Symposium on Physics and Chemistry of",
+                " Fission, Vienna, Austria, 28 July-1 August 1969,",
+                " proceedings, page 813) and Zp calculated according",
+                " to C.D.Coryell et al (Can.J.Chem.39(1961)646)."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260818,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF1: 92-U-235->94-PU-239",
+                " replaced. DATA: ERR-S-> DATA-ERR replaced.",
+                " ANALYSIS added. STATUS updated."
               ]
             }
           ],
@@ -1593,7 +1930,7 @@
             "heading": [
               "MASS",
               "DATA",
-              "ERR-S"
+              "DATA-ERR"
             ],
             "unit": [
               "NO-DIM",

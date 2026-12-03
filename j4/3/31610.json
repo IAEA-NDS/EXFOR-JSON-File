@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:34:14+0000",
+  "time_stamp": "2026-12-03T08:08:09+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31610",
-        "N2": 20080715,
+        "N2": 20260710,
         "alteration_flag": " ",
-        "transmission_identification": "3128"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31610001",
-            "N2": 20080715,
+            "N2": 20260710,
             "alteration_flag": " ",
-            "transmission_identification": "3128"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 14,
+            "N1": 15,
             "N2": 0
           },
           "TITLE": [
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "Cross section measurements for 75As isotope at",
-                "neutron energies from 13.5 to 14.8 MeV"
+                " neutron energies from 13.5 to 14.8 MeV"
               ]
             }
           ],
@@ -99,10 +99,25 @@
                 "institute": "3CPRNPC"
               },
               "free_text": [
-                " K-400 Neutron Generator at Institute of",
-                "Nuclear Physics and Chemistry, China Academy of",
-                "Engineering Physics (CAEP) and lasted 2-3 h with a",
-                "yield of 4 to 5 x 10**10 n/s."
+                " K-400 Neutron Generator"
+              ]
+            }
+          ],
+          "INC-SOURCE": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "incident_source": [
+                  "D-T"
+                ],
+                "reaction": null
+              },
+              "free_text": [
+                "Neutrons in the 14 MeV region were produced by",
+                " means of the T(d,n)4He reaction with a deuteron",
+                " beam of 134 keV and beam current of 230 mu-A.",
+                " The solid tritium-titanium (T-Ti) target",
+                " used in the generator was about 2.18 mg/cm2 thick."
               ]
             }
           ],
@@ -112,10 +127,10 @@
               "coded_information": null,
               "free_text": [
                 "The As2S2 powder of 99.9% purity is made into",
-                "circular thin samples with a diameter of 20 mm and",
-                "thickness of 3-5 mm and were sandwiched between",
-                "disks of thin Al of the same diameter, all the Al",
-                "metals with purities better than 99.99%."
+                " circular thin samples with a diameter of 20 mm and",
+                " thickness of 3-5 mm and were sandwiched between",
+                " disks of thin Al of the same diameter, all the Al",
+                " metals with purities better than 99.99%."
               ]
             }
           ],
@@ -127,10 +142,10 @@
               ],
               "free_text": [
                 " well-calibrated GEM-60P coaxial high-purity",
-                "germanium (HPGe) ORTEC detector (crystal diam. 70.1 mm,",
-                "crystal length 72.3 mm) with a relative efficiency",
-                "of 68% and an energy resolution of 1.69 keV FWHM at",
-                "1.33 MeV."
+                " germanium ORTEC detector (crystal diam. 70.1 mm,",
+                " crystal length 72.3 mm) with a relative efficiency",
+                " of 68% and an energy resolution of 1.69 keV FWHM at",
+                " 1.33 MeV."
               ]
             }
           ],
@@ -200,16 +215,16 @@
                 "subentry_number": null,
                 "author": "M.Wagner+",
                 "reference": {
-                  "code": "B,PH-DAT,13-5,1990",
+                  "code": "B,PH-DAT,13-5,,1990",
                   "field": {
                     "reference_type": "B",
                     "reference": {
                       "code": "PH-DAT",
                       "number": null,
-                      "volume": null,
+                      "volume": "13-5",
                       "part": null,
                       "issue": null,
-                      "page": null,
+                      "page": "",
                       "version": null,
                       "material_number": null
                     },
@@ -222,21 +237,15 @@
               ]
             }
           ],
-          "INC-SOURCE": [
+          "METHOD": [
             {
               "pointer": "",
-              "coded_information": {
-                "incident_source": [
-                  "D-T"
-                ],
-                "reaction": null
-              },
+              "coded_information": [
+                "ACTIV"
+              ],
               "free_text": [
-                "Neutrons in the 14 MeV region were produced by",
-                "means of the T(d, n)4He reaction with a deuteron",
-                "beam of 134 keV and beam current of 230 mu-A.",
-                "The solid tritium-titanium (T-Ti) target",
-                "used in the generator was about 2.18 mg/cm2 thick."
+                " Irradiation lasted 2-3 h with a yield of",
+                " ~4 to 5 x 10**10 n/s."
               ]
             }
           ],
@@ -250,24 +259,21 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Total error includes:",
-                " * The calibration of HPGe detector 2%,",
-                " * statistical uncertainties 0.3-4.1%,",
-                " * uncertainties of the cross section for the",
-                "   reference reaction 27Al(n,a)24Na - 1-2%",
-                " * uncertainties in sample weights +- 0.1%"
+                " Total uncertainties includes:",
+                "Uncertainties of the cross section for the",
+                "   reference reaction 27Al(n,a)24Na - 1-2%"
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "heading": "EN-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
+                "heading": "ERR-S",
+                "minimum_value": 0.3,
+                "maximum_value": 4.1,
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in incident energy"
+                " Statistical uncertainties 0.3-4.1%"
               ]
             },
             {
@@ -291,7 +297,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in sample weights."
+                " Uncertainty in sample weights 0.1%"
               ]
             }
           ],
@@ -303,11 +309,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Fei Tuo+",
+                "reference": {
+                  "code": "J,NIM/B,264,235,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "264",
+                      "part": null,
+                      "issue": null,
+                      "page": "235"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " tbl.2 from ref."
+                " Table 2"
               ]
             },
             {
@@ -322,7 +342,7 @@
               },
               "free_text": [
                 " Entry approved by Xiangzhong Kong and",
-                "                                       Liangyong Zhao"
+                "                                Liangyong Zhao"
               ]
             }
           ],
@@ -335,6 +355,17 @@
               },
               "free_text": [
                 ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Entry revised. STATUS, ERR-ANALYS,",
+                " updated and METHOD added in 001."
               ]
             }
           ],
@@ -378,12 +409,12 @@
         {
           "SUBENT": {
             "N1": "31610002",
-            "N2": 20080715,
+            "N2": 20260710,
             "alteration_flag": " ",
-            "transmission_identification": "3128"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -441,6 +472,18 @@
               ]
             }
           ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA: EN-ERR deleted"
+              ]
+            }
+          ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
@@ -450,10 +493,9 @@
             "N2": 0
           },
           "DATA": {
-            "N1": 6,
+            "N1": 5,
             "N2": 3,
             "pointer": [
-              "",
               "",
               "",
               "",
@@ -462,14 +504,12 @@
             ],
             "heading": [
               "EN",
-              "EN-ERR",
               "DATA",
               "ERR-T",
               "MONIT",
               "MONIT-ERR"
             ],
             "unit": [
-              "MEV",
               "MEV",
               "MB",
               "MB",
@@ -479,7 +519,6 @@
             "value": [
               [
                 14.8,
-                0.2,
                 997.0,
                 44.4,
                 112.0,
@@ -487,7 +526,6 @@
               ],
               [
                 14.1,
-                0.2,
                 771.0,
                 34.4,
                 121.6,
@@ -495,7 +533,6 @@
               ],
               [
                 13.5,
-                0.2,
                 615.0,
                 28.0,
                 125.7,
@@ -515,12 +552,12 @@
         {
           "SUBENT": {
             "N1": "31610003",
-            "N2": 20080715,
+            "N2": 20260710,
             "alteration_flag": " ",
-            "transmission_identification": "3128"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -593,6 +630,18 @@
               ]
             }
           ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA: EN-ERR deleted"
+              ]
+            }
+          ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
@@ -602,10 +651,9 @@
             "N2": 0
           },
           "DATA": {
-            "N1": 6,
+            "N1": 5,
             "N2": 3,
             "pointer": [
-              "",
               "",
               "",
               "",
@@ -614,14 +662,12 @@
             ],
             "heading": [
               "EN",
-              "EN-ERR",
               "DATA",
               "ERR-T",
               "MONIT",
               "MONIT-ERR"
             ],
             "unit": [
-              "MEV",
               "MEV",
               "MB",
               "MB",
@@ -631,7 +677,6 @@
             "value": [
               [
                 14.8,
-                0.2,
                 19.6,
                 0.9,
                 112.0,
@@ -639,7 +684,6 @@
               ],
               [
                 14.1,
-                0.2,
                 20.8,
                 0.9,
                 121.6,
@@ -647,7 +691,6 @@
               ],
               [
                 13.5,
-                0.2,
                 14.9,
                 0.7,
                 125.7,
@@ -667,12 +710,12 @@
         {
           "SUBENT": {
             "N1": "31610004",
-            "N2": 20080715,
+            "N2": 20260710,
             "alteration_flag": " ",
-            "transmission_identification": "3128"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -708,22 +751,7 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "31-GA-72-M",
-                "half-life": {
-                  "value": 39.7,
-                  "unit": "MSEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "31-GA-72-G",
+                "nuclide": "31-GA-72",
                 "half-life": {
                   "value": 14.1,
                   "unit": "HR"
@@ -745,6 +773,19 @@
               ]
             }
           ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: 31-GA-72-M ->31-GA-72-L;",
+                " 31-GA-72-G->31-GA-72 replaced. DATA: EN-ERR deleted"
+              ]
+            }
+          ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
@@ -754,10 +795,9 @@
             "N2": 0
           },
           "DATA": {
-            "N1": 6,
+            "N1": 5,
             "N2": 3,
             "pointer": [
-              "",
               "",
               "",
               "",
@@ -766,14 +806,12 @@
             ],
             "heading": [
               "EN",
-              "EN-ERR",
               "DATA",
               "ERR-T",
               "MONIT",
               "MONIT-ERR"
             ],
             "unit": [
-              "MEV",
               "MEV",
               "MB",
               "MB",
@@ -783,7 +821,6 @@
             "value": [
               [
                 14.8,
-                0.2,
                 10.11,
                 0.46,
                 112.0,
@@ -791,7 +828,6 @@
               ],
               [
                 14.1,
-                0.2,
                 9.58,
                 0.43,
                 121.6,
@@ -799,7 +835,6 @@
               ],
               [
                 13.5,
-                0.2,
                 6.49,
                 0.29,
                 125.7,

@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:24:04+0000",
+  "time_stamp": "2026-12-03T08:07:48+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30351",
-        "N2": 20091116,
+        "N2": 20260706,
         "alteration_flag": " ",
-        "transmission_identification": "3143"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30351001",
-            "N2": 20091116,
+            "N2": 20260706,
             "alteration_flag": " ",
-            "transmission_identification": "3143"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 14,
+            "N1": 13,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                " Determination of isomer cross-section ratio for (n,g)",
-                " reaction on Te-120 using a radiochemical method."
+                "Determination of isomer cross-section ratio for (n,g)",
+                " reaction on 120Te using a radiochemical method"
               ]
             }
           ],
@@ -68,10 +68,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "J,RRL,25,327,197605",
+                "code": "J,RRL,25,327,1976",
                 "code_unit": [
                   {
-                    "unit": "J,RRL,25,327,197605",
+                    "unit": "J,RRL,25,327,1976",
                     "doi": null,
                     "field": {
                       "reference_type": "J",
@@ -83,7 +83,7 @@
                         "issue": null,
                         "page": "327"
                       },
-                      "date": 197605
+                      "date": 1976
                     }
                   }
                 ],
@@ -141,6 +141,17 @@
               ]
             }
           ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "GELI"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "METHOD": [
             {
               "pointer": "",
@@ -149,7 +160,7 @@
               ],
               "free_text": [
                 " Activation.",
-                " Author's note:  Since chemical changes occuring in",
+                " Author's note:  Since chemical changes occurring in",
                 " molecules where an atom is affected by an internally",
                 " converted isomeric transition can be detected, it is",
                 " possible to use the difference in the oxidation",
@@ -161,29 +172,7 @@
                 " as Te-121m and Te-121g) to telluric acid gives",
                 " 'hexavalent' tellurium in both metastable and ground",
                 " state species, whereas isomeric transition produces",
-                " 'tetravalent' ground state species. ="
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Ge(Li) detector."
-              ]
-            }
-          ],
-          "PART-DET": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "DG"
-              ],
-              "free_text": [
-                " Decay gammas."
+                " 'tetravalent' ground state species."
               ]
             }
           ],
@@ -207,11 +196,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Jimenez+",
+                "reference": {
+                  "code": "J,RRL,25,327,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RRL",
+                      "number": null,
+                      "volume": "25",
+                      "part": null,
+                      "issue": null,
+                      "page": "327"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Radiochem.Radioanal.Letters,25(5/6)(1976)327."
+                " Text (p.333)"
               ]
             },
             {
@@ -272,6 +275,16 @@
               "free_text": [
                 " On. 3MEXCNM -> 3MEXINI and 3MEXMEX added"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260706,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Revision in 002. STATUS updated in 001"
+              ]
             }
           ],
           "ENDBIB": {
@@ -290,12 +303,12 @@
         {
           "SUBENT": {
             "N1": "30351002",
-            "N2": 20090115,
+            "N2": 20260706,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -331,7 +344,7 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "52-TE-121-M1",
+                "nuclide": "52-TE-121-M",
                 "half-life": {
                   "value": 150.0,
                   "unit": "D"
@@ -369,7 +382,19 @@
               },
               "free_text": [
                 " Relative deviation from the mean value of",
-                "a set of several identical experiments."
+                " a set of several identical experiments."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260706,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: M1->M replaced"
               ]
             }
           ],

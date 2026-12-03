@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:36:22+0000",
+  "time_stamp": "2026-12-03T08:08:12+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31773",
-        "N2": 20170602,
+        "N2": 20260610,
         "alteration_flag": " ",
-        "transmission_identification": "3179"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31773001",
-            "N2": 20170602,
+            "N2": 20260610,
             "alteration_flag": " ",
-            "transmission_identification": "3179"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 15,
+            "N1": 13,
             "N2": 0
           },
           "TITLE": [
@@ -27,8 +27,8 @@
               "coded_information": null,
               "free_text": [
                 "Neutron capture cross section measurements and",
-                "theoretical calculation for the 186W(n,gamma)187W",
-                "reaction"
+                " theoretical calculation for the 186W(n,gamma)187W",
+                " reaction"
               ]
             }
           ],
@@ -82,7 +82,7 @@
               },
               "free_text": [
                 "",
-                "#doi:10.1515/react-2016-2635"
+                "#doi:10.1515/ract-2016-2635"
               ]
             }
           ],
@@ -100,26 +100,6 @@
               ]
             }
           ],
-          "FLAG": [
-            {
-              "pointer": "",
-              "coded_information": [
-                1.0
-              ],
-              "free_text": [
-                " Data obtained using Am-Be source."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                2.0
-              ],
-              "free_text": [
-                " Data obtained using the research reactor."
-              ]
-            }
-          ],
           "INC-SOURCE": [
             {
               "pointer": "",
@@ -131,8 +111,8 @@
               },
               "free_text": [
                 " Am-Be source 5 Ci 241Am activity surrounded",
-                "by a cylinder of paraffin wax for moderation of fast",
-                "neutrons."
+                " by a cylinder of paraffin wax for moderation of fast",
+                " neutrons."
               ]
             },
             {
@@ -153,8 +133,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Am-Be source neutron flux shape alpha value=0.06",
-                "Reactor neutron flux shape alpha value = -0.05"
+                "Am-Be source neutron flux shape alpha value is 0.06;",
+                "reactor neutron flux shape alpha value = -0.05"
               ]
             }
           ],
@@ -168,7 +148,18 @@
               },
               "free_text": [
                 " Natural tungsten metallic foils,",
-                "10 mm2 in area by 0.2 mm in thickness."
+                " 10 mm2 in area by 0.2 mm in thickness."
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "HPGE"
+              ],
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -192,29 +183,114 @@
               ]
             }
           ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "HPGE"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "CORRECTION": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "Corrections were applied for:",
-                "-Cadmium correction factor",
-                "-Thermal neutron self-shielding factor",
-                "-Westcott correction factor",
-                " 197Au(n,gamma)198Au = 1.006",
-                " 186W(n,gamma)187W = 1.002",
-                "-Cadmium transmission factor for epithermal neutrons."
+                ". Cadmium correction factor",
+                ". Thermal neutron self-shielding factor",
+                ". Westcott correction factor",
+                "197Au(n,gamma)198Au = 1.006",
+                "186W(n,gamma)187W = 1.002",
+                ". Cadmium transmission factor for epithermal neutrons."
+              ]
+            }
+          ],
+          "FLAG": [
+            {
+              "pointer": "",
+              "coded_information": [
+                1.0
+              ],
+              "free_text": [
+                " Data obtained using Am-Be source."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                2.0
+              ],
+              "free_text": [
+                " Data obtained using the research reactor."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20170602,
+                "history": "C"
+              },
+              "free_text": [
+                " VS."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Entry revised. DOI code corrected and",
+                " DECAY-MON, DECAY-DATA were shifted from 001 to",
+                " 002-003."
+              ]
+            }
+          ],
+          "ENDBIB": {
+            "N1": 0,
+            "N2": 0
+          },
+          "NOCOMMON": {
+            "N1": 0,
+            "N2": 0
+          },
+          "ENDSUBENT": {
+            "N1": 0,
+            "N2": 0
+          }
+        },
+        {
+          "SUBENT": {
+            "N1": "31773002",
+            "N2": 20260610,
+            "alteration_flag": " ",
+            "transmission_identification": "3225"
+          },
+          "BIB": {
+            "N1": 7,
+            "N2": 0
+          },
+          "REACTION": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "74-W-186(N,G)74-W-187,,SIG",
+                "code_unit": [
+                  {
+                    "unit": "74-W-186(N,G)74-W-187,,SIG",
+                    "field": {
+                      "reaction": "74-W-186(N,G)74-W-187",
+                      "target": "74-W-186",
+                      "projectile": "N",
+                      "process": "G",
+                      "product": "74-W-187",
+                      "quantity": ",SIG",
+                      "data_type": null,
+                      "general_quantity_modifier": null,
+                      "quantity_236": ",SIG"
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -254,97 +330,6 @@
               ]
             }
           ],
-          "DECAY-MON": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "79-AU-198-G",
-                "half-life": {
-                  "value": 2.69,
-                  "unit": "D"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      411.8
-                    ],
-                    "intensity": 0.9558
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "HISTORY": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "date": 20170602,
-                "history": "C"
-              },
-              "free_text": [
-                " VS."
-              ]
-            }
-          ],
-          "ENDBIB": {
-            "N1": 0,
-            "N2": 0
-          },
-          "NOCOMMON": {
-            "N1": 0,
-            "N2": 0
-          },
-          "ENDSUBENT": {
-            "N1": 0,
-            "N2": 0
-          }
-        },
-        {
-          "SUBENT": {
-            "N1": "31773002",
-            "N2": 20170602,
-            "alteration_flag": " ",
-            "transmission_identification": "3179"
-          },
-          "BIB": {
-            "N1": 4,
-            "N2": 0
-          },
-          "REACTION": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "74-W-186(N,G)74-W-187,,SIG",
-                "code_unit": [
-                  {
-                    "unit": "74-W-186(N,G)74-W-187,,SIG",
-                    "field": {
-                      "reaction": "74-W-186(N,G)74-W-187",
-                      "target": "74-W-186",
-                      "projectile": "N",
-                      "process": "G",
-                      "product": "74-W-187",
-                      "quantity": ",SIG",
-                      "data_type": null,
-                      "general_quantity_modifier": null,
-                      "quantity_236": ",SIG"
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "MONITOR": [
             {
               "pointer": "",
@@ -376,6 +361,33 @@
               ]
             }
           ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "79-AU-198-G",
+                "half-life": {
+                  "value": 2.69,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      411.8
+                    ],
+                    "intensity": 0.9558
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -387,7 +399,7 @@
               },
               "free_text": [
                 " The total uncertainties were estimated from",
-                "the following partial uncertainties:"
+                " the following partial uncertainties:"
               ]
             },
             {
@@ -399,8 +411,8 @@
                 "correlation_property": null
               },
               "free_text": [
-                " absolute abundance of the used gamma-",
-                "lines (1-3%)"
+                " Absolute abundance of the used gamma-",
+                " lines (1-3%)"
               ]
             },
             {
@@ -412,8 +424,8 @@
                 "correlation_property": null
               },
               "free_text": [
-                " determination of the peak areas",
-                "including statistical errors (1-4%)"
+                " Determination of the peak areas",
+                " including statistical errors (1-4%)"
               ]
             },
             {
@@ -425,7 +437,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " sample mass 2%"
+                " Sample mass 2%"
               ]
             },
             {
@@ -437,7 +449,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " detector efficiency"
+                " Detector efficiency"
               ]
             },
             {
@@ -449,7 +461,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                ""
+                " Monitor cross section"
               ]
             }
           ],
@@ -461,11 +473,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Al-Abyad+",
+                "reference": {
+                  "code": "J,RCA,105,347,2017",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "105",
+                      "part": null,
+                      "issue": null,
+                      "page": "347"
+                    },
+                    "date": 2017
+                  }
+                }
               },
               "free_text": [
-                " Table 3 of Radiochim.Acta105(2017)347."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated and DECAY-MON,",
+                "  DECAY-DATA added"
               ]
             }
           ],
@@ -548,12 +587,12 @@
         {
           "SUBENT": {
             "N1": "31773003",
-            "N2": 20170602,
+            "N2": 20260610,
             "alteration_flag": " ",
-            "transmission_identification": "3179"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
@@ -578,6 +617,42 @@
                   }
                 ],
                 "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "74-W-187",
+                "half-life": {
+                  "value": 23.72,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      479.5
+                    ],
+                    "intensity": 0.218
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      685.8
+                    ],
+                    "intensity": 0.273
+                  }
+                ]
               },
               "free_text": [
                 ""
@@ -676,6 +751,33 @@
               ]
             }
           ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "79-AU-198-G",
+                "half-life": {
+                  "value": 2.69,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      411.8
+                    ],
+                    "intensity": 0.9558
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -687,7 +789,7 @@
               },
               "free_text": [
                 " The total uncertainties were estimated from",
-                "the following partial uncertainties:"
+                " the following partial uncertainties:"
               ]
             },
             {
@@ -699,8 +801,8 @@
                 "correlation_property": null
               },
               "free_text": [
-                " absolute abundance of the used gamma-",
-                "lines (1-3%)"
+                " Absolute abundance of the used gamma-",
+                " lines (1-3%)"
               ]
             },
             {
@@ -712,8 +814,8 @@
                 "correlation_property": null
               },
               "free_text": [
-                " determination of the peak areas",
-                "including statistical errors (1-4%)"
+                " Determination of the peak areas",
+                " including statistical errors (5-14%)"
               ]
             },
             {
@@ -725,7 +827,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " sample mass 2%"
+                " Sample mass 2%"
               ]
             },
             {
@@ -737,7 +839,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " detector efficiency"
+                " Detector efficiency"
               ]
             },
             {
@@ -749,7 +851,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " cadmium correction factor (2.3-3.5%)"
+                " Cadmium correction factor (2.3-3.5%)"
               ]
             },
             {
@@ -761,7 +863,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " cadmium ratio (1.5,2.5%)"
+                " Cadmium ratio (1.5,2.5%)"
               ]
             },
             {
@@ -773,7 +875,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                ""
+                " Monitor cross section"
               ]
             }
           ],
@@ -785,11 +887,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Al-Abyad+",
+                "reference": {
+                  "code": "J,RCA,105,347,2017",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "RCA",
+                      "number": null,
+                      "volume": "105",
+                      "part": null,
+                      "issue": null,
+                      "page": "347"
+                    },
+                    "date": 2017
+                  }
+                }
               },
               "free_text": [
-                " Table 4 of Radiochim.Acta105(2017)347."
+                " Table 4"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260611,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated and DECAY-MON,",
+                "  DECAY-DATA added"
               ]
             }
           ],

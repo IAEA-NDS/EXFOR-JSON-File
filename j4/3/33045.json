@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:42:36+0000",
+  "time_stamp": "2026-12-03T08:08:34+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "33045",
-        "N2": 20130524,
+        "N2": 20260616,
         "alteration_flag": " ",
-        "transmission_identification": "3160"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "33045001",
-            "N2": 20130524,
+            "N2": 20260616,
             "alteration_flag": " ",
-            "transmission_identification": "3160"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 10,
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "Measurement of 56Fe(n,p)56Mn reaction cross-section",
-                "at En = 5.9,9.85,14.8 and 15.5 MeV."
+                " at En=5.9,9.85,14.8 and 15.5 MeV."
               ]
             }
           ],
@@ -57,19 +57,11 @@
               "coded_information": [
                 "3INDPOO",
                 "3INDTRM",
-                "3INDBDA"
+                "3INDBDA",
+                "3INDMNP"
               ],
               "free_text": [
                 ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "3INDIND"
-              ],
-              "free_text": [
-                " Manipal University,Manipal"
               ]
             }
           ],
@@ -111,12 +103,9 @@
                 "HPGE"
               ],
               "free_text": [
-                " An 80 cm**3 HPGe detector coupled to a PC-",
-                "based 4K channel analyser. The energy resolution was",
-                "1.8 keV at 1.33 MeV gamma-ray energy of 60Co. The",
-                "photo-peak efficiency of the HPGe detector was",
-                "determined using standard gamma-ray sources such as",
-                "152Eu and 133Ba."
+                " An 80 cm3 HPGe detector with a 4K-channel",
+                " analyzer achieved 1.8 keV resolution at 1.33 MeV and",
+                " was calibrated using 152Eu and 133Ba sources."
               ]
             }
           ],
@@ -126,7 +115,7 @@
               "coded_information": null,
               "free_text": [
                 "The gamma peak areas were obtained by using PHAST",
-                "and GENIE-2K peak fitting programs."
+                " and GENIE-2K peak fitting programs."
               ]
             }
           ],
@@ -166,7 +155,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in decay data (~2%)"
+                " Decay data (~2%)"
               ]
             },
             {
@@ -178,8 +167,8 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in efficiency and energy",
-                "calibration of the detector (~3%)"
+                " Efficiency and energy calibration of the",
+                " detector (~3%)"
               ]
             },
             {
@@ -191,7 +180,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in monitor cross-section (~2%)"
+                " Monitor cross-section (~2%)"
               ]
             },
             {
@@ -203,8 +192,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in self-absorption of",
-                "gamma-rays(~2%)"
+                " Self-absorption of gamma-rays(~2%)"
               ]
             },
             {
@@ -216,7 +204,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " Uncertainty in neutron flux estimation (~4%)"
+                " Neutron flux estimation (~4%)"
               ]
             }
           ],
@@ -226,7 +214,7 @@
               "coded_information": null,
               "free_text": [
                 "Theoretical calculations using TALYS-1.4 and",
-                "EMPIRE-2.19 have been performed."
+                " EMPIRE-2.19 have been performed."
               ]
             }
           ],
@@ -238,11 +226,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "V.K.Mulik",
+                "reference": {
+                  "code": "J,JRN,296,1321,2013",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JRN",
+                      "number": null,
+                      "volume": "296",
+                      "part": null,
+                      "issue": null,
+                      "page": "1321"
+                    },
+                    "date": 2013
+                  }
+                }
               },
               "free_text": [
-                " Table 2 of J. Rad. Nucl. Chem. 296(2013)1312"
+                " Table 2"
               ]
             },
             {
@@ -270,6 +272,17 @@
               "free_text": [
                 " Compiled by V.K.Mulik,University of Pune,",
                 "vikas.mulik4@gmail.com"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260616,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. INSTITUTE: 3INDMNP added, STATUS",
+                " updated. Revision in 002-003"
               ]
             }
           ],
@@ -325,12 +338,12 @@
         {
           "SUBENT": {
             "N1": "33045002",
-            "N2": 20130524,
+            "N2": 20260616,
             "alteration_flag": " ",
-            "transmission_identification": "3160"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 9,
+            "N1": 10,
             "N2": 0
           },
           "REACTION": [
@@ -381,6 +394,33 @@
                   }
                 ],
                 "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "25-MN-56",
+                "half-life": {
+                  "value": 2.57,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      846.7
+                    ],
+                    "intensity": 0.989
+                  }
+                ]
               },
               "free_text": [
                 ""
@@ -610,7 +650,7 @@
                 }
               },
               "free_text": [
-                " 15.5  MeV c.s."
+                " 15.5 MeV c.s."
               ]
             },
             {
@@ -670,33 +710,6 @@
               ]
             }
           ],
-          "DECAY-DATA": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-56",
-                "half-life": {
-                  "value": 2.57,
-                  "unit": "HR"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      846.7
-                    ],
-                    "intensity": 0.989
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "FACILITY": [
             {
               "pointer": "",
@@ -704,11 +717,10 @@
                 "facility": [
                   "VDGT"
                 ],
-                "institute": "3INDTRM"
+                "institute": "3INDTAT"
               },
               "free_text": [
-                " 14 UD BARC-TIFR Pelletron facility at",
-                "Mumbai,India."
+                " 14 UD BARC-TIFR Pelletron facility"
               ]
             }
           ],
@@ -722,18 +734,14 @@
                 "reaction": null
               },
               "free_text": [
-                " The neutron beam was produced from the 7Li(p,n)",
-                "reaction by using the proton beam. The thickness of",
-                "lithium and tantalum foils were 3.7 mg/cm**2 and",
-                "3.9 mg/cm**2 respectively. The In-Fe-U stack was",
-                "mounted at zero degree angle with respect to the proton",
-                "beam direction at a distance ~ 1.8-2 cm from the",
-                "location of the Ta-Li-Ta stack. The incident proton",
-                "beam of energies were 7.8,12 and 18 MeV respectively.",
+                " The neutron beam was produced by the 7Li(p,n)",
+                "  reaction by using the proton beam. The thickness of",
+                " lithium and tantalum foils were 3.7 mg/cm**2 and",
+                " 3.9 mg/cm**2 respectively.",
                 "The neutron flux were 3.03*10**6 n/cm2/s,",
-                "1.3*10**7 n/cm2/s and 1.53*10**7 n/cm2/s corresponding",
-                "to the average neutron energies of 5.9+-0.6, 9.85+-0.38",
-                "and 15.5+-0.7 MeV."
+                " 1.3*10**7 n/cm2/s and 1.53*10**7 n/cm2/s corresponding",
+                " to the average neutron energies of 5.9+/-0.6,",
+                " 9.85+/-0.38 and 15.5+/-0.7 MeV."
               ]
             }
           ],
@@ -746,25 +754,10 @@
                 "value": 0.91754
               },
               "free_text": [
-                " The Iron sample (with purity",
-                "~99.99%) in the form of thin metallic foil was used. A",
-                "known amount (60-170 mg) of the iron metal foil was",
-                "wrapped with 0.025 mm thick aluminum foil. Similarly, a",
-                "known amount of indium (141-156 mg) and uranium"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "nuclide": null,
-                "field_identifier": null,
-                "value": null
-              },
-              "free_text": [
-                " foil of the same size also wrapped",
-                "separately with 0.025 mm thick aluminum foil. The iron",
-                "foil was sandwiched between the In and U metal foil",
-                "and additionally wrapped with aluminum foil."
+                " High-purity (~99.99%) iron foil",
+                " (60-170 mg) was sandwiched between indium (141-156 mg)",
+                " and uranium (570-990 mg) foils. Each foil was",
+                " separately wrapped in 0.025 mm aluminum."
               ]
             }
           ],
@@ -776,10 +769,21 @@
                 "GSPEC"
               ],
               "free_text": [
-                " The samples were irradiated for 15,4 and",
-                "5 hrs corresponding to the average neutron energies of",
-                "5.9+-0.6, 9.85+-0.38 and 15.5+-0.7 MeV. The samples",
-                "were cooled for 3-5 hrs after the irradiation."
+                " Samples were irradiated for 15, 4, and",
+                " 5 hours at neutron energies of 5.9, 9.85, and",
+                " 15.5 MeV, then cooled for 3-5 hours."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260616,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. FACILITY: 3INDTRM->3INDTAT replaced."
               ]
             }
           ],
@@ -881,12 +885,12 @@
         {
           "SUBENT": {
             "N1": "33045003",
-            "N2": 20130524,
+            "N2": 20260616,
             "alteration_flag": " ",
-            "transmission_identification": "3160"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 9,
+            "N1": 10,
             "N2": 0
           },
           "REACTION": [
@@ -954,9 +958,7 @@
                 "institute": "3INDPOO"
               },
               "free_text": [
-                " An 8 curie tritium target was bombarded",
-                "by deuterium ions of energy ~ 175 keV at a deuteron",
-                "beam current ~ 80 uA."
+                " 14 MeV Neutron Generator"
               ]
             }
           ],
@@ -970,9 +972,9 @@
                 "reaction": null
               },
               "free_text": [
-                " The 14 MeV neutrons were produced through",
-                "3H(d,n)4He reaction(Q=17.6 MeV). The neutron flux was",
-                "1.6x10**7 n/cm2/s."
+                " Deuterium ion beam current on 8 Ci tritium target",
+                " was ~80 uA at 175 keV. The neutron generator has",
+                " neutron flux  1.6 x 10**7 n/cm2/s."
               ]
             }
           ],
@@ -985,9 +987,9 @@
                 "value": 0.91754
               },
               "free_text": [
-                " A known amount of Iron metal",
-                "foil(1.69 g)  wrapped with the super pure aluminum",
-                "foil(744 mg) sealed in a  polyethylene bag was used."
+                " Iron metal foil (1.69 g) was",
+                " wrapped with super-pure aluminum foil (744 mg) and",
+                " sealed in a polyethylene bag"
               ]
             }
           ],
@@ -999,9 +1001,8 @@
                 "GSPEC"
               ],
               "free_text": [
-                " The samples were irradiated for 30",
-                "mins. The samples were cooled for 4 mins after the",
-                "irradiation."
+                " Samples were irradiated for 30 min and",
+                " then cooled for 4 min after irradiation."
               ]
             }
           ],
@@ -1090,6 +1091,19 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260616,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. FACILITY and INC-SOURCE free text",
+                " information updated."
               ]
             }
           ],

@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:34:41+0000",
+  "time_stamp": "2026-12-03T08:08:10+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31656",
-        "N2": 20090206,
+        "N2": 20260710,
         "alteration_flag": " ",
-        "transmission_identification": "3133"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31656001",
-            "N2": 20090206,
+            "N2": 20260710,
             "alteration_flag": " ",
-            "transmission_identification": "3133"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 14,
+            "N1": 13,
             "N2": 0
           },
           "TITLE": [
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "Thermal neutron cross-section and resonance integral",
-                "of the 98Mo(n,gamma)99Mo reaction"
+                " of the 98Mo(n,gamma)99Mo reaction"
               ]
             }
           ],
@@ -58,21 +58,12 @@
               "pointer": "",
               "coded_information": [
                 "3VN IPH",
+                "3VN HUS",
                 "3KORKNU",
                 "3KORPUE"
               ],
               "free_text": [
                 ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "3VN VN"
-              ],
-              "free_text": [
-                " College of Natural Sciences, Hanoi National",
-                "University, 334 Nguyen Trai, Hanoi, Viet Nam"
               ]
             }
           ],
@@ -120,19 +111,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "TOF",
-                "PSD"
-              ],
-              "free_text": [
-                " the authors also used transmission method",
-                "lower-level discriminator"
-              ]
-            }
-          ],
           "INC-SOURCE": [
             {
               "pointer": "",
@@ -144,11 +122,11 @@
               },
               "free_text": [
                 " The photo-neutron target was composed of ten",
-                "Ta plates with a diameter of 4.9 cm and an effective",
-                "thickness of 7.4 cm. There was a 0.15 cm water gap",
-                "between Ta plates in order to cool the target",
-                "effectively. The housing of the target was made of",
-                "titanium."
+                " Ta plates with a diameter of 4.9 cm and an effective",
+                " thickness of 7.4 cm. There was a 0.15 cm water gap",
+                " between Ta plates in order to cool the target",
+                " effectively. The housing of the target was made of",
+                " titanium."
               ]
             }
           ],
@@ -158,16 +136,17 @@
               "coded_information": null,
               "free_text": [
                 "A high-purity (>99.99%) Mo foil with a natural isotopic",
-                "composition (92Mo 14.84%, 94Mo 9.25%, 95Mo 15.92%,",
-                "96Mo 16.68%, 97Mo 9.55%, 98Mo 24.13%, and 100Mo 9.63%)",
-                "was used for measuring the thermal neutron cross-sect.",
-                "and the resonance integral of the 98Mo(n,gamma)99Mo",
-                "reaction.",
+                " composition (92Mo 14.84%, 94Mo 9.25%, 95Mo 15.92%,",
+                " 96Mo 16.68%, 97Mo 9.55%, 98Mo 24.13%, and 100Mo 9.63%)",
+                " was used for measuring thermal neutron cross-section",
+                " and the resonance integral of the 98Mo(n,gamma)99Mo",
+                " reaction.",
                 "Natural Mo metallic foils were 12.7 mm in diameter and",
-                "0.1 mm in thickness. The Au and In metallic foils were",
-                "used as the comparator reactions and the neutron flux",
-                "monitors, respectively.",
+                " 0.1 mm in thickness. The Au and In metallic foils were",
+                " used as the comparator reactions and the neutron flux",
+                " monitors, respectively.",
                 "      Characteristics of Mo, Au and In foils:",
+                "+-----------------------------------------------------+",
                 " Foil Diam.(mm) Thick.(mm)  Weight (g)       Purity (%)",
                 " Au 1  12.7       0.03    0.0731+-0.0004      99.95",
                 " Au 2  12.7       0.03    0.0726+-0.0004      99.95",
@@ -178,7 +157,287 @@
                 " In 13 12.7       0.05    0.0471+-0.0004      99.99",
                 " In 14 12.7       0.05    0.0468+-0.0004      99.99",
                 " In 15 12.7       0.05    0.0472+-0.0004      99.99",
-                " In 16 12.7       0.05    0.0471+-0.0004      99.99"
+                " In 16 12.7       0.05    0.0471+-0.0004      99.99",
+                "+-----------------------------------------------------+"
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "HPGE"
+              ],
+              "free_text": [
+                " The gamma-ray spectrometer was a p-type",
+                " coaxial CANBERRA high-purity germanium-detector",
+                " with a diameter of 59.2 mm and a thickness of 30 mm."
+              ]
+            }
+          ],
+          "MONITOR": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "reaction": {
+                  "code": "49-IN-115(N,G)49-IN-116-M1+M2,,SIG",
+                  "code_unit": [
+                    {
+                      "unit": "49-IN-115(N,G)49-IN-116-M1+M2,,SIG",
+                      "field": {
+                        "reaction": "49-IN-115(N,G)49-IN-116-M1+M2",
+                        "target": "49-IN-115",
+                        "projectile": "N",
+                        "process": "G",
+                        "product": "49-IN-116-M1+M2",
+                        "quantity": ",SIG",
+                        "data_type": null,
+                        "general_quantity_modifier": null,
+                        "quantity_236": ",SIG"
+                      }
+                    }
+                  ],
+                  "unit_combination": "(%)"
+                }
+              },
+              "free_text": [
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "reaction": {
+                  "code": "13-AL-27(N,A)11-NA-24,,SIG",
+                  "code_unit": [
+                    {
+                      "unit": "13-AL-27(N,A)11-NA-24,,SIG",
+                      "field": {
+                        "reaction": "13-AL-27(N,A)11-NA-24",
+                        "target": "13-AL-27",
+                        "projectile": "N",
+                        "process": "A",
+                        "product": "11-NA-24",
+                        "quantity": ",SIG",
+                        "data_type": null,
+                        "general_quantity_modifier": null,
+                        "quantity_236": ",SIG"
+                      }
+                    }
+                  ],
+                  "unit_combination": "(%)"
+                }
+              },
+              "free_text": [
+                " The fast neutron flux was",
+                "also checked based on the well known reaction.)"
+              ]
+            }
+          ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "49-IN-116-M1",
+                "half-life": {
+                  "value": 54.41,
+                  "unit": "MIN"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      416.86
+                    ],
+                    "intensity": 0.277
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1097.3
+                    ],
+                    "intensity": 0.562
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1293.54
+                    ],
+                    "intensity": 0.844
+                  }
+                ]
+              },
+              "free_text": [
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "11-NA-24",
+                "half-life": {
+                  "value": 14.959,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1368.633
+                    ],
+                    "intensity": 1.0
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      2754.028
+                    ],
+                    "intensity": 0.9994
+                  }
+                ]
+              },
+              "free_text": [
+                "",
+                "The main nuclear data together with their uncertainties",
+                " for the nuclear reactions based on the table of",
+                " isotopes: NuDat2, The NuDat Program for Nuclear Data",
+                " on the Web, National Nuclear Center, Brookhaven",
+                " National Laboratory, Version 2.4, 2007.",
+                "  <http://www.nndc.bnl.gov/nudat2/>."
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "TOF",
+                "PSD"
+              ],
+              "free_text": [
+                " the authors also used transmission method",
+                " lower-level discriminator"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "Nguyen Van Do+",
+                "reference": {
+                  "code": "J,NIM/B,267,462,2009",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "267",
+                      "part": null,
+                      "issue": null,
+                      "page": "462"
+                    },
+                    "date": 2009
+                  }
+                }
+              },
+              "free_text": [
+                " Table 6"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20090206,
+                "history": "C"
+              },
+              "free_text": [
+                " SD"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002,003.",
+                " MONITOR:49-IN-116-M->49-IN-116-M1+M2;",
+                " DECAY-MON: 49-IN-116-M-> 49-IN-116-M1 replaced and",
+                " STATUS updated in 001."
+              ]
+            }
+          ],
+          "ENDBIB": {
+            "N1": 0,
+            "N2": 0
+          },
+          "NOCOMMON": {
+            "N1": 0,
+            "N2": 0
+          },
+          "ENDSUBENT": {
+            "N1": 0,
+            "N2": 0
+          }
+        },
+        {
+          "SUBENT": {
+            "N1": "31656002",
+            "N2": 20260710,
+            "alteration_flag": " ",
+            "transmission_identification": "3225"
+          },
+          "BIB": {
+            "N1": 7,
+            "N2": 0
+          },
+          "REACTION": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "42-MO-98(N,G)42-MO-99,,SIG",
+                "code_unit": [
+                  {
+                    "unit": "42-MO-98(N,G)42-MO-99,,SIG",
+                    "field": {
+                      "reaction": "42-MO-98(N,G)42-MO-99",
+                      "target": "42-MO-98",
+                      "projectile": "N",
+                      "process": "G",
+                      "product": "42-MO-99",
+                      "quantity": ",SIG",
+                      "data_type": null,
+                      "general_quantity_modifier": null,
+                      "quantity_236": ",SIG"
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -260,248 +519,6 @@
               "coded_information": {
                 "heading": null,
                 "reaction": {
-                  "code": "49-IN-115(N,G)49-IN-116-M,,SIG",
-                  "code_unit": [
-                    {
-                      "unit": "49-IN-115(N,G)49-IN-116-M,,SIG",
-                      "field": {
-                        "reaction": "49-IN-115(N,G)49-IN-116-M",
-                        "target": "49-IN-115",
-                        "projectile": "N",
-                        "process": "G",
-                        "product": "49-IN-116-M",
-                        "quantity": ",SIG",
-                        "data_type": null,
-                        "general_quantity_modifier": null,
-                        "quantity_236": ",SIG"
-                      }
-                    }
-                  ],
-                  "unit_combination": "(%)"
-                }
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "reaction": {
-                  "code": "13-AL-27(N,A)11-NA-24,,SIG",
-                  "code_unit": [
-                    {
-                      "unit": "13-AL-27(N,A)11-NA-24,,SIG",
-                      "field": {
-                        "reaction": "13-AL-27(N,A)11-NA-24",
-                        "target": "13-AL-27",
-                        "projectile": "N",
-                        "process": "A",
-                        "product": "11-NA-24",
-                        "quantity": ",SIG",
-                        "data_type": null,
-                        "general_quantity_modifier": null,
-                        "quantity_236": ",SIG"
-                      }
-                    }
-                  ],
-                  "unit_combination": "(%)"
-                }
-              },
-              "free_text": [
-                " The fast neutron flux was",
-                "also checked based on the well known reaction.)"
-              ]
-            }
-          ],
-          "DECAY-MON": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "49-IN-116-M",
-                "half-life": {
-                  "value": 54.41,
-                  "unit": "MIN"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      416.86
-                    ],
-                    "intensity": 0.277
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      1097.3
-                    ],
-                    "intensity": 0.562
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      1293.54
-                    ],
-                    "intensity": 0.844
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "11-NA-24",
-                "half-life": {
-                  "value": 14.959,
-                  "unit": "HR"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      1368.633
-                    ],
-                    "intensity": 1.0
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      2754.028
-                    ],
-                    "intensity": 0.9994
-                  }
-                ]
-              },
-              "free_text": [
-                "",
-                "The main nuclear data together with their uncertainties",
-                "for the nuclear reactions based on the table of",
-                "isotopes: NuDat2, The NuDat Program for Nuclear Data",
-                "on the Web, National Nuclear Center, Brookhaven",
-                "National Laboratory, Version 2.4, 2007.",
-                "  <http://www.nndc.bnl.gov/nudat2/>."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "HPGE"
-              ],
-              "free_text": [
-                " The gamma-ray spectrometer was a p-type",
-                "coaxial CANBERRA high-purity germanium (HPGe)-detector",
-                "with a diameter of 59.2 mm and a thickness of 30 mm.",
-                "The HPGe-detector was coupled to a computer- based",
-                "multichannel analyzer with the associated electronics",
-                " to determine the photopeak area of gamma-ray spectrum."
-              ]
-            }
-          ],
-          "STATUS": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
-              },
-              "free_text": [
-                " Data from the tables of the article"
-              ]
-            }
-          ],
-          "HISTORY": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "date": 20090206,
-                "history": "C"
-              },
-              "free_text": [
-                " SD"
-              ]
-            }
-          ],
-          "ENDBIB": {
-            "N1": 0,
-            "N2": 0
-          },
-          "NOCOMMON": {
-            "N1": 0,
-            "N2": 0
-          },
-          "ENDSUBENT": {
-            "N1": 0,
-            "N2": 0
-          }
-        },
-        {
-          "SUBENT": {
-            "N1": "31656002",
-            "N2": 20090206,
-            "alteration_flag": " ",
-            "transmission_identification": "3133"
-          },
-          "BIB": {
-            "N1": 5,
-            "N2": 0
-          },
-          "REACTION": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "42-MO-98(N,G)42-MO-99,,SIG",
-                "code_unit": [
-                  {
-                    "unit": "42-MO-98(N,G)42-MO-99,,SIG",
-                    "field": {
-                      "reaction": "42-MO-98(N,G)42-MO-99",
-                      "target": "42-MO-98",
-                      "projectile": "N",
-                      "process": "G",
-                      "product": "42-MO-99",
-                      "quantity": ",SIG",
-                      "data_type": null,
-                      "general_quantity_modifier": null,
-                      "quantity_236": ",SIG"
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " tbl.6"
-              ]
-            }
-          ],
-          "MONITOR": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "reaction": {
                   "code": "79-AU-197(N,G)79-AU-198,,SIG,,MXW",
                   "code_unit": [
                     {
@@ -521,6 +538,42 @@
                   ],
                   "unit_combination": "(%)"
                 }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "79-AU-198-G",
+                "half-life": {
+                  "value": 2.69517,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      411.80205
+                    ],
+                    "intensity": 0.9558
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      675.8836
+                    ],
+                    "intensity": 0.0084
+                  }
+                ]
               },
               "free_text": [
                 ""
@@ -557,42 +610,6 @@
               ]
             }
           ],
-          "DECAY-MON": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "nuclide": "79-AU-198",
-                "half-life": {
-                  "value": 2.69517,
-                  "unit": "D"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      411.80205
-                    ],
-                    "intensity": 0.9558
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      675.8836
-                    ],
-                    "intensity": 0.0084
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -604,7 +621,7 @@
               },
               "free_text": [
                 " the main sources of the uncertainties for the",
-                "thermal neutron cross-section measurement are due to:"
+                " thermal neutron cross-section measurement are due to:"
               ]
             },
             {
@@ -641,6 +658,18 @@
               },
               "free_text": [
                 " the gamma-ray intensity."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: -G added."
               ]
             }
           ],
@@ -722,12 +751,12 @@
         {
           "SUBENT": {
             "N1": "31656003",
-            "N2": 20090206,
+            "N2": 20260710,
             "alteration_flag": " ",
-            "transmission_identification": "3133"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -754,7 +783,79 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " tbl.6"
+                ""
+              ]
+            }
+          ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "42-MO-99",
+                "half-life": {
+                  "value": 2.7489,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      140.511
+                    ],
+                    "intensity": 0.0452
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      158.782
+                    ],
+                    "intensity": 0.00189
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      181.068
+                    ],
+                    "intensity": 0.0599
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      580.51
+                    ],
+                    "intensity": 0.0032
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      739.5
+                    ],
+                    "intensity": 0.1213
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      777.921
+                    ],
+                    "intensity": 0.0426
+                  }
+                ]
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -783,6 +884,42 @@
                   ],
                   "unit_combination": "(%)"
                 }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "79-AU-198-G",
+                "half-life": {
+                  "value": 2.69517,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      411.80205
+                    ],
+                    "intensity": 0.9558
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      675.8836
+                    ],
+                    "intensity": 0.0084
+                  }
+                ]
               },
               "free_text": [
                 ""
@@ -830,7 +967,7 @@
               },
               "free_text": [
                 " The main sources of the uncertainties for the",
-                "resonance integral measurement are due to:"
+                " resonance integral measurement are due to:"
               ]
             },
             {
@@ -879,6 +1016,18 @@
               },
               "free_text": [
                 " the epithermal neutron self-shielding factor."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260710,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: -G added"
               ]
             }
           ],

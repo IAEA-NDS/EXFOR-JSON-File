@@ -1,26 +1,49 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:32:56+0000",
+  "time_stamp": "2026-12-03T08:08:08+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "31509",
-        "N2": 20211005,
+        "N2": 20260814,
         "alteration_flag": " ",
-        "transmission_identification": "3202"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "31509001",
-            "N2": 20211005,
+            "N2": 20260814,
             "alteration_flag": " ",
-            "transmission_identification": "3202"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 14,
+            "N1": 13,
             "N2": 0
           },
+          "TITLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Measurement of cross section for 24Na production from",
+                " magnesium isotopes by 13.5-18.0 MeV neutrons"
+              ]
+            }
+          ],
+          "AUTHOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "J.Janczyszyn",
+                "G.Domanska",
+                "W.Pohorecki"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "INSTITUTE": [
             {
               "pointer": "",
@@ -62,29 +85,6 @@
               ]
             }
           ],
-          "AUTHOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "J.Janczyszyn",
-                "G.Domanska",
-                "W.Pohorecki"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "TITLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Measurement of cross section for 24Na production from",
-                "magnesium isotopes by 13.5-18.0 MeV neutrons"
-              ]
-            }
-          ],
           "FACILITY": [
             {
               "pointer": "",
@@ -96,7 +96,7 @@
               },
               "free_text": [
                 " 3 MV Van de Graff of 25 micro-Ampere",
-                "deuteron beam served as neutron source."
+                " deuteron beam served as neutron source."
               ]
             }
           ],
@@ -111,8 +111,8 @@
               },
               "free_text": [
                 " The T-target in the form of titanium tritide was",
-                "about 1.12 mg/cm**2 thick. Two deuteron energies were",
-                "applied: 1.8 and 2.0 MeV"
+                " about 1.12 mg/cm**2 thick. Two deuteron energies were",
+                " applied: 1.8 and 2.0 MeV"
               ]
             }
           ],
@@ -130,35 +130,10 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Enriched samples of MgO (Mg-25: 96.4+-0.3%,",
-                "Mg-26: 97.1+-0.2%) and 99.99% Al foil were used.",
+                "Enriched samples of MgO (Mg-25: 96.4+/-0.3%,",
+                " Mg-26: 97.1+/-0.2%) and 99.99% Al foil were used.",
                 "The weight of magnesium samples was around 70-80 mg",
-                "and of Al foils was around 170 mg."
-              ]
-            }
-          ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "ACTIV"
-              ],
-              "free_text": [
-                "",
-                "Powder samples of MgO were placed in perspex containers",
-                "around which the Al standard-monitor foil was wrapped.",
-                "The weight of magnesium samples and Al foils was chosen",
-                "to achieve approximately equal dead-time and pile-up",
-                "effects, during counting.",
-                "After irradiation and ca. 5h decay the samples were",
-                "counted with NaI(Tl) detector for 2000-4000 s. Since",
-                "the 24Na-lines only were observed, the integral",
-                "counting was performed within the gamma-energy range",
-                "from 0.4-3.0 MeV.",
-                "MgO sample and Al foil were activated simultaneously",
-                "in the same position of the sample holder, were counted",
-                "directly one after another to minimise instrumental",
-                "errors."
+                " and of Al foils was around 170 mg."
               ]
             }
           ],
@@ -173,40 +148,33 @@
               ]
             }
           ],
-          "DECAY-DATA": [
+          "METHOD": [
             {
               "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24",
-                "half-life": {
-                  "value": 14.96,
-                  "unit": "HR"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      1368.0
-                    ],
-                    "intensity": null
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      2754.0
-                    ],
-                    "intensity": null
-                  }
-                ]
-              },
+              "coded_information": [
+                "ACTIV"
+              ],
               "free_text": [
-                "",
-                "Uncertainty of half-life is 0.006 hr."
+                " MgO samples and Al standard foils were",
+                " irradiated simultaneously in the same position. After",
+                " about 5 hours of decay, both were counted",
+                " consecutively using a NaI(Tl) detector for 2000-4000",
+                " seconds within the 0.4-3.0 MeV gamma-energy range to",
+                " minimize instrumental errors."
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Absolute cross section data for the",
+                " reaction (12-MG-24(N,P)11-NA-24,,SIG) described",
+                " in J.Ann.Nucl.Energy, Vol.15(1988) Pag.155",
+                " were recalculated by authors with improved method.",
+                " These data from J.Ann.Nucl.Energy, Vol.26 (1999),",
+                " Pag.88 Table 3 are given in EXFOR.30799"
               ]
             }
           ],
@@ -218,26 +186,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.Janczyszyn+",
+                "reference": {
+                  "code": "J,ANE,26,83,1999",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ANE",
+                      "number": null,
+                      "volume": "26",
+                      "part": null,
+                      "issue": null,
+                      "page": "83"
+                    },
+                    "date": 1999
+                  }
+                }
               },
               "free_text": [
-                " Data taken from J.Ann.Nucl.Energy,",
-                "vol.26(1999), p.88, Table 4."
-              ]
-            }
-          ],
-          "COMMENT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Absolute cross section data for the",
-                "reaction (12-MG-24(N,P)11-NA-24,,SIG) described",
-                "in J.Ann.Nucl.Energy, Vol.15(1988) Pag.155",
-                "were recalculated by authors with improved method.",
-                "These data from J.Ann.Nucl.Energy, Vol.26 (1999),",
-                "Pag.88 Table 3 are given in EXFOR.30799"
+                " Table 4"
               ]
             }
           ],
@@ -273,6 +240,16 @@
                 " VS. SF3=X in 002-003; ERR-T -> DATA-ERR in",
                 "                002; ERR-ANALYS moved from 001 to 002."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260814,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002-003."
+              ]
             }
           ],
           "ENDBIB": {
@@ -291,12 +268,12 @@
         {
           "SUBENT": {
             "N1": "31509002",
-            "N2": 20211005,
+            "N2": 20260814,
             "alteration_flag": " ",
-            "transmission_identification": "3202"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -367,6 +344,43 @@
               ]
             }
           ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "11-NA-24",
+                "half-life": {
+                  "value": 14.96,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1368.0
+                    ],
+                    "intensity": null
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      2754.0
+                    ],
+                    "intensity": null
+                  }
+                ]
+              },
+              "free_text": [
+                "",
+                " Uncertainty of half-life is 0.006 hr."
+              ]
+            }
+          ],
           "MONITOR": [
             {
               "pointer": "2",
@@ -395,10 +409,8 @@
               },
               "free_text": [
                 "",
-                "Values were obtained by recalculation of nuclear data",
-                "standards for nuclear measurements, p.59, IAEA",
-                "Technical Report Series No.227, Vienna. of H.Vonach",
-                " (1983)."
+                " Values were obtained by recalculation of the nuclear",
+                " data standards as reported MONIT-REF"
               ]
             }
           ],
@@ -446,7 +458,7 @@
                 "- Statistical",
                 "- Systematic",
                 "Most of the systematic errors were eliminated in",
-                "the applied procedure."
+                " the applied procedure."
               ]
             }
           ],
@@ -460,6 +472,16 @@
               "free_text": [
                 " VS. SF3=X: Memos CP-D/0999 and CP-D/0954;",
                 " ERR-T -> DATA-ERR; ERR-ANALYS moved from 001."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260814,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DATA: DATA-ERR pointer added."
               ]
             }
           ],
@@ -480,7 +502,7 @@
               "",
               "",
               "1",
-              "",
+              "1",
               "2",
               "2"
             ],
@@ -619,12 +641,12 @@
         {
           "SUBENT": {
             "N1": "31509003",
-            "N2": 20211005,
+            "N2": 20260814,
             "alteration_flag": " ",
-            "transmission_identification": "3202"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
@@ -649,6 +671,42 @@
                   }
                 ],
                 "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "11-NA-24",
+                "half-life": {
+                  "value": 14.96,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1368.0
+                    ],
+                    "intensity": null
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      2754.0
+                    ],
+                    "intensity": null
+                  }
+                ]
               },
               "free_text": [
                 ""
@@ -683,10 +741,8 @@
               },
               "free_text": [
                 "",
-                "Values were obtained by recalculation of nuclear data",
-                "standards for nuclear measurements, p.59, IAEA",
-                "Technical Report Series No.227, Vienna. of H.Vonach",
-                " (1983)."
+                "Values were obtained by recalculation of the nuclear",
+                " data standards as reported MONIT-REF"
               ]
             }
           ],
@@ -729,6 +785,16 @@
               },
               "free_text": [
                 " VS. SF3=X: Memos CP-D/0999 and CP-D/0954."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260814,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Free text information updated."
               ]
             }
           ],

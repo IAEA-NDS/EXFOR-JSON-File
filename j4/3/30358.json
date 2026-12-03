@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:24:20+0000",
+  "time_stamp": "2026-12-03T08:07:48+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30358",
-        "N2": 20191015,
+        "N2": 20260811,
         "alteration_flag": " ",
-        "transmission_identification": "3191"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30358001",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 18,
@@ -255,19 +255,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "TOF"
-              ],
-              "free_text": [
-                " Flight path of 40 m",
-                "TOF-dependent backgrounds were determined using black",
-                " resonances in U, Cu and Fe (for transmission)."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
@@ -276,6 +263,29 @@
                 "Enriched Zr oxide samples.",
                 " 92Zr: 94.41%, 121 b/atom",
                 " 94Zr: 96.28%, 123 b/atom"
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "SCIN"
+              ],
+              "free_text": [
+                " Two non-hydrogenous liquid scintillators",
+                "The efficiency of the detector is proportional to only",
+                " the total energy release."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                "GLASD"
+              ],
+              "free_text": [
+                " Li-6 glass scintillator (0.5 mm thick) as",
+                " neutron monitor"
               ]
             }
           ],
@@ -310,26 +320,16 @@
               ]
             }
           ],
-          "DETECTOR": [
+          "METHOD": [
             {
               "pointer": "",
               "coded_information": [
-                "SCIN"
+                "TOF"
               ],
               "free_text": [
-                " Two non-hydrogenous liquid scintillators",
-                "The efficiency of the detector is proportional to only",
-                " the total energy release."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "GLASD"
-              ],
-              "free_text": [
-                " Li-6 glass scintillator (0.5 mm thick) as",
-                " neutron monitor"
+                " Flight path of 40 m",
+                "TOF-dependent backgrounds were determined using black",
+                " resonances in U, Cu and Fe (for transmission)."
               ]
             }
           ],
@@ -477,7 +477,7 @@
                 "history": "U"
               },
               "free_text": [
-                " DG. Insertion of corregendum in reference,",
+                " DG. Insertion of correction in reference,",
                 " conversion from ISO-QUANT to REACTION formalism."
               ]
             },
@@ -520,6 +520,16 @@
               "free_text": [
                 " On. Major revisions in 002-006 and 008-012."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Entry revised."
+              ]
             }
           ],
           "ENDBIB": {
@@ -538,9 +548,9 @@
         {
           "SUBENT": {
             "N1": "30358002",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 5,
@@ -747,7 +757,7 @@
                 1.0
               ],
               "free_text": [
-                " Uncertain momentum,preferable choice for analysis."
+                " Uncertain momentum, preferable choice for analysis"
               ]
             },
             {
@@ -756,7 +766,7 @@
                 2.0
               ],
               "free_text": [
-                " Uncertain spin j,preferable choice for analysis."
+                " Uncertain spin j, preferable choice for analysis"
               ]
             },
             {
@@ -765,7 +775,8 @@
                 3.0
               ],
               "free_text": [
-                " Uncertain momentum and spin j,selected for analys."
+                " Uncertain momentum and spin j, selected for",
+                "  analysis"
               ]
             }
           ],
@@ -777,11 +788,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,269,31,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "31"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 3 of Nucl.Phys.A269(1976)31"
+                " Table 3"
               ]
             },
             {
@@ -818,6 +843,18 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "A"
+              },
+              "free_text": [
+                " VT.  DATA-ERR3: 0.00 eV-> 0.003 eV at",
+                "  2.010 keV replaced. Fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -884,7 +921,7 @@
                 1.0,
                 null,
                 0.053,
-                0.0,
+                0.003,
                 null,
                 null,
                 0.33,
@@ -2392,9 +2429,9 @@
         {
           "SUBENT": {
             "N1": "30358003",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -2462,11 +2499,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
               },
               "free_text": [
-                " Table IX of 1978HARWELL,449,1978"
+                " Table IX"
               ]
             },
             {
@@ -2513,6 +2564,17 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -2597,9 +2659,9 @@
         {
           "SUBENT": {
             "N1": "30358004",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -2641,11 +2703,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
               },
               "free_text": [
-                " Table IX of 1978HARWELL,449,1978"
+                " Table IX"
               ]
             },
             {
@@ -2692,6 +2768,17 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -2766,9 +2853,9 @@
         {
           "SUBENT": {
             "N1": "30358005",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -2810,11 +2897,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,269,31,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "31"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 4 of Nucl.Phys.A269(1976)31"
+                " Table 4"
               ]
             },
             {
@@ -2862,6 +2963,16 @@
               },
               "free_text": [
                 " On. Data restored."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -2911,9 +3022,9 @@
         {
           "SUBENT": {
             "N1": "30358006",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -2955,11 +3066,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
               },
               "free_text": [
-                " Table VIII of 1978HARWELL,449,1978"
+                " Table VIII"
               ]
             },
             {
@@ -3006,6 +3131,16 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -3055,9 +3190,9 @@
         {
           "SUBENT": {
             "N1": "30358007",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -3099,12 +3234,39 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
+              },
+              "free_text": [
+                " Table II"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "OUTDT"
+                ],
+                "subentry_number": null,
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                " Table II of 1978HARWELL,449,1978 multiplied by",
-                " 0.9833."
+                " Correction factor 0.9833 not taken into account"
               ]
             }
           ],
@@ -3127,7 +3289,18 @@
               },
               "free_text": [
                 " DG. The values have been corrected,",
-                " convertion from ISO-QUANT to REACTION formalism."
+                " conversion from ISO-QUANT to REACTION formalism."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -3283,9 +3456,9 @@
         {
           "SUBENT": {
             "N1": "30358008",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 4,
@@ -3482,7 +3655,7 @@
                 1.0
               ],
               "free_text": [
-                " Uncertain momentum,preferable choice for analysis."
+                " Uncertain momentum, preferable choice for analysis"
               ]
             },
             {
@@ -3491,7 +3664,7 @@
                 2.0
               ],
               "free_text": [
-                " Uncertain spin j,preferable choice for analysis."
+                " Uncertain spin j, preferable choice for analysis."
               ]
             }
           ],
@@ -3503,11 +3676,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,269,31,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "31"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 4 of Nucl.Phys.A269(1976)31"
+                " Table 4"
               ]
             },
             {
@@ -3544,6 +3731,17 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -4773,9 +4971,9 @@
         {
           "SUBENT": {
             "N1": "30358009",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -4843,11 +5041,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
               },
               "free_text": [
-                " Table IX of 1978HARWELL,449,1978"
+                " Table IX"
               ]
             },
             {
@@ -4894,6 +5106,17 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -4978,9 +5201,9 @@
         {
           "SUBENT": {
             "N1": "30358010",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -5022,11 +5245,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
               },
               "free_text": [
-                " Table IX of 1978HARWELL,449,1978"
+                " Table IX"
               ]
             },
             {
@@ -5074,6 +5311,17 @@
               "free_text": [
                 " On. STATUS=OUTDT added."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
+              ]
             }
           ],
           "ENDBIB": {
@@ -5088,8 +5336,8 @@
               ""
             ],
             "heading": [
-              "EN-RES-MIN",
-              "EN-RES-MAX"
+              "EN-MIN",
+              "EN-MAX"
             ],
             "unit": [
               "KEV",
@@ -5147,9 +5395,9 @@
         {
           "SUBENT": {
             "N1": "30358011",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -5191,11 +5439,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "J,NP/A,269,31,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "31"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 4 of Nucl.Phys.A269(1976)31"
+                " Table 4"
               ]
             },
             {
@@ -5243,6 +5505,16 @@
               },
               "free_text": [
                 " On. Data restored."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -5292,9 +5564,9 @@
         {
           "SUBENT": {
             "N1": "30358012",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -5336,11 +5608,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
               },
               "free_text": [
-                " Table VIII of 1978HARWELL,449,1978"
+                " Table VIII"
               ]
             },
             {
@@ -5387,6 +5673,17 @@
               },
               "free_text": [
                 " On. STATUS=OUTDT added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],
@@ -5436,9 +5733,9 @@
         {
           "SUBENT": {
             "N1": "30358013",
-            "N2": 20191015,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3191"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -5480,12 +5777,39 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
+                "author": "J.W.Boldeman+",
+                "reference": {
+                  "code": "C,78HARWELL,,449,1978",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "78HARWELL",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "449"
+                    },
+                    "date": 1978
+                  }
+                }
+              },
+              "free_text": [
+                " Table II"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "OUTDT"
+                ],
+                "subentry_number": null,
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                " Table II of 1978HARWELL,449,1978 multiplied by",
-                " 0.9833."
+                " Correction factor 0.9833 not taken into account"
               ]
             }
           ],
@@ -5508,7 +5832,18 @@
               },
               "free_text": [
                 " DG. The values have been corrected,",
-                " convertion from ISO-QUANT to REACTION formalism."
+                " conversion from ISO-QUANT to REACTION formalism."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. fixed floating number expression",
+                " restored. STATUS updated"
               ]
             }
           ],

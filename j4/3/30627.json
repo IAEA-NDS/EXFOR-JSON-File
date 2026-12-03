@@ -1,26 +1,50 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:28:02+0000",
+  "time_stamp": "2026-12-03T08:07:59+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30627",
-        "N2": 20211005,
+        "N2": 20260819,
         "alteration_flag": " ",
-        "transmission_identification": "3202"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30627001",
-            "N2": 20211005,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "3202"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 13,
+            "N1": 12,
             "N2": 0
           },
+          "TITLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "The cross-sections of (n,p) reactions on the nuclide",
+                " with Z=22 to 29 in the neutron energy range between",
+                " 13.5 and 15 MeV"
+              ]
+            }
+          ],
+          "AUTHOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "M.Viennot",
+                "A.Chiadli",
+                "G.Paic"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "INSTITUTE": [
             {
               "pointer": "",
@@ -62,30 +86,6 @@
               ]
             }
           ],
-          "AUTHOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "M.Viennot",
-                "A.Chiadli",
-                "G.Paic"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "TITLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "The cross-sections of (n,p) reactions on the nuclide",
-                "with Z =22 to 29 in the neutron energy range between",
-                "13.5 and 15 MeV"
-              ]
-            }
-          ],
           "FACILITY": [
             {
               "pointer": "",
@@ -96,7 +96,7 @@
                 "institute": "3MORMOH"
               },
               "free_text": [
-                " Sames +-400kV accelerator"
+                " Sames +/-400kV accelerator"
               ]
             }
           ],
@@ -123,17 +123,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "ACTIV"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -146,23 +135,74 @@
               ]
             }
           ],
-          "PART-DET": [
+          "METHOD": [
             {
               "pointer": "",
               "coded_information": [
-                "DG"
+                "ACTIV"
               ],
               "free_text": [
                 ""
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "MONITOR": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "heading": "MONIT1",
+                "reaction": {
+                  "code": "13-AL-27(N,P)12-MG-27,,SIG",
+                  "code_unit": [
+                    {
+                      "unit": "13-AL-27(N,P)12-MG-27,,SIG",
+                      "field": {
+                        "reaction": "13-AL-27(N,P)12-MG-27",
+                        "target": "13-AL-27",
+                        "projectile": "N",
+                        "process": "P",
+                        "product": "12-MG-27",
+                        "quantity": ",SIG",
+                        "data_type": null,
+                        "general_quantity_modifier": null,
+                        "quantity_236": ",SIG"
+                      }
+                    }
+                  ],
+                  "unit_combination": "(%)"
+                }
+              },
               "free_text": [
-                "No error given"
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "MONIT2",
+                "reaction": {
+                  "code": "13-AL-27(N,A)11-NA-24,,SIG",
+                  "code_unit": [
+                    {
+                      "unit": "13-AL-27(N,A)11-NA-24,,SIG",
+                      "field": {
+                        "reaction": "13-AL-27(N,A)11-NA-24",
+                        "target": "13-AL-27",
+                        "projectile": "N",
+                        "process": "A",
+                        "product": "11-NA-24",
+                        "quantity": ",SIG",
+                        "data_type": null,
+                        "general_quantity_modifier": null,
+                        "quantity_236": ",SIG"
+                      }
+                    }
+                  ],
+                  "unit_combination": "(%)"
+                }
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -174,11 +214,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Viennot+",
+                "reference": {
+                  "code": "P,MOH-4,12,1981",
+                  "field": {
+                    "reference_type": "P",
+                    "reference": {
+                      "code": "MOH-",
+                      "number": "4",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "12"
+                    },
+                    "date": 1981
+                  }
+                }
               },
               "free_text": [
-                " Data from Annual Rep. No.4 of Univ. Mohammed V."
+                ""
               ]
             }
           ],
@@ -222,6 +276,17 @@
               "free_text": [
                 " VS. REACTION corrected to elemental cross",
                 "                section in 002 and 004."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised. MONITOR added in 001",
+                "  from 003."
               ]
             }
           ],
@@ -392,12 +457,12 @@
         {
           "SUBENT": {
             "N1": "30627003",
-            "N2": 20090429,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "3136"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -440,7 +505,7 @@
               "free_text": [
                 "",
                 "Cross section for natural sample divided by",
-                "natural isotopic abundance of Ti-47"
+                " natural isotopic abundance of Ti-47"
               ]
             }
           ],
@@ -449,67 +514,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Isotopic abundance of Ti-47 used by authors is unknown."
-              ]
-            }
-          ],
-          "MONITOR": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "MONIT1",
-                "reaction": {
-                  "code": "13-AL-27(N,P)12-MG-27,,SIG",
-                  "code_unit": [
-                    {
-                      "unit": "13-AL-27(N,P)12-MG-27,,SIG",
-                      "field": {
-                        "reaction": "13-AL-27(N,P)12-MG-27",
-                        "target": "13-AL-27",
-                        "projectile": "N",
-                        "process": "P",
-                        "product": "12-MG-27",
-                        "quantity": ",SIG",
-                        "data_type": null,
-                        "general_quantity_modifier": null,
-                        "quantity_236": ",SIG"
-                      }
-                    }
-                  ],
-                  "unit_combination": "(%)"
-                }
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "MONIT2",
-                "reaction": {
-                  "code": "13-AL-27(N,A)11-NA-24,,SIG",
-                  "code_unit": [
-                    {
-                      "unit": "13-AL-27(N,A)11-NA-24,,SIG",
-                      "field": {
-                        "reaction": "13-AL-27(N,A)11-NA-24",
-                        "target": "13-AL-27",
-                        "projectile": "N",
-                        "process": "A",
-                        "product": "11-NA-24",
-                        "quantity": ",SIG",
-                        "data_type": null,
-                        "general_quantity_modifier": null,
-                        "quantity_236": ",SIG"
-                      }
-                    }
-                  ],
-                  "unit_combination": "(%)"
-                }
-              },
-              "free_text": [
-                ""
+                "Natural Ti powder"
               ]
             }
           ],
@@ -522,6 +527,17 @@
               },
               "free_text": [
                 " On. REACTION corrected (Memo CP-D/546)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA restored to the fixed point from",
+                " TRANS.3054."
               ]
             }
           ],
@@ -611,9 +627,9 @@
         {
           "SUBENT": {
             "N1": "30627004",
-            "N2": 20211005,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "3202"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 3,
@@ -654,12 +670,12 @@
                 "status": [
                   "SPSDD"
                 ],
-                "subentry_number": "30644003",
+                "subentry_number": "30978020",
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                ""
+                " Final value"
               ]
             }
           ],
@@ -673,6 +689,16 @@
               "free_text": [
                 " VS. REACTION corrected to elemental cross",
                 "                section. DATA restored from TRANS.3054"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -762,12 +788,12 @@
         {
           "SUBENT": {
             "N1": "30627005",
-            "N2": 19850826,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -805,12 +831,25 @@
                 "status": [
                   "SPSDD"
                 ],
-                "subentry_number": "30644004",
+                "subentry_number": "30978003",
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                ""
+                " Final value"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA restored to the fixed point from",
+                " TRANS.3054. STATUS updated."
               ]
             }
           ],
@@ -822,7 +861,73 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 4,
+            "N2": 7,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "DATA",
+              "MONIT1",
+              "MONIT2"
+            ],
+            "unit": [
+              "MEV",
+              "MB",
+              "MB",
+              "MB"
+            ],
+            "value": [
+              [
+                13.75,
+                7.0,
+                79.8,
+                122.7
+              ],
+              [
+                13.92,
+                7.0,
+                78.0,
+                null
+              ],
+              [
+                14.11,
+                7.5,
+                76.8,
+                121.9
+              ],
+              [
+                14.31,
+                8.0,
+                75.4,
+                null
+              ],
+              [
+                14.49,
+                8.2,
+                73.8,
+                115.0
+              ],
+              [
+                14.76,
+                11.5,
+                72.0,
+                112.3
+              ],
+              [
+                14.86,
+                11.7,
+                71.2,
+                111.3
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },
@@ -834,12 +939,12 @@
         {
           "SUBENT": {
             "N1": "30627006",
-            "N2": 19850826,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -877,7 +982,7 @@
                 1.0
               ],
               "free_text": [
-                " DATA IN BRACKET."
+                " Data in bracket."
               ]
             }
           ],
@@ -888,12 +993,25 @@
                 "status": [
                   "SPSDD"
                 ],
-                "subentry_number": "30644005",
+                "subentry_number": "30978021",
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                ""
+                " Final value"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA restored to the fixed point from",
+                " TRANS.3054. STATUS updated."
               ]
             }
           ],
@@ -905,7 +1023,62 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 5,
+            "N2": 4,
+            "pointer": [
+              "",
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "DATA",
+              "MONIT1",
+              "MONIT2",
+              "FLAG"
+            ],
+            "unit": [
+              "MEV",
+              "MB",
+              "MB",
+              "MB",
+              "NO-DIM"
+            ],
+            "value": [
+              [
+                13.75,
+                344.0,
+                79.8,
+                122.7,
+                null
+              ],
+              [
+                14.11,
+                469.0,
+                76.8,
+                121.9,
+                1.0
+              ],
+              [
+                14.49,
+                311.0,
+                73.8,
+                115.0,
+                null
+              ],
+              [
+                14.86,
+                220.0,
+                71.2,
+                111.3,
+                null
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },
@@ -917,12 +1090,12 @@
         {
           "SUBENT": {
             "N1": "30627007",
-            "N2": 19850826,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -960,12 +1133,25 @@
                 "status": [
                   "SPSDD"
                 ],
-                "subentry_number": "30644006",
+                "subentry_number": "30978022",
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                ""
+                " Final value"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA restored to the fixed point from",
+                " TRANS.3054. STATUS updated."
               ]
             }
           ],
@@ -977,7 +1163,61 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 4,
+            "N2": 5,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "DATA",
+              "MONIT1",
+              "MONIT2"
+            ],
+            "unit": [
+              "MEV",
+              "MB",
+              "MB",
+              "MB"
+            ],
+            "value": [
+              [
+                13.75,
+                117.0,
+                79.8,
+                122.7
+              ],
+              [
+                14.11,
+                117.8,
+                76.8,
+                121.9
+              ],
+              [
+                14.49,
+                111.2,
+                73.8,
+                115.0
+              ],
+              [
+                14.76,
+                110.0,
+                72.0,
+                112.3
+              ],
+              [
+                14.86,
+                107.5,
+                71.2,
+                111.3
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },
@@ -989,22 +1229,22 @@
         {
           "SUBENT": {
             "N1": "30627008",
-            "N2": 19850826,
+            "N2": 20260819,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "26-FE-57(N,P)25-MN-57,,SIG",
+                "code": "26-FE-57(N,P)25-MN-57,,SIG,,,DERIV",
                 "code_unit": [
                   {
-                    "unit": "26-FE-57(N,P)25-MN-57,,SIG",
+                    "unit": "26-FE-57(N,P)25-MN-57,,SIG,,,DERIV",
                     "field": {
                       "reaction": "26-FE-57(N,P)25-MN-57",
                       "target": "26-FE-57",
@@ -1012,7 +1252,7 @@
                       "process": "P",
                       "product": "25-MN-57",
                       "quantity": ",SIG",
-                      "data_type": null,
+                      "data_type": "DERIV",
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -1025,6 +1265,16 @@
               ]
             }
           ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "58Fe(n,x)57Mn contribution subtracted by using the",
+                " data measured by Qaim."
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -1032,12 +1282,26 @@
                 "status": [
                   "SPSDD"
                 ],
-                "subentry_number": "30644007",
+                "subentry_number": "30978006",
                 "author": null,
                 "reference": null
               },
               "free_text": [
-                ""
+                " Final value"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260819,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: DERIV added.",
+                " DATA restored to the fixed point from",
+                " TRANS.3054. STATUS updated."
               ]
             }
           ],
@@ -1049,7 +1313,73 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 4,
+            "N2": 7,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "DATA",
+              "MONIT1",
+              "MONIT2"
+            ],
+            "unit": [
+              "MEV",
+              "MB",
+              "MB",
+              "MB"
+            ],
+            "value": [
+              [
+                13.75,
+                47.2,
+                79.8,
+                122.7
+              ],
+              [
+                13.92,
+                47.4,
+                78.0,
+                null
+              ],
+              [
+                14.11,
+                55.0,
+                76.8,
+                121.9
+              ],
+              [
+                14.31,
+                63.5,
+                75.4,
+                null
+              ],
+              [
+                14.49,
+                78.0,
+                73.8,
+                115.0
+              ],
+              [
+                14.76,
+                73.0,
+                72.0,
+                112.3
+              ],
+              [
+                14.86,
+                54.0,
+                71.2,
+                111.3
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },

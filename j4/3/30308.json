@@ -1,34 +1,33 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:23:09+0000",
+  "time_stamp": "2026-12-03T08:07:45+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30308",
-        "N2": 20090115,
+        "N2": 20260625,
         "alteration_flag": " ",
-        "transmission_identification": "3134"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30308001",
-            "N2": 20090115,
+            "N2": 20260625,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 13,
             "N2": 0
           },
-          "INSTITUTE": [
+          "TITLE": [
             {
               "pointer": "",
-              "coded_information": [
-                "3POLIFJ"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
+                "Cross-sections for fast neutron induced reactions on",
+                " 111Cd and 112Cd isotopes"
               ]
             }
           ],
@@ -45,13 +44,72 @@
               ]
             }
           ],
-          "TITLE": [
+          "INSTITUTE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "3POLIFJ"
+              ],
               "free_text": [
-                "Cross-sections for fast neutron induced reactions on",
-                "Cd-111 and Cd-112 isotopes."
+                ""
+              ]
+            }
+          ],
+          "REFERENCE": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "P,INR-1502/I/PL/A,11,1975",
+                "code_unit": [
+                  {
+                    "unit": "P,INR-1502/I/PL/A,11,1975",
+                    "doi": null,
+                    "field": {
+                      "reference_type": "P",
+                      "reference": {
+                        "code": "INR-",
+                        "number": "1502/I/PL/A",
+                        "volume": null,
+                        "part": null,
+                        "issue": null,
+                        "page": "11"
+                      },
+                      "date": 1975
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                " Table."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "P,INDC(SEC)-50,371,1976",
+                "code_unit": [
+                  {
+                    "unit": "P,INDC(SEC)-50,371,1976",
+                    "doi": null,
+                    "field": {
+                      "reference_type": "P",
+                      "reference": {
+                        "code": "INDC(SEC)-",
+                        "number": "50",
+                        "volume": null,
+                        "part": null,
+                        "issue": null,
+                        "page": "371"
+                      },
+                      "date": 1976
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                " Identical with INR-1502"
               ]
             }
           ],
@@ -90,7 +148,7 @@
                 "reaction": null
               },
               "free_text": [
-                " T(d,n)alpha reaction"
+                ""
               ]
             },
             {
@@ -102,20 +160,7 @@
                 "reaction": null
               },
               "free_text": [
-                " D(d,n)He-3 reaction"
-              ]
-            }
-          ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "ACTIV"
-              ],
-              "free_text": [
-                " Activation method. The reaction final products",
-                "were identified by their characteristic gamma-ray",
-                "transitions."
+                ""
               ]
             }
           ],
@@ -126,10 +171,22 @@
                 "GELI"
               ],
               "free_text": [
-                " 30 cm3 Ge(Li) detector whose efficiency in the",
-                "50 keV to 2 MeV energy was determined using the known",
-                "intensity relations of gamma-rays in Ra-226, Yb-169 and",
-                "Ba-133 sources."
+                " 30 cm3 detector whose efficiency in the",
+                " 50 keV to 2 MeV energy was determined using the known",
+                " intensity relations of gamma-rays in 226Ra, 169Yb",
+                " and 133Ba sources."
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "ACTIV"
+              ],
+              "free_text": [
+                " The reaction final products were identified by",
+                " their characteristic gamma-ray transitions."
               ]
             }
           ],
@@ -162,7 +219,7 @@
               "free_text": [
                 "",
                 " Numerical data taken from D.C.Santry and",
-                "J.P.Butler, Can.J.Phys.42(1964)1030."
+                " J.P.Butler, Can.J.Phys.42(1964)1030."
               ]
             },
             {
@@ -193,19 +250,27 @@
               "free_text": [
                 "",
                 " Numerical data taken from Nakai et al.,",
-                "J.Phys.Soc.Jap.,17(1962)1062."
+                " J.Phys.Soc.Jap.,17(1962)1062."
               ]
             }
           ],
-          "PART-DET": [
+          "ERR-ANALYS": [
             {
               "pointer": "",
-              "coded_information": [
-                "DG"
-              ],
+              "coded_information": {
+                "heading": "DATA-ERR",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
               "free_text": [
-                " Decay gammas. Decay data were taken from the Table",
-                "of Isotopes (sixth edition-1967)."
+                " Data errors include",
+                ". Statistical errors.",
+                ". Error of detection efficiency.",
+                ". Errors arising from fluctuations of the neutron flux",
+                "  during irradiation.",
+                ". Errors on the sample weight.",
+                ". Errors on the standard reaction cross-sections."
               ]
             }
           ],
@@ -231,11 +296,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "W.Augustyniak+",
+                "reference": {
+                  "code": "P,INR-1502/I/PL/A,11,1975",
+                  "field": {
+                    "reference_type": "P",
+                    "reference": {
+                      "code": "INR-",
+                      "number": "1502/I/PL/A",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "11"
+                    },
+                    "date": 1975
+                  }
+                }
               },
               "free_text": [
-                " Data from tables in INDC(SEC)-50,371."
+                " Table"
               ]
             },
             {
@@ -295,25 +374,15 @@
               "free_text": [
                 " SD: BIB section updated"
               ]
-            }
-          ],
-          "ERR-ANALYS": [
+            },
             {
               "pointer": "",
               "coded_information": {
-                "heading": "DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "date": 20260626,
+                "history": "U"
               },
               "free_text": [
-                " Data errors include",
-                " .Statistical errors.",
-                " .Error of detection efficiency.",
-                " .Errors arising from fluctuations of the neutron flux",
-                "  during irradiation.",
-                " .Errors on the sample weight.",
-                " .Errors on the standard reaction cross-sections."
+                " VT. Entry revised"
               ]
             }
           ],
@@ -333,72 +402,14 @@
         {
           "SUBENT": {
             "N1": "30308002",
-            "N2": 20090115,
+            "N2": 20260625,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 5,
             "N2": 0
           },
-          "REFERENCE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "P,INR-1502/I/PL/A,11,197505",
-                "code_unit": [
-                  {
-                    "unit": "P,INR-1502/I/PL/A,11,197505",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "P",
-                      "reference": {
-                        "code": "INR-",
-                        "number": "1502/I/PL/A",
-                        "volume": null,
-                        "part": null,
-                        "issue": null,
-                        "page": "11"
-                      },
-                      "date": 197505
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Table."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "P,INDC(SEC)-50,371,197601",
-                "code_unit": [
-                  {
-                    "unit": "P,INDC(SEC)-50,371,197601",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "P",
-                      "reference": {
-                        "code": "INDC(SEC)-",
-                        "number": "50",
-                        "volume": null,
-                        "part": null,
-                        "issue": null,
-                        "page": "371"
-                      },
-                      "date": 197601
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Identical with INR-1502"
-              ]
-            }
-          ],
           "REACTION": [
             {
               "pointer": "",
@@ -430,63 +441,13 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Enriched Cd-111 (94.52%)"
-              ]
-            }
-          ],
-          "MONITOR": [
-            {
-              "pointer": "",
               "coded_information": {
-                "heading": null,
-                "reaction": {
-                  "code": "30-ZN-64(N,P)29-CU-64,,SIG",
-                  "code_unit": [
-                    {
-                      "unit": "30-ZN-64(N,P)29-CU-64,,SIG",
-                      "field": {
-                        "reaction": "30-ZN-64(N,P)29-CU-64",
-                        "target": "30-ZN-64",
-                        "projectile": "N",
-                        "process": "P",
-                        "product": "29-CU-64",
-                        "quantity": ",SIG",
-                        "data_type": null,
-                        "general_quantity_modifier": null,
-                        "quantity_236": ",SIG"
-                      }
-                    }
-                  ],
-                  "unit_combination": "(%)"
-                }
+                "nuclide": "48-CD-111",
+                "field_identifier": "ENR",
+                "value": 0.9452
               },
               "free_text": [
-                "",
-                "  Standard reaction used for neutron",
-                "energies ranging from 3 to 5 MeV."
-              ]
-            }
-          ],
-          "MONIT-REF": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "  Numerical data were",
-                "taken from BNL-325,supplement 2,p.30-64-4."
-              ]
-            }
-          ],
-          "PART-DET": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "DG"
-              ],
-              "free_text": [
-                " 247 keV gamma transition."
+                ""
               ]
             }
           ],
@@ -495,15 +456,25 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "48-CD-111-M1",
+                "nuclide": "48-CD-111-M",
                 "half-life": {
                   "value": 48.0,
                   "unit": "MIN"
                 },
-                "radiation": []
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      247.0
+                    ],
+                    "intensity": null
+                  }
+                ]
               },
               "free_text": [
-                " from Table of Isotopes (6th ed.)"
+                ""
               ]
             }
           ],
@@ -519,9 +490,21 @@
                 "reference": null
               },
               "free_text": [
-                "",
-                "Final (slightly different) values are reported in Table",
-                "3 of Nucl.Phys.A297(1978)335."
+                " Final values (slightly different)",
+                " are reported in Table 3 of Nucl.Phys.A297(1978)335."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260626,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DEACY-DATA: M1->M replaced.",
+                " DATA: Dataset Restored"
               ]
             }
           ],
@@ -533,7 +516,97 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 4,
+            "N2": 11,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "EN-RSL",
+              "DATA",
+              "DATA-ERR"
+            ],
+            "unit": [
+              "MEV",
+              "MEV",
+              "MB",
+              "MB"
+            ],
+            "value": [
+              [
+                3.4,
+                0.2,
+                214.0,
+                64.0
+              ],
+              [
+                4.2,
+                0.7,
+                430.0,
+                51.0
+              ],
+              [
+                12.9,
+                0.2,
+                463.0,
+                49.0
+              ],
+              [
+                13.0,
+                0.3,
+                248.0,
+                46.0
+              ],
+              [
+                13.4,
+                0.3,
+                187.0,
+                16.0
+              ],
+              [
+                13.9,
+                0.3,
+                144.0,
+                19.0
+              ],
+              [
+                14.5,
+                0.3,
+                148.0,
+                26.0
+              ],
+              [
+                15.0,
+                0.3,
+                148.0,
+                13.0
+              ],
+              [
+                15.4,
+                0.3,
+                92.0,
+                14.0
+              ],
+              [
+                16.0,
+                0.3,
+                125.0,
+                35.0
+              ],
+              [
+                16.6,
+                0.1,
+                111.0,
+                39.0
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },
@@ -545,83 +618,14 @@
         {
           "SUBENT": {
             "N1": "30308003",
-            "N2": 20090115,
+            "N2": 20260625,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 5,
             "N2": 0
           },
-          "REFERENCE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "P,INR-1502/I/PL/A,11,197505",
-                "code_unit": [
-                  {
-                    "unit": "P,INR-1502/I/PL/A,11,197505",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "P",
-                      "reference": {
-                        "code": "INR-",
-                        "number": "1502/I/PL/A",
-                        "volume": null,
-                        "part": null,
-                        "issue": null,
-                        "page": "11"
-                      },
-                      "date": 197505
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "P,INDC(SEC)-50,371,197601",
-                "code_unit": [
-                  {
-                    "unit": "P,INDC(SEC)-50,371,197601",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "P",
-                      "reference": {
-                        "code": "INDC(SEC)-",
-                        "number": "50",
-                        "volume": null,
-                        "part": null,
-                        "issue": null,
-                        "page": "371"
-                      },
-                      "date": 197601
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Identical with INR-1502."
-              ]
-            }
-          ],
-          "AUTHOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "B.Zwieglinski"
-              ],
-              "free_text": [
-                " Additional author for this subentry."
-              ]
-            }
-          ],
           "REACTION": [
             {
               "pointer": "",
@@ -653,20 +657,13 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "48-CD-112",
+                "field_identifier": "ENR",
+                "value": 0.9575
+              },
               "free_text": [
-                "enriched Cd-112 (95.75%)"
-              ]
-            }
-          ],
-          "PART-DET": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "DG"
-              ],
-              "free_text": [
-                " 247 keV gamma transition."
+                ""
               ]
             }
           ],
@@ -675,15 +672,25 @@
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "48-CD-111-M1",
+                "nuclide": "48-CD-111-M",
                 "half-life": {
                   "value": 48.0,
                   "unit": "MIN"
                 },
-                "radiation": []
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      247.0
+                    ],
+                    "intensity": null
+                  }
+                ]
               },
               "free_text": [
-                " from Table of Isotopes (6th ed.)"
+                ""
               ]
             }
           ],
@@ -699,9 +706,8 @@
                 "reference": null
               },
               "free_text": [
-                "",
-                "Final (but identical) values are reported in table 3 of",
-                "Nucl.Phys.A285(1977)145."
+                " Final values (but identical) are",
+                " reported in Table 3 of Nucl.Phys.A285(1977)145."
               ]
             }
           ],
@@ -723,7 +729,19 @@
                 "history": "A"
               },
               "free_text": [
-                " KO.-Superseded by exfor 30444.005.-"
+                " KO.-Superseded by exfor 30444.005.-",
+                " information updated"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260626,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DEACY-DATA: M1->M replaced and SAMPLE",
+                " updated. DATA: Dataset Restored"
               ]
             }
           ],
@@ -735,7 +753,97 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 4,
+            "N2": 11,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "EN-RSL",
+              "DATA",
+              "DATA-ERR"
+            ],
+            "unit": [
+              "MEV",
+              "MEV",
+              "MB",
+              "MB"
+            ],
+            "value": [
+              [
+                12.9,
+                0.2,
+                638.0,
+                45.0
+              ],
+              [
+                13.0,
+                0.3,
+                677.0,
+                32.0
+              ],
+              [
+                13.4,
+                0.3,
+                616.0,
+                28.0
+              ],
+              [
+                13.9,
+                0.3,
+                684.0,
+                36.0
+              ],
+              [
+                14.5,
+                0.3,
+                675.0,
+                32.0
+              ],
+              [
+                15.0,
+                0.3,
+                647.0,
+                30.0
+              ],
+              [
+                15.4,
+                0.3,
+                623.0,
+                29.0
+              ],
+              [
+                16.0,
+                0.3,
+                756.0,
+                46.0
+              ],
+              [
+                16.6,
+                0.1,
+                664.0,
+                42.0
+              ],
+              [
+                17.4,
+                0.3,
+                624.0,
+                53.0
+              ],
+              [
+                17.9,
+                0.1,
+                479.0,
+                42.0
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },
@@ -747,72 +855,14 @@
         {
           "SUBENT": {
             "N1": "30308004",
-            "N2": 20090115,
+            "N2": 20260625,
             "alteration_flag": " ",
-            "transmission_identification": "3134"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 4,
             "N2": 0
           },
-          "REFERENCE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "P,INR-1502,11,197505",
-                "code_unit": [
-                  {
-                    "unit": "P,INR-1502,11,197505",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "P",
-                      "reference": {
-                        "code": "INR-",
-                        "number": "1502",
-                        "volume": null,
-                        "part": null,
-                        "issue": null,
-                        "page": "11"
-                      },
-                      "date": 197505
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Table."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "code": "P,INDC(SEC)-50,371,197601",
-                "code_unit": [
-                  {
-                    "unit": "P,INDC(SEC)-50,371,197601",
-                    "doi": null,
-                    "field": {
-                      "reference_type": "P",
-                      "reference": {
-                        "code": "INDC(SEC)-",
-                        "number": "50",
-                        "volume": null,
-                        "part": null,
-                        "issue": null,
-                        "page": "371"
-                      },
-                      "date": 197601
-                    }
-                  }
-                ],
-                "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Identical with INR-1502"
-              ]
-            }
-          ],
           "REACTION": [
             {
               "pointer": "",
@@ -844,21 +894,13 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "48-CD-112",
+                "field_identifier": "ENR",
+                "value": 0.9575
+              },
               "free_text": [
-                "Enriched Cd-112 (95.75%)"
-              ]
-            }
-          ],
-          "PART-DET": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "DG"
-              ],
-              "free_text": [
-                " the 3.2 hour, 617 keV gamma-ray activity was",
-                "measured."
+                ""
               ]
             }
           ],
@@ -874,9 +916,21 @@
                 "reference": null
               },
               "free_text": [
-                "",
-                "Final (but identical) values are reported in Table 3 of",
-                "Nucl.Phys.A297(1978)335."
+                " Final values (but identical) are",
+                " reported in Table 3 of Nucl.Phys.A297(1978)335."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260626,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. SAMPLE information updated.",
+                " DATA: Dataset Restored"
               ]
             }
           ],
@@ -888,7 +942,79 @@
             "N1": 0,
             "N2": 0
           },
-          "NODATA": {
+          "DATA": {
+            "N1": 4,
+            "N2": 8,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "EN-RSL",
+              "DATA",
+              "DATA-ERR"
+            ],
+            "unit": [
+              "MEV",
+              "MEV",
+              "MB",
+              "MB"
+            ],
+            "value": [
+              [
+                13.0,
+                0.3,
+                16.0,
+                2.9
+              ],
+              [
+                13.4,
+                0.3,
+                15.7,
+                1.7
+              ],
+              [
+                13.9,
+                0.3,
+                15.9,
+                1.3
+              ],
+              [
+                14.5,
+                0.3,
+                18.6,
+                1.6
+              ],
+              [
+                15.0,
+                0.3,
+                22.4,
+                1.9
+              ],
+              [
+                15.4,
+                0.3,
+                19.5,
+                2.3
+              ],
+              [
+                16.0,
+                0.3,
+                24.9,
+                4.4
+              ],
+              [
+                16.6,
+                0.1,
+                23.8,
+                5.3
+              ]
+            ]
+          },
+          "ENDDATA": {
             "N1": 0,
             "N2": 0
           },

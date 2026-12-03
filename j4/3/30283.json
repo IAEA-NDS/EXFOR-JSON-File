@@ -1,26 +1,50 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T12:22:55+0000",
+  "time_stamp": "2026-12-03T08:07:45+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "30283",
-        "N2": 20081203,
+        "N2": 20260811,
         "alteration_flag": " ",
-        "transmission_identification": "3132"
+        "transmission_identification": "3225"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "30283001",
-            "N2": 20081203,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3132"
+            "transmission_identification": "3225"
           },
           "BIB": {
             "N1": 13,
             "N2": 0
           },
+          "TITLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "A new measurement of the total neutron cross-section",
+                " of D2O at 20 degrees-C between 0.0005 and 10 eV"
+              ]
+            }
+          ],
+          "AUTHOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "F.Kropff",
+                "J.R.Latorre",
+                "J.R.Granada",
+                "C.Castro Madero"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "INSTITUTE": [
             {
               "pointer": "",
@@ -62,30 +86,6 @@
               ]
             }
           ],
-          "AUTHOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "F.Kropff",
-                "J.R.Latorre",
-                "J.R.Granada",
-                "C.Castro MAdero"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "TITLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Total neutron cross-section of D2O at 20 degrees-C",
-                "between 0.0005 and 10 eV."
-              ]
-            }
-          ],
           "EXP-YEAR": [
             {
               "pointer": "",
@@ -108,13 +108,10 @@
               },
               "free_text": [
                 " Pulsed 25 MeV Linac.",
-                "The electron target was a lead cylinder (d=5 cm,",
-                "h=5 cm) located inside the moderator which was a",
-                "paraffin cylinder (d=19 cm, h=19 cm). The bottom of a",
-                "hole (d=8 cm, h=9 cm) cut into the paraffin, acted as",
-                "neutron source. This assembly was cooled with liquid",
-                "nitrogen in order to increase the number of low energy",
-                "neutrons."
+                "A 5 cm x 5 cm lead target inside a 19 cm x 19 cm",
+                " paraffin moderator with an 8 cm x 9 cm cavity was",
+                " cooled with liquid nitrogen to increase the production",
+                " of low-energy neutrons."
               ]
             }
           ],
@@ -124,8 +121,8 @@
               "coded_information": null,
               "free_text": [
                 "The sample containers were cylinders with glass walls",
-                "allowing D2O thicknesses of 1.0, 1.4 and 1.8 cm  at",
-                "0.1% of accuracy."
+                " allowing D2O thicknesses of 1.0, 1.4 and 1.8 cm  at",
+                " 0.1% of accuracy at 20 degrees."
               ]
             }
           ],
@@ -137,31 +134,19 @@
               ],
               "free_text": [
                 " Transmission method with pulsed neutron time-of-",
-                "flight technique. The sample changer was placed 8.40 m",
-                "from the neutron source and had the following positions",
-                "  1. D2O sample.",
-                "  2. Air filled container identical with that of the",
+                " flight technique. The sample changer was placed 8.40 m",
+                " from the neutron source and had following positions",
+                ". D2O sample.",
+                ". Air filled container identical with that of the",
                 "     sample.",
-                "  3. A filter opaque to thermal neutrons (a 7 cm thick",
+                ". A filter opaque to thermal neutrons (a 7 cm thick",
                 "     block of paraffin) + an air filled container as",
                 "     above.",
-                "  4. A filter opaque to thermal neutrons and source",
+                ". A filter opaque to thermal neutrons and source",
                 "     gamma rays comprised of item 3 above plus a 10 cm",
                 "     thick lead brick.",
                 "Each run consisted of 12 cycles of the sample changer",
-                "and 20 runs were performed with each of the 3 samples."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GLASD"
-              ],
-              "free_text": [
-                " 12.5 cm in diameter by 1.27 cm thick Li-6 glass",
-                "scintillator coupled to an EMI-9618R photomultiplier."
+                "  and 20 runs were performed with each of 3 samples."
               ]
             }
           ],
@@ -174,14 +159,83 @@
               ]
             }
           ],
-          "PART-DET": [
+          "CORRECTION": [
             {
               "pointer": "",
-              "coded_information": [
-                "N"
-              ],
+              "coded_information": null,
               "free_text": [
-                " neutrons."
+                "Raw data were corrected for",
+                ". deadtime,",
+                ". mean emission time and background",
+                ". In scattering and multiple scattering corrections",
+                " were found negligible",
+                "The 20 total cross-sections curves were averaged as",
+                " follows=",
+                ". Region below 10**-2 eV:  weights 3, 2 and 1 were",
+                "    respectively attributed to the 1 cm, 1.4 cm and",
+                "    1.8 cm samples.",
+                ". Region above 1 eV:  weights 3, 2 and 1 were",
+                " respectively attributed to the 1.8 cm, 1.4 cm and 1 cm",
+                "    samples.",
+                ". Region between 10**-2 and 1eV: equal weights for",
+                "    the 3 samples.",
+                "Correction was also performed for H-O-D (0.41%)",
+                " contamination."
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-T",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Data uncertainties include statistical and",
+                " systematic uncertainties are due to",
+                "Temperature variations (upper limit was estimated to",
+                " 0.2% at 10**-3 eV by using the value of the total",
+                " cross section at 9 degrees-C by",
+                " Whittemore,60Wien,511(1960)."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-S",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Statistical uncertainty (1.5%)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-1",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Sample thickness (0.1%)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-2",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Non-uniformity of containers glass walls (0.2%)"
               ]
             }
           ],
@@ -198,6 +252,21 @@
               },
               "free_text": [
                 " Approved by Kropff Moreno (19750414)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": null,
+                "reference": null
+              },
+              "free_text": [
+                " Informe interno - Division Neutrones y",
+                "        Reactores - C.A.B"
               ]
             }
           ],
@@ -219,7 +288,7 @@
                 "history": "A"
               },
               "free_text": [
-                " CA.   -Status 'Aprvd' + numerical values of",
+                " CA.-Status 'Aprvd' + numerical values of",
                 "                 data errors added."
               ]
             },
@@ -232,13 +301,48 @@
               "free_text": [
                 " BIB section updated"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260811,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002. ERR-ANALYS corrected",
+                " in 001"
+              ]
             }
           ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 3,
+            "N2": 0,
+            "pointer": [
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "ERR-S",
+              "ERR-1",
+              "ERR-2"
+            ],
+            "unit": [
+              "PER-CENT",
+              "PER-CENT",
+              "PER-CENT"
+            ],
+            "value": [
+              1.5,
+              0.1,
+              0.2
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -250,12 +354,12 @@
         {
           "SUBENT": {
             "N1": "30283002",
-            "N2": 20081203,
+            "N2": 20260811,
             "alteration_flag": " ",
-            "transmission_identification": "3132"
+            "transmission_identification": "3225"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 2,
             "N2": 0
           },
           "REACTION": [
@@ -286,48 +390,17 @@
               ]
             }
           ],
-          "CORRECTION": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Raw data were corrected for deadtime, mean emission",
-                "time and background. Inscattering and multiple scatte-",
-                "ring corrections were found negligible.",
-                "The 20 total cross-sections curves were averaged as",
-                "follows=",
-                " 1. Region below 10**-2 eV:  weights 3, 2 and 1 were",
-                "    respectively attributed to the 1 cm, 1.4 cm and",
-                "    1.8 cm samples.",
-                " 2. Region above 1 eV:  weights 3, 2 and 1 were respec-",
-                "    tively attributed to the 1.8 cm, 1.4cm and 1 cm",
-                "    samples.",
-                " 3. Region between 10**-2 and 1eV:  equal weights for",
-                "    the 3 samples.",
-                "Correction was also performed for H-O-D (0.41%)",
-                "contamination."
-              ]
-            }
-          ],
-          "ERR-ANALYS": [
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "date": 20260811,
+                "history": "A"
               },
               "free_text": [
-                " Data errors include statistical +systemati-",
-                "cal errors which consist of the",
-                " .Error due to temperature variations (upper limit was",
-                "   estimated to 0.2% at 10**-3 eV by using the",
-                "   value of the total cross section at 9 degrees-C by",
-                "   Whittemore,60Wien,511(1960).",
-                " .Error due to the sample thickness (0.1%).",
-                " .Errors arising from the non-uniformity of the",
-                "   containers glass walls  (0.2%)."
+                " VT. DATA:ERR-T: 1.7->1.9 at 1.995E-03 EV.",
+                " DATA-ERR->ERR-T replaced. COMMON: Temperature",
+                " information shifted to SAMPLE."
               ]
             }
           ],
@@ -335,23 +408,7 @@
             "N1": 0,
             "N2": 0
           },
-          "COMMON": {
-            "N1": 1,
-            "N2": 0,
-            "pointer": [
-              ""
-            ],
-            "heading": [
-              "TEMP"
-            ],
-            "unit": [
-              "DEG-C"
-            ],
-            "value": [
-              20.0
-            ]
-          },
-          "ENDCOMMON": {
+          "NOCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -366,7 +423,7 @@
             "heading": [
               "EN",
               "DATA",
-              "DATA-ERR"
+              "ERR-T"
             ],
             "unit": [
               "EV",
@@ -417,7 +474,7 @@
               [
                 0.001995,
                 22.41,
-                1.7
+                1.9
               ],
               [
                 0.002239,
