@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:57:48+0000",
+  "time_stamp": "2026-12-03T07:56:44+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D0204",
-        "N2": 20080326,
+        "N2": 20260902,
         "alteration_flag": " ",
-        "transmission_identification": "D060"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D0204001",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 11,
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "Excitation functions of alpha induced reactions on",
-                "209Bi between 40 and 100 MeV"
+                " 209Bi between 40 and 100 MeV"
               ]
             }
           ],
@@ -104,7 +104,7 @@
               "coded_information": null,
               "free_text": [
                 "10 foils of 209Bi (40 mu-mg/cm2) evaporated on",
-                "aluminium backing (75 mg/cm2)."
+                " aluminum backing (75 mg/cm2)."
               ]
             }
           ],
@@ -112,6 +112,7 @@
             {
               "pointer": "",
               "coded_information": [
+                "ACTIV",
                 "STTA"
               ],
               "free_text": [
@@ -127,47 +128,18 @@
               ],
               "free_text": [
                 " ORTEC detector with 25 keV resolution for",
-                "alpha particles at 5.486 MeV (241Am)."
+                " alpha particles at 5.486 MeV (241Am)."
               ]
             }
           ],
           "ERR-ANALYS": [
             {
               "pointer": "",
-              "coded_information": {
-                "heading": "DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
+              "coded_information": null,
               "free_text": [
-                " Uncertainties are less than 25% including",
-                "statistical error and errors in normalization and",
-                "convolution."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "EN-ERR-DIG",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                " Digitizing error"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "ERR-DIG",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                "    Digitizing error"
+                "Uncertainties are less than 25% including",
+                " statistical error and errors in normalization and",
+                " convolution."
               ]
             }
           ],
@@ -179,11 +151,25 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "G.Deconninck+",
+                "reference": {
+                  "code": "J,ASS,88,341,1974",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ASS",
+                      "number": null,
+                      "volume": "88",
+                      "part": null,
+                      "issue": null,
+                      "page": "341"
+                    },
+                    "date": 1974
+                  }
+                }
               },
               "free_text": [
-                " Data were digitized from fig.1"
+                " Fig.1"
               ]
             }
           ],
@@ -197,37 +183,25 @@
               "free_text": [
                 " SD"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised. METHOD: ACTIV added.",
+                " ERR-ANALYS: DATA-ERR deleted. STATUS updated.",
+                " COMMON->NOCOMMON replaced"
+              ]
             }
           ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
           },
-          "COMMON": {
-            "N1": 3,
-            "N2": 0,
-            "pointer": [
-              "",
-              "",
-              ""
-            ],
-            "heading": [
-              "DATA-ERR",
-              "EN-ERR-DIG",
-              "ERR-DIG"
-            ],
-            "unit": [
-              "PER-CENT",
-              "MEV",
-              "PER-CENT"
-            ],
-            "value": [
-              25.0,
-              0.2,
-              0.2
-            ]
-          },
-          "ENDCOMMON": {
+          "NOCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -239,12 +213,12 @@
         {
           "SUBENT": {
             "N1": "D0204002",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -271,7 +245,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " fig. 1"
+                ""
               ]
             }
           ],
@@ -299,6 +273,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. REACTION: free text 'fig.1' deleted"
               ]
             }
           ],
@@ -380,12 +366,12 @@
         {
           "SUBENT": {
             "N1": "D0204003",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -412,7 +398,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "  fig. 1"
+                ""
               ]
             }
           ],
@@ -440,6 +426,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. REACTION: free text 'fig.1' deleted"
               ]
             }
           ],
@@ -521,12 +519,12 @@
         {
           "SUBENT": {
             "N1": "D0204004",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -553,7 +551,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " fig. 1"
+                ""
               ]
             }
           ],
@@ -581,6 +579,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. REACTION: free text 'fig.1 deleted"
               ]
             }
           ],
@@ -642,39 +652,39 @@
         {
           "SUBENT": {
             "N1": "D0204005",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "83-BI-209(A,X)84-PO-208,CUM,SIG",
+                "code": "83-BI-209(A,X)84-PO-208,,SIG",
                 "code_unit": [
                   {
-                    "unit": "83-BI-209(A,X)84-PO-208,CUM,SIG",
+                    "unit": "83-BI-209(A,X)84-PO-208,,SIG",
                     "field": {
                       "reaction": "83-BI-209(A,X)84-PO-208",
                       "target": "83-BI-209",
                       "projectile": "A",
                       "process": "X",
                       "product": "84-PO-208",
-                      "quantity": "CUM,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "CUM,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "  fig. 1"
+                ""
               ]
             }
           ],
@@ -702,6 +712,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF5: CUM deleted."
               ]
             }
           ],
@@ -779,12 +801,12 @@
         {
           "SUBENT": {
             "N1": "D0204006",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -811,7 +833,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " fig. 1"
+                ""
               ]
             }
           ],
@@ -839,6 +861,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. REACTION: free text 'fig.1' deleted"
               ]
             }
           ],
@@ -912,41 +946,27 @@
         {
           "SUBENT": {
             "N1": "D0204007",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "(83-BI-209(A,7N)85-AT-206,,SIG,,FCT)+(83-BI-209(A,6N+P)84-PO-206,,SIG)",
+                "code": "83-BI-209(A,X)84-PO-206,,SIG",
                 "code_unit": [
                   {
-                    "unit": "83-BI-209(A,7N)85-AT-206,,SIG,,FCT",
+                    "unit": "83-BI-209(A,X)84-PO-206,,SIG",
                     "field": {
-                      "reaction": "83-BI-209(A,7N)85-AT-206",
+                      "reaction": "83-BI-209(A,X)84-PO-206",
                       "target": "83-BI-209",
                       "projectile": "A",
-                      "process": "7N",
-                      "product": "85-AT-206",
-                      "quantity": ",SIG",
-                      "data_type": null,
-                      "general_quantity_modifier": "FCT",
-                      "quantity_236": ",SIG"
-                    }
-                  },
-                  {
-                    "unit": "83-BI-209(A,6N+P)84-PO-206,,SIG",
-                    "field": {
-                      "reaction": "83-BI-209(A,6N+P)84-PO-206",
-                      "target": "83-BI-209",
-                      "projectile": "A",
-                      "process": "6N+P",
+                      "process": "X",
                       "product": "84-PO-206",
                       "quantity": ",SIG",
                       "data_type": null,
@@ -955,39 +975,14 @@
                     }
                   }
                 ],
-                "unit_combination": "((%)+(%))"
-              },
-              "free_text": [
-                " fig. 1 FCT=0.12"
-              ]
-            }
-          ],
-          "DECAY-DATA": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "85-AT-206",
-                "half-life": {
-                  "value": 32.0,
-                  "unit": "MIN"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "A"
-                    ],
-                    "energy": [
-                      5700.0
-                    ],
-                    "intensity": 0.88
-                  }
-                ]
+                "unit_combination": "(%)"
               },
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
@@ -1011,6 +1006,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF3: X added."
               ]
             }
           ],
@@ -1080,12 +1087,12 @@
         {
           "SUBENT": {
             "N1": "D0204008",
-            "N2": 20080326,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -1112,7 +1119,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " fig. 1"
+                ""
               ]
             }
           ],
@@ -1140,6 +1147,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. REACTION: free text 'fig.1' deleted"
               ]
             }
           ],

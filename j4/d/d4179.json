@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:13:26+0000",
+  "time_stamp": "2026-12-03T07:57:27+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D4179",
-        "N2": 20070329,
+        "N2": 20260731,
         "alteration_flag": " ",
-        "transmission_identification": "D056"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D4179001",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 17,
+            "N1": 16,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Activation cross sections on cadmium: Deuteron induced",
-                "nuclear reactions up to 40 MeV"
+                "Activation cross sections on cadmium: deuteron induced",
+                " nuclear reactions up to 40 MeV"
               ]
             }
           ],
@@ -98,38 +98,23 @@
               ]
             }
           ],
-          "FACILITY": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "facility": [
-                  "CYCLO"
-                ],
-                "institute": "2JPNTOH"
-              },
-              "free_text": [
-                " First stack."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "facility": [
-                  "CYCLO"
-                ],
-                "institute": "2BLGVUB"
-              },
-              "free_text": [
-                " Second stack."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Natural cadmium foils, thickness: 15.56 micron."
+                "Natural cadmium foils (15.56 um thickness)"
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "HPGE"
+              ],
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -144,37 +129,18 @@
               ],
               "free_text": [
                 "",
-                "First stack: Cd, Ag, Pt, Ir, Cu and Al foils,",
-                "second stack: Cd, Cu and Fe foils.",
-                "Primary deuteron energies: 40 MeV and 21 MeV,",
-                "beam intensities: 128 and 159 nA,",
-                "irradiation time: 0.45 and 1.00 hours, respectively.",
-                "In the case of the first stack counting started about",
-                "23 h after the end of the bombardment because of the",
-                "high radiation dose, so the information regarding the",
-                "short-lived radioisotopes was lost.",
-                "The recoil effect was found to be negligible.",
-                "The possible effect of secondary neutrons was checked",
-                "by placing extra target foils at the end of the stack",
-                "exposed only to neutrons, possibly generated in the",
-                "nuclear reactions. No activity was measured in these",
-                "last foils.",
-                "As the number of secondary protons is of the same order",
-                "as the number of secondary neutrons and the effect of",
-                "the latter was negligible, the effect of secondary",
-                "protons was also considered to be negligible.",
-                "Nondestructive measurement without chemical separation."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "HPGE"
-              ],
-              "free_text": [
-                ""
+                ". First stack: Cd, Ag, Pt, Ir, Cu and Al foils,",
+                ". Second stack: Cd, Cu and Fe foils.",
+                ". Primary deuteron energies: 40 MeV and 21 MeV,",
+                " beam intensities: 128 and 159 nA, irradiation time:",
+                " 0.45 and 1.00 hours, respectively.",
+                " Counting began 23 hours after bombardment due to high",
+                " radiation, causing the loss of short-lived isotope",
+                " data. Recoil effects were negligible. No activity was",
+                " detected from secondary neutrons, so secondary proton",
+                " effects were also considered negligible. Measurements",
+                " were nondestructive and performed without chemical",
+                " separation."
               ]
             }
           ],
@@ -360,13 +326,10 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "In the case of the second stack the two sets of monitor",
-                "cross section values (Cu and Fe) cannot be fitted at",
-                "the same time to the recommended excitation functions.",
-                "For lack of a good explanation for this behavior it was",
-                "decided to rely on the Fe monitor because then the new",
-                "cross sections measured in the two experiments agree",
-                "well in the overlapping energy region."
+                "The Cu and Fe monitor cross sections could not both",
+                " fit the recommended excitation functions. Therefore,",
+                " the Fe monitor was chosen because the measured cross",
+                " sections agreed well in overlapping energy region."
               ]
             }
           ],
@@ -376,18 +339,18 @@
               "coded_information": {
                 "code": "N",
                 "subentry_number": null,
-                "author": "ANDERSEN+",
+                "author": "H.H.Andersen+",
                 "reference": {
-                  "code": "B,ANDERSEN,,1977",
+                  "code": "B,ANDERSEN,4,,1977",
                   "field": {
                     "reference_type": "B",
                     "reference": {
                       "code": "ANDERSEN",
                       "number": null,
-                      "volume": null,
+                      "volume": "4",
                       "part": null,
                       "issue": null,
-                      "page": null
+                      "page": ""
                     },
                     "date": 1977
                   }
@@ -395,13 +358,9 @@
               },
               "free_text": [
                 "",
-                "The median deuteron energy in the successive target",
-                "foils was determined from the bombarding energy, the",
-                "stack composition and the foil thickness by",
-                "calculations on the basis of Andersen and Ziegler and",
-                "was corrected on the basis of the simultaneously",
-                "re-measured excitation function of the monitor",
-                "reactions."
+                "The median deuteron energy was calculated using",
+                " Andersen and Ziegler and corrected with monitor",
+                " reaction excitation functions."
               ]
             }
           ],
@@ -411,8 +370,20 @@
               "coded_information": null,
               "free_text": [
                 "Decay data were taken from WWW Table of Radioactive",
-                "Isotopes by L.P.Ekstrom and R.B.Firestone,",
-                "database version: 2/28/99."
+                " Isotopes by L.P.Ekstrom and R.B.Firestone,",
+                " database version: 2/28/99."
+              ]
+            }
+          ],
+          "ADD-RES": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "TTY-C"
+              ],
+              "free_text": [
+                " On the basis of the new experimental cross",
+                " sections integral yields were calculated."
               ]
             }
           ],
@@ -426,11 +397,9 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The uncertainty on the energy of the",
-                "bombarding beam in the middle of each irradiated foil",
-                "was estimated by combining the uncertainties of the",
-                "energy degradation which depend on the thickness of the",
-                "target foils in the stack and the energy straggling."
+                " The energy uncertainty was estimated by",
+                " combining energy degradation and energy straggling",
+                " uncertainties."
               ]
             },
             {
@@ -442,52 +411,67 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The total uncertainty was obtained as positive",
-                "square root of a sum of the contributing sources of",
-                "errors in quadrature form, namely the errors in:",
-                " * the number of bombarding particles (7%),",
-                " * the number of target nuclei (3%),",
-                " * decay data (3%),",
-                " * detector efficiency (5%) and",
-                " * peak area (1-10%).",
-                " (ERR-1) Error in the number of bombarding",
-                "         particles (7%),",
-                " (ERR-2) Error in  the number of target nuclei (3%),",
-                " (ERR-3) Error in  decay data (3%),",
-                " (ERR-4) Error in  detector efficiency (5%)"
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "COMP"
-              ],
-              "free_text": [
-                " The measured experimental data were compared to",
-                "those found in the literature."
+                " Total uncertainties are propagated due to:"
               ]
             },
             {
               "pointer": "",
-              "coded_information": [
-                "THEO"
-              ],
+              "coded_information": {
+                "heading": "ERR-S",
+                "minimum_value": 1.0,
+                "maximum_value": 10.0,
+                "correlation_property": null
+              },
               "free_text": [
-                " The measured experimental data were compared to",
-                "and analyzed with theoretical calculations based on",
-                "the code ALICE-IPPE."
+                " peak area (1-10%)"
               ]
             },
             {
               "pointer": "",
-              "coded_information": [
-                "TTY-C"
-              ],
+              "coded_information": {
+                "heading": "ERR-1",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
               "free_text": [
-                " On the basis of the new experimental cross",
-                "sections integral yields were calculated."
+                " Number of bombarding particles (7%),"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-2",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Number of target nuclei (3%),"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-3",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Decay data (3%),"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-4",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Detector efficiency (5%)"
               ]
             }
           ],
@@ -503,7 +487,7 @@
                 "reference": null
               },
               "free_text": [
-                " S. Takacs, 2007.05.31."
+                " Approved by S.Takacs (2007-05-31)"
               ]
             }
           ],
@@ -516,6 +500,16 @@
               },
               "free_text": [
                 " KB"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised"
               ]
             }
           ],
@@ -563,12 +557,12 @@
         {
           "SUBENT": {
             "N1": "D4179002",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
@@ -595,9 +589,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack.",
-                "Includes the contribution from the metastable state",
-                "after its complete decay."
+                ""
               ]
             }
           ],
@@ -626,17 +618,16 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "FACILITY": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "49-IN-107-M",
-                "half-life": {
-                  "value": 50.4,
-                  "unit": "SEC"
-                },
-                "radiation": []
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
               },
               "free_text": [
                 ""
@@ -651,11 +642,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA:(49-IN-107-M) deleted."
               ]
             }
           ],
@@ -751,12 +768,12 @@
         {
           "SUBENT": {
             "N1": "D4179003",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -783,7 +800,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack."
+                ""
               ]
             },
             {
@@ -809,7 +826,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack."
+                ""
               ]
             }
           ],
@@ -865,15 +882,29 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "The ground state was identified by its independent",
-                "gamma line (875.5 keV), while the cross section of the",
-                "metastable state was calculated by separation of the",
-                "line at 633 keV which is common with the ground state."
+                " gamma line (875.5 keV), while the cross section of the",
+                " metastable state was calculated by separation of the",
+                " line at 633 keV which is common with the ground state."
               ]
             }
           ],
@@ -885,11 +916,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS added."
               ]
             }
           ],
@@ -1047,12 +1104,12 @@
         {
           "SUBENT": {
             "N1": "D4179004",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -1079,9 +1136,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Includes the contribution from the metastable state",
-                "after its complete decay."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Includes the contribution from the",
+                " metastable state after its complete decay."
               ]
             }
           ],
@@ -1110,20 +1175,31 @@
               "free_text": [
                 ""
               ]
+            }
+          ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack"
+              ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "49-IN-109-M",
-                "half-life": {
-                  "value": 1.34,
-                  "unit": "MIN"
-                },
-                "radiation": []
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
               },
               "free_text": [
-                ""
+                " Second stack"
               ]
             }
           ],
@@ -1155,11 +1231,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260730,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: 49-IN-109-M deleted"
               ]
             }
           ],
@@ -1399,12 +1501,12 @@
         {
           "SUBENT": {
             "N1": "D4179005",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -1541,6 +1643,32 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                " Second stack."
+              ]
+            }
+          ],
           "FLAG": [
             {
               "pointer": "",
@@ -1567,8 +1695,8 @@
               "coded_information": null,
               "free_text": [
                 "Cross sections of the metastable state can only be",
-                "obtained after separating the contribution of the",
-                "ground state from the common 657.8 keV gamma line."
+                " obtained after separating the contribution of the",
+                " ground state from the common 657.8 keV gamma line."
               ]
             }
           ],
@@ -1580,11 +1708,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1857,12 +2011,12 @@
         {
           "SUBENT": {
             "N1": "D4179006",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -1889,9 +2043,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Includes the contribution from the metastable state",
-                "after its complete decay."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Includes the contribution from the",
+                " metastable state after its complete decay."
               ]
             }
           ],
@@ -1929,20 +2091,31 @@
               "free_text": [
                 ""
               ]
+            }
+          ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack."
+              ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "49-IN-111-M",
-                "half-life": {
-                  "value": 7.7,
-                  "unit": "MIN"
-                },
-                "radiation": []
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
               },
               "free_text": [
-                ""
+                " Second stack."
               ]
             }
           ],
@@ -1974,11 +2147,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA:(49-IN-111-M) deleted and",
+                " STATUS updated"
               ]
             }
           ],
@@ -2218,12 +2418,12 @@
         {
           "SUBENT": {
             "N1": "D4179007",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
@@ -2250,7 +2450,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack."
+                ""
               ]
             }
           ],
@@ -2281,6 +2481,20 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -2289,11 +2503,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -2437,42 +2677,50 @@
         {
           "SUBENT": {
             "N1": "D4179008",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-0(D,X)49-IN-113-M,IND,SIG",
+                "code": "48-CD-0(D,X)49-IN-113-M,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-0(D,X)49-IN-113-M,IND,SIG",
+                    "unit": "48-CD-0(D,X)49-IN-113-M,,SIG",
                     "field": {
                       "reaction": "48-CD-0(D,X)49-IN-113-M",
                       "target": "48-CD-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "49-IN-113-M",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack.",
-                "Although b-decay of 113mCd populates 113mIn with a",
-                "ratio of 0.14% and a half life of 14.1 y the",
-                "contribution of this process is negligible."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Although b-decay of 113mCd populates",
+                " 113mIn with a ratio of 0.14% and a half life of 14.1 y",
+                " the contribution of this process is negligible."
               ]
             }
           ],
@@ -2503,6 +2751,20 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -2511,11 +2773,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: IND deleted and STATUS",
+                " updated"
               ]
             }
           ],
@@ -2671,12 +2960,12 @@
         {
           "SUBENT": {
             "N1": "D4179009",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -2752,6 +3041,32 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                " Second stack."
+              ]
+            }
+          ],
           "FLAG": [
             {
               "pointer": "",
@@ -2780,11 +3095,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -3017,39 +3358,39 @@
         {
           "SUBENT": {
             "N1": "D4179010",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-0(D,X)49-IN-115-M,IND,SIG",
+                "code": "48-CD-0(D,X)49-IN-115-M,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-0(D,X)49-IN-115-M,IND,SIG",
+                    "unit": "48-CD-0(D,X)49-IN-115-M,,SIG",
                     "field": {
                       "reaction": "48-CD-0(D,X)49-IN-115-M",
                       "target": "48-CD-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "49-IN-115-M",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack."
+                ""
               ]
             }
           ],
@@ -3059,9 +3400,9 @@
               "coded_information": null,
               "free_text": [
                 "115mIn is populated not only directly by nuclear",
-                "reactions but also through the decay of 115gCd.",
-                "Therefore, a separation was needed to get the",
-                "production cross section of this state."
+                " reactions but also through the decay of 115gCd.",
+                " Therefore, a separation was needed to get the",
+                " production cross section of this state."
               ]
             }
           ],
@@ -3092,6 +3433,20 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -3100,11 +3455,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: IND deleted. STATUS updated"
               ]
             }
           ],
@@ -3254,12 +3635,12 @@
         {
           "SUBENT": {
             "N1": "D4179011",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -3286,9 +3667,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack.",
-                "Includes the cross section for 116m2In formation in",
-                "addition to that of 116m1In."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Includes the cross section for 116m2In",
+                " formation in addition to that of 116m1In."
               ]
             }
           ],
@@ -3352,6 +3741,20 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -3360,11 +3763,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 2 of the ref."
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -3508,41 +3937,50 @@
         {
           "SUBENT": {
             "N1": "D4179012",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-0(D,X)48-CD-111-M,IND,SIG",
+                "code": "48-CD-0(D,X)48-CD-111-M,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-0(D,X)48-CD-111-M,IND,SIG",
+                    "unit": "48-CD-0(D,X)48-CD-111-M,,SIG",
                     "field": {
                       "reaction": "48-CD-0(D,X)48-CD-111-M",
                       "target": "48-CD-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "48-CD-111-M",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack.",
-                "111mCd is practically not populated through the decay",
-                "of the simultaneously produced 111In and 111Ag."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: 111mCd is practically not populated",
+                " through the decay of the simultaneously produced 111In",
+                " and 111Ag."
               ]
             }
           ],
@@ -3582,14 +4020,28 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "ANALYSIS": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "It was needed to correct for the contribution of",
-                "111gIn signal in the processing of the common",
-                "245.4 keV gamma line."
+                " 111gIn signal in the processing of the common",
+                " 245.4 keV gamma line."
               ]
             }
           ],
@@ -3601,11 +4053,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: IND deleted and STATUS",
+                " updated"
               ]
             }
           ],
@@ -3761,32 +4240,32 @@
         {
           "SUBENT": {
             "N1": "D4179013",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "G",
               "coded_information": {
-                "code": "48-CD-0(D,X)48-CD-115-G,IND,SIG",
+                "code": "48-CD-0(D,X)48-CD-115-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-0(D,X)48-CD-115-G,IND,SIG",
+                    "unit": "48-CD-0(D,X)48-CD-115-G,,SIG",
                     "field": {
                       "reaction": "48-CD-0(D,X)48-CD-115-G",
                       "target": "48-CD-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "48-CD-115-G",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -3799,28 +4278,37 @@
             {
               "pointer": "M",
               "coded_information": {
-                "code": "48-CD-0(D,X)48-CD-115-M,IND,SIG",
+                "code": "48-CD-0(D,X)48-CD-115-M,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-0(D,X)48-CD-115-M,IND,SIG",
+                    "unit": "48-CD-0(D,X)48-CD-115-M,,SIG",
                     "field": {
                       "reaction": "48-CD-0(D,X)48-CD-115-M",
                       "target": "48-CD-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "48-CD-115-M",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Decay of 115Ag is negligible in this energy region."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Decay of 115Ag is negligible in this",
+                " energy region."
               ]
             }
           ],
@@ -3885,6 +4373,32 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                " Second stack."
+              ]
+            }
+          ],
           "FLAG": [
             {
               "pointer": "",
@@ -3913,11 +4427,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTIONG,M: IND deleted"
               ]
             }
           ],
@@ -4217,12 +4757,12 @@
         {
           "SUBENT": {
             "N1": "D4179014",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -4249,7 +4789,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack."
+                ""
               ]
             },
             {
@@ -4275,11 +4815,19 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack.",
-                "No cumulative processes take place because 117Ag cannot",
-                "be produced in a deuteron irradiation on a cadmium",
-                "target and the metastable state does not decay into",
-                "the ground state."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: No cumulative processes take place",
+                " because 117Ag cannot be produced in a deuteron",
+                " irradiation on a cadmium target and the metastable",
+                " state does not decay into the ground state."
               ]
             }
           ],
@@ -4353,6 +4901,20 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -4361,11 +4923,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -4563,12 +5151,12 @@
         {
           "SUBENT": {
             "N1": "D4179015",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -4595,12 +5183,20 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Includes the contributions from the decay of 105In",
-                " (ground and metastable states), 105Cd and from the",
-                "isomeric transition of the short-lived 105mAg in",
-                "addition to the direct formation cross section of",
-                "105gAg."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Includes the contributions from the",
+                " decay of (ground and metastable states), 105Cd and",
+                " from the isomeric transition of the short-lived 105mAg",
+                " in addition to the direct formation cross section of",
+                " 105gAg."
               ]
             }
           ],
@@ -4638,20 +5234,31 @@
               "free_text": [
                 ""
               ]
+            }
+          ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack."
+              ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "47-AG-105-M",
-                "half-life": {
-                  "value": 7.2,
-                  "unit": "MIN"
-                },
-                "radiation": []
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
               },
               "free_text": [
-                ""
+                " Second stack."
               ]
             }
           ],
@@ -4683,11 +5290,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: 47-AG-105-M deleted and",
+                " STATUS updated."
               ]
             }
           ],
@@ -4857,12 +5491,12 @@
         {
           "SUBENT": {
             "N1": "D4179016",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
@@ -4889,7 +5523,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " First stack."
+                ""
               ]
             }
           ],
@@ -4938,6 +5572,20 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "STATUS": [
             {
               "pointer": "",
@@ -4946,11 +5594,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -5046,12 +5720,12 @@
         {
           "SUBENT": {
             "N1": "D4179017",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -5118,6 +5792,32 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2JPNTOH"
+              },
+              "free_text": [
+                " First stack."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
+              },
+              "free_text": [
+                " Second stack."
+              ]
+            }
+          ],
           "FLAG": [
             {
               "pointer": "",
@@ -5146,11 +5846,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -5348,43 +6074,51 @@
         {
           "SUBENT": {
             "N1": "D4179018",
-            "N2": 20070329,
+            "N2": 20260731,
             "alteration_flag": " ",
-            "transmission_identification": "D056"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-0(D,X)47-AG-111,IND,SIG",
+                "code": "48-CD-0(D,X)47-AG-111,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-0(D,X)47-AG-111,IND,SIG",
+                    "unit": "48-CD-0(D,X)47-AG-111,,SIG",
                     "field": {
                       "reaction": "48-CD-0(D,X)47-AG-111",
                       "target": "48-CD-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "47-AG-111",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Second stack.",
-                "Contains the contribution from almost total (99.3% IT)",
-                "decay of the isomeric state 111mAg and from the decay",
-                "of 111Pd but the latter is negligible in this energy",
-                "region."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler: Contains the contribution from almost",
+                " total (99.3% IT) decay of the isomeric state 111mAg",
+                " and from the decay of 111Pd but the latter is",
+                " negligible in this energy region."
               ]
             }
           ],
@@ -5413,17 +6147,16 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "FACILITY": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "47-AG-111-M",
-                "half-life": {
-                  "value": 64.8,
-                  "unit": "SEC"
-                },
-                "radiation": []
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "2BLGVUB"
               },
               "free_text": [
                 ""
@@ -5438,11 +6171,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Tarkanyi+",
+                "reference": {
+                  "code": "J,NIM/B,259,817,2007",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "259",
+                      "part": null,
+                      "issue": null,
+                      "page": "817"
+                    },
+                    "date": 2007
+                  }
+                }
               },
               "free_text": [
-                " Data were taken from Table 3 of the ref."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260731,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: IND deleted. DECAY-DATA:",
+                " (47-AG-111-M) deleted."
               ]
             }
           ],

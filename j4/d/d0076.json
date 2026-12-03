@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:55:55+0000",
+  "time_stamp": "2026-12-03T07:56:44+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D0076",
-        "N2": 20220429,
+        "N2": 20260902,
         "alteration_flag": " ",
-        "transmission_identification": "D137"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D0076001",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 12,
@@ -27,8 +27,8 @@
               "coded_information": null,
               "free_text": [
                 "Absolute cross sections and excitation functions for",
-                "deuteron-induced reactions on the nickel isotopes",
-                "between 2 and 12 MeV"
+                " deuteron-induced reactions on the nickel isotopes",
+                " between 2 and 12 MeV"
               ]
             }
           ],
@@ -106,9 +106,9 @@
               "coded_information": null,
               "free_text": [
                 "The self-supporting natural nickel samples are",
-                "obtained by electrolysis of a solution made of nickel",
-                "chloride 22 g/l, nickel nitrate 450 g/l and boric",
-                "acid 22 g/l."
+                " obtained by electrolysis of a solution made of nickel",
+                " chloride 22 g/l, nickel nitrate 450 g/l and boric",
+                " acid 22 g/l."
               ]
             }
           ],
@@ -218,6 +218,16 @@
               "free_text": [
                 " VT, 002,004-006 revised, 007-011 added"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised"
+              ]
             }
           ],
           "ENDBIB": {
@@ -236,9 +246,9 @@
         {
           "SUBENT": {
             "N1": "D0076002",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 4,
@@ -297,11 +307,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table 1 of Nucl.Phys.A99(1967)686"
+                " Table 1"
               ]
             }
           ],
@@ -314,6 +338,16 @@
               },
               "free_text": [
                 " VT. Data revised."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -366,18 +400,222 @@
           }
         },
         {
-          "NOSUBENT": {
+          "SUBENT": {
             "N1": "D0076003",
-            "N2": 20220429,
-            "transmission_identification": "D137"
+            "N2": 20260902,
+            "alteration_flag": " ",
+            "transmission_identification": "D154"
+          },
+          "BIB": {
+            "N1": 4,
+            "N2": 0
+          },
+          "REACTION": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "28-NI-62(D,2N)29-CU-62,,SIG",
+                "code_unit": [
+                  {
+                    "unit": "28-NI-62(D,2N)29-CU-62,,SIG",
+                    "field": {
+                      "reaction": "28-NI-62(D,2N)29-CU-62",
+                      "target": "28-NI-62",
+                      "projectile": "D",
+                      "process": "2N",
+                      "product": "29-CU-62",
+                      "quantity": ",SIG",
+                      "data_type": null,
+                      "general_quantity_modifier": null,
+                      "quantity_236": ",SIG"
+                    }
+                  }
+                ],
+                "unit_combination": "(%)"
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "FLAG": [
+            {
+              "pointer": "",
+              "coded_information": [
+                1.0
+              ],
+              "free_text": [
+                " The value from the table 1"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
+              },
+              "free_text": [
+                " Fig.3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "S"
+              },
+              "free_text": [
+                " VT. Dataset restore"
+              ]
+            }
+          ],
+          "ENDBIB": {
+            "N1": 0,
+            "N2": 0
+          },
+          "NOCOMMON": {
+            "N1": 0,
+            "N2": 0
+          },
+          "DATA": {
+            "N1": 4,
+            "N2": 13,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "EN",
+              "DATA",
+              "DATA-ERR",
+              "FLAG"
+            ],
+            "unit": [
+              "MEV",
+              "MB",
+              "MB",
+              "NO-DIM"
+            ],
+            "value": [
+              [
+                8.6612,
+                36.397,
+                10.159,
+                null
+              ],
+              [
+                8.9824,
+                85.869,
+                16.506,
+                null
+              ],
+              [
+                9.316,
+                112.48,
+                21.587,
+                null
+              ],
+              [
+                9.65,
+                156.87,
+                30.476,
+                null
+              ],
+              [
+                9.9452,
+                188.57,
+                33.013,
+                null
+              ],
+              [
+                10.254,
+                260.9,
+                49.521,
+                null
+              ],
+              [
+                10.575,
+                293.86,
+                57.142,
+                null
+              ],
+              [
+                10.858,
+                392.86,
+                74.92,
+                null
+              ],
+              [
+                11.168,
+                514.72,
+                100.32,
+                null
+              ],
+              [
+                11.465,
+                636.57,
+                119.36,
+                null
+              ],
+              [
+                11.734,
+                649.23,
+                129.52,
+                null
+              ],
+              [
+                12.0,
+                847.0,
+                170.0,
+                1.0
+              ],
+              [
+                12.032,
+                848.54,
+                168.89,
+                null
+              ]
+            ]
+          },
+          "ENDDATA": {
+            "N1": 0,
+            "N2": 0
+          },
+          "ENDSUBENT": {
+            "N1": 0,
+            "N2": 0
           }
         },
         {
           "SUBENT": {
             "N1": "D0076004",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 5,
@@ -448,11 +686,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table 1 of Nucl.Phys.A99(1967)686"
+                " Table 1"
               ]
             }
           ],
@@ -465,6 +717,16 @@
               },
               "free_text": [
                 " VT. Data revised."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -514,9 +776,9 @@
         {
           "SUBENT": {
             "N1": "D0076005",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 4,
@@ -575,11 +837,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table 1 of Nucl.Phys.A99(1967)686"
+                " Table 1"
               ]
             }
           ],
@@ -592,6 +868,16 @@
               },
               "free_text": [
                 " VT. Data revised."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -641,9 +927,9 @@
         {
           "SUBENT": {
             "N1": "D0076006",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 4,
@@ -702,11 +988,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table 1 of Nucl.Phys.A99(1967)686"
+                " Table 1"
               ]
             }
           ],
@@ -719,6 +1019,16 @@
               },
               "free_text": [
                 " VT. Data revised."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -768,9 +1078,9 @@
         {
           "SUBENT": {
             "N1": "D0076007",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 4,
@@ -843,11 +1153,25 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Fig.1 of Nucl.Phys.A99(1967)686"
+                " Fig.1"
               ]
             },
             {
@@ -874,6 +1198,16 @@
               },
               "free_text": [
                 " VT"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1049,9 +1383,9 @@
         {
           "SUBENT": {
             "N1": "D0076008",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 4,
@@ -1110,11 +1444,25 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Fig.2 of Nucl.Phys.A99(1967)686"
+                " Fig.2"
               ]
             },
             {
@@ -1141,6 +1489,16 @@
               },
               "free_text": [
                 " VT"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1300,9 +1658,9 @@
         {
           "SUBENT": {
             "N1": "D0076009",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 5,
@@ -1387,11 +1745,25 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Fig.3 of Nucl.Phys.A99(1967)686"
+                " Fig.3"
               ]
             }
           ],
@@ -1404,6 +1776,16 @@
               },
               "free_text": [
                 " VT"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1574,9 +1956,9 @@
         {
           "SUBENT": {
             "N1": "D0076010",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 5,
@@ -1660,11 +2042,25 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Fig.6 of Nucl.Phys.A99(1967)686"
+                " Fig.6"
               ]
             }
           ],
@@ -1677,6 +2073,17 @@
               },
               "free_text": [
                 " VT"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. DATA: Data point at 11.73 MeV removed:",
+                " duplicate digitization. STATUS updated"
               ]
             }
           ],
@@ -1706,7 +2113,7 @@
           },
           "DATA": {
             "N1": 3,
-            "N2": 24,
+            "N2": 23,
             "pointer": [
               "",
               "",
@@ -1829,11 +2236,6 @@
                 0.017
               ],
               [
-                11.73,
-                1.038,
-                0.0
-              ],
-              [
                 11.76,
                 1.038,
                 0.019
@@ -1857,9 +2259,9 @@
         {
           "SUBENT": {
             "N1": "D0076011",
-            "N2": 20220429,
+            "N2": 20260902,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 4,
@@ -1932,11 +2334,25 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "M.Cogneau+",
+                "reference": {
+                  "code": "J,NP/A,99,686,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "99",
+                      "part": null,
+                      "issue": null,
+                      "page": "686"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Fig.8 of Nucl.Phys.A99(1967)686"
+                " Fig.8"
               ]
             }
           ],
@@ -1949,6 +2365,16 @@
               },
               "free_text": [
                 " VT"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260902,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],

@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:21:08+0000",
+  "time_stamp": "2026-12-03T07:57:46+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D6241",
-        "N2": 20150122,
+        "N2": 20260728,
         "alteration_flag": " ",
-        "transmission_identification": "D100"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D6241001",
-            "N2": 20150122,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D100"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 10,
@@ -27,8 +27,8 @@
               "coded_information": null,
               "free_text": [
                 "Fusion barrier distributions in 6,7Li+209Bi reactions",
-                "from quasi-elastic and fusion excitation function",
-                "measurements"
+                " from quasi-elastic and fusion excitation function",
+                " measurements"
               ]
             }
           ],
@@ -110,7 +110,7 @@
                 "facility": [
                   "VDGT"
                 ],
-                "institute": "3INDTRM"
+                "institute": "3INDTAT"
               },
               "free_text": [
                 " 14UD BARC-TIFR Pelletron Facility"
@@ -125,8 +125,8 @@
               ],
               "free_text": [
                 " Delta-E (15 um) and E (1.5 mm) detectors",
-                "Two monitor detectors were placed at +- 18",
-                "degree for normalization and beam monitoring"
+                " Two monitor detectors were placed at +/-18",
+                " degree for normalization and beam monitoring"
               ]
             }
           ],
@@ -136,9 +136,9 @@
               "coded_information": null,
               "free_text": [
                 "The bombarding energies have been corrected for the",
-                "energy loss in half the target thickness, ranging",
-                "from 0.12 to 0.18 MeV for 6Li and 0.14 to 0.2 MeV for",
-                "the 7Li projectile"
+                " energy loss in half the target thickness, ranging",
+                " from 0.12 to 0.18 MeV for 6Li and 0.14 to 0.2 MeV for",
+                " the 7Li projectile"
               ]
             }
           ],
@@ -164,9 +164,19 @@
                 "history": "C"
               },
               "free_text": [
-                "M.Balasubramaniam, C.Karthikraj and",
-                "S.Subramanian, Bharathiar University, Coimbatore",
-                "VOC College, Thoothukudi, Tamilnadu"
+                " M.Balasubramaniam, C.Karthikraj and",
+                " S.Subramanian, Bharathiar University, Coimbatore",
+                " VOC College, Thoothukudi, Tamilnadu"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002-005"
               ]
             }
           ],
@@ -202,39 +212,42 @@
         {
           "SUBENT": {
             "N1": "D6241002",
-            "N2": 20150122,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D100"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "83-BI-209(3-LI-6,SCT)83-BI-209,,DA,,RTH",
+                "code": "83-BI-209(3-LI-6,SCT)83-BI-209,,DA,,MSC",
                 "code_unit": [
                   {
-                    "unit": "83-BI-209(3-LI-6,SCT)83-BI-209,,DA,,RTH",
+                    "unit": "83-BI-209(3-LI-6,SCT)83-BI-209,,DA,,MSC",
                     "field": {
                       "reaction": "83-BI-209(3-LI-6,SCT)83-BI-209",
                       "target": "83-BI-209",
                       "projectile": "3-LI-6",
                       "process": "SCT",
                       "product": "83-BI-209",
-                      "quantity": ",DA,,RTH",
+                      "quantity": ",DA",
                       "data_type": null,
-                      "general_quantity_modifier": null,
-                      "quantity_236": ",DA,,RTH"
+                      "general_quantity_modifier": "MSC",
+                      "quantity_236": ",DA"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                " Quasi elastic scattering includes elastic and",
+                " inelastic scattering channels, for weekly bound nuclei",
+                " breakup and/or transfer channels also included."
               ]
             }
           ],
@@ -246,11 +259,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.Patel+",
+                "reference": {
+                  "code": "J,PR/C,89,064614,2014",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "89",
+                      "part": null,
+                      "issue": null,
+                      "page": "064614"
+                    },
+                    "date": 2014
+                  }
+                }
               },
               "free_text": [
-                " Plotted in Fig.2 of Phys.Rev.C 89(2014)064614"
+                " Fig.2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF8: RTH->MSC replaced and",
+                "   free text information added. STATUS updated"
               ]
             }
           ],
@@ -385,39 +425,42 @@
         {
           "SUBENT": {
             "N1": "D6241003",
-            "N2": 20150122,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D100"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "83-BI-209(3-LI-7,SCT)83-BI-209,,DA,,RTH",
+                "code": "83-BI-209(3-LI-7,SCT)83-BI-209,,DA,,MSC",
                 "code_unit": [
                   {
-                    "unit": "83-BI-209(3-LI-7,SCT)83-BI-209,,DA,,RTH",
+                    "unit": "83-BI-209(3-LI-7,SCT)83-BI-209,,DA,,MSC",
                     "field": {
                       "reaction": "83-BI-209(3-LI-7,SCT)83-BI-209",
                       "target": "83-BI-209",
                       "projectile": "3-LI-7",
                       "process": "SCT",
                       "product": "83-BI-209",
-                      "quantity": ",DA,,RTH",
+                      "quantity": ",DA",
                       "data_type": null,
-                      "general_quantity_modifier": null,
-                      "quantity_236": ",DA,,RTH"
+                      "general_quantity_modifier": "MSC",
+                      "quantity_236": ",DA"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                " Quasi elastic scattering includes elastic and",
+                " inelastic scattering channels, for weekly bound nuclei",
+                " breakup and/or transfer channels also included."
               ]
             }
           ],
@@ -429,11 +472,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.Patel+",
+                "reference": {
+                  "code": "J,PR/C,89,064614,2014",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "89",
+                      "part": null,
+                      "issue": null,
+                      "page": "064614"
+                    },
+                    "date": 2014
+                  }
+                }
               },
               "free_text": [
-                " Plotted in Fig.3 of Phys.Rev.C 89(2014)064614"
+                " Fig.3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF8: RTH->MSC replaced and",
+                " free text information added. STATUS updated."
               ]
             }
           ],
@@ -568,12 +638,12 @@
         {
           "SUBENT": {
             "N1": "D6241004",
-            "N2": 20150122,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D100"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -612,11 +682,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.Patel+",
+                "reference": {
+                  "code": "J,PR/C,89,064614,2014",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "89",
+                      "part": null,
+                      "issue": null,
+                      "page": "064614"
+                    },
+                    "date": 2014
+                  }
+                }
               },
               "free_text": [
-                " Table I of Phys.Rev.C 89(2014)064614"
+                " Table I"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -751,12 +847,12 @@
         {
           "SUBENT": {
             "N1": "D6241005",
-            "N2": 20150122,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D100"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -795,11 +891,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.Patel+",
+                "reference": {
+                  "code": "J,PR/C,89,064614,2014",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "89",
+                      "part": null,
+                      "issue": null,
+                      "page": "064614"
+                    },
+                    "date": 2014
+                  }
+                }
               },
               "free_text": [
-                " Table II of Phys.Rev.C 89(2014)064614"
+                " Table II"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],

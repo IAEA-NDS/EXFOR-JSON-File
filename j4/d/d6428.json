@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:23:29+0000",
+  "time_stamp": "2026-12-03T07:57:47+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D6428",
-        "N2": 20220719,
+        "N2": 20260728,
         "alteration_flag": " ",
-        "transmission_identification": "D137"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D6428001",
-            "N2": 20220719,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 12,
@@ -27,8 +27,8 @@
               "coded_information": null,
               "free_text": [
                 "Cross-section measurement of the 114Cd(p,gamma)115mIn",
-                "reaction for nuclear reactor and astrophysical",
-                "applications"
+                "  reaction for nuclear reactor and astrophysical",
+                " applications"
               ]
             }
           ],
@@ -65,6 +65,7 @@
               "pointer": "",
               "coded_information": [
                 "3INDBDA",
+                "3INDGND",
                 "3INDMNP",
                 "3INDTRM"
               ],
@@ -79,17 +80,7 @@
               ],
               "free_text": [
                 " Universidad de Salamanca, Calle Espejo s/n,",
-                "Salamanca"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "3INDIND"
-              ],
-              "free_text": [
-                " Institute for Plasma Research, Gandhinagar,",
-                "Gujarat"
+                " Salamanca"
               ]
             },
             {
@@ -109,7 +100,7 @@
               ],
               "free_text": [
                 " Kahramanmaras Sutcu Imam University,",
-                "        Kahramanmaras"
+                " Kahramanmaras"
               ]
             }
           ],
@@ -167,9 +158,9 @@
               },
               "free_text": [
                 " natCd target of ~250 micron",
-                "thickness, and Cu foil of ~3.56 micron thickness was",
-                "used as an energy degrader. A constant beam current",
-                "of 150 nA was used for the proton beam."
+                " thickness, and Cu foil of ~3.56 micron thickness was",
+                " used as an energy degrader. A constant beam current",
+                " of 150 nA was used for the proton beam."
               ]
             }
           ],
@@ -229,11 +220,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "V.Vashi+",
+                "reference": {
+                  "code": "J,PR/C,105,044613,2022",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "105",
+                      "part": null,
+                      "issue": null,
+                      "page": "044613"
+                    },
+                    "date": 2022
+                  }
+                }
               },
               "free_text": [
-                " Table II of Phys.Rev.C,105(2022)044613"
+                " Table II"
               ]
             }
           ],
@@ -246,6 +251,16 @@
               },
               "free_text": [
                 " VT"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised."
               ]
             }
           ],
@@ -265,22 +280,22 @@
         {
           "SUBENT": {
             "N1": "D6428002",
-            "N2": 20220719,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-114(P,G)49-IN-115-M,,SIG",
+                "code": "48-CD-114(P,G)49-IN-115-M,,SIG,,,DERIV",
                 "code_unit": [
                   {
-                    "unit": "48-CD-114(P,G)49-IN-115-M,,SIG",
+                    "unit": "48-CD-114(P,G)49-IN-115-M,,SIG,,,DERIV",
                     "field": {
                       "reaction": "48-CD-114(P,G)49-IN-115-M",
                       "target": "48-CD-114",
@@ -288,7 +303,7 @@
                       "process": "G",
                       "product": "49-IN-115-M",
                       "quantity": ",SIG",
-                      "data_type": null,
+                      "data_type": "DERIV",
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -325,6 +340,30 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "The contribution of 116Cd(p,2n)115mIn was subtracted.",
+                " The cross section ratio of 114Cd(p,g)115mIn and",
+                " 116Cd(p,2n)115mIn was estimated using TALYS-1.95."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: DERIV added. ANALYSIS",
+                " added."
               ]
             }
           ],
@@ -390,22 +429,22 @@
         {
           "SUBENT": {
             "N1": "D6428003",
-            "N2": 20220719,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-114(P,N)49-IN-114-M,,SIG",
+                "code": "48-CD-114(P,N)49-IN-114-M,,SIG,,,DERIV",
                 "code_unit": [
                   {
-                    "unit": "48-CD-114(P,N)49-IN-114-M,,SIG",
+                    "unit": "48-CD-114(P,N)49-IN-114-M,,SIG,,,DERIV",
                     "field": {
                       "reaction": "48-CD-114(P,N)49-IN-114-M",
                       "target": "48-CD-114",
@@ -413,7 +452,7 @@
                       "process": "N",
                       "product": "49-IN-114-M",
                       "quantity": ",SIG",
-                      "data_type": null,
+                      "data_type": "DERIV",
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -450,6 +489,29 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "The cross section ratio of 114Cd(p,n)114mIn and",
+                " 113Cd(p,g)114mIn was estimated using TALYS-1.95."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: DERIV added. ANALYSIS",
+                " added."
               ]
             }
           ],

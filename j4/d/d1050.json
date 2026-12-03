@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:10:00+0000",
+  "time_stamp": "2026-12-03T07:57:11+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D1050",
-        "N2": 20231030,
+        "N2": 20260618,
         "alteration_flag": " ",
-        "transmission_identification": "D139"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D1050001",
-            "N2": 20231030,
+            "N2": 20260618,
             "alteration_flag": " ",
-            "transmission_identification": "D139"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 12,
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "The activation of W and Zr by deuterons at energies up",
-                "to 20 MeV"
+                " to 20 MeV"
               ]
             }
           ],
@@ -197,7 +197,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                "        Charge measurement             (5%)"
+                " Charge measurement (5%)"
               ]
             },
             {
@@ -209,7 +209,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                "        Foil thickness                 (2%)"
+                " Foil thickness (2%)"
               ]
             },
             {
@@ -221,7 +221,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                "        Detector efficiency             (2%)"
+                " Detector efficiency (2%)"
               ]
             }
           ],
@@ -234,6 +234,16 @@
               },
               "free_text": [
                 " VT+On."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260618,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 009"
               ]
             }
           ],
@@ -1640,28 +1650,28 @@
         {
           "SUBENT": {
             "N1": "D1050009",
-            "N2": 20231030,
+            "N2": 20260618,
             "alteration_flag": " ",
-            "transmission_identification": "D139"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "74-W-0(D,X)75-RE-186,,SIG",
+                "code": "74-W-0(D,X)75-RE-186-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "74-W-0(D,X)75-RE-186,,SIG",
+                    "unit": "74-W-0(D,X)75-RE-186-G,,SIG",
                     "field": {
-                      "reaction": "74-W-0(D,X)75-RE-186",
+                      "reaction": "74-W-0(D,X)75-RE-186-G",
                       "target": "74-W-0",
                       "projectile": "D",
                       "process": "X",
-                      "product": "75-RE-186",
+                      "product": "75-RE-186-G",
                       "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
@@ -1679,9 +1689,27 @@
           "DECAY-DATA": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "flag": null,
+                "nuclide": "75-RE-186-G",
+                "half-life": {
+                  "value": 3.7183,
+                  "unit": "D"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      137.16
+                    ],
+                    "intensity": 0.0942
+                  }
+                ]
+              },
               "free_text": [
-                " (75-RE-186-G,3.7183D,DG,137.16,0.0942)"
+                ""
               ]
             }
           ],
@@ -1712,6 +1740,19 @@
               },
               "free_text": [
                 " Fig.8"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260618,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4: -G added",
+                " (By: Eva Simeckova, 2025-05-19)"
               ]
             }
           ],

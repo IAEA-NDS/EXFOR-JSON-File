@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:02:42+0000",
+  "time_stamp": "2026-12-03T07:57:00+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D0512",
-        "N2": 20180522,
+        "N2": 20260929,
         "alteration_flag": " ",
-        "transmission_identification": "D117"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D0512001",
-            "N2": 20180522,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "D117"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 11,
@@ -140,9 +140,9 @@
               "free_text": [
                 " Telescopes consisting of Si",
                 " detectors of the following thicknesses:",
-                "  50+400+6000 um (at 35 and 50 deg),",
-                "  50+400 um (at 80 deg),",
-                "  50+400+1000+2000 um (at 100 deg).",
+                ". 50+400+6000 um (at 35 and 50 deg),",
+                ". 50+400 um (at 80 deg),",
+                ". 50+400+1000+2000 um (at 100 deg).",
                 "Si telescope at 100 deg was also supplied with 7.5 cm",
                 " CsI scintillator detector standing outside the",
                 " scattering chamber.",
@@ -275,29 +275,23 @@
               "free_text": [
                 " On. AUTHOR corrected."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " On. Major revisions in 026-030."
+              ]
             }
           ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
           },
-          "COMMON": {
-            "N1": 1,
-            "N2": 0,
-            "pointer": [
-              ""
-            ],
-            "heading": [
-              "ERR-1"
-            ],
-            "unit": [
-              "PER-CENT"
-            ],
-            "value": [
-              10.0
-            ]
-          },
-          "ENDCOMMON": {
+          "NOCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -48281,22 +48275,22 @@
         {
           "SUBENT": {
             "N1": "D0512026",
-            "N2": 20090609,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "D068"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "79-AU-197(P,X)1-H-1,,SIG",
+                "code": "79-AU-197(P,X)1-H-1,,SIG,,MSC",
                 "code_unit": [
                   {
-                    "unit": "79-AU-197(P,X)1-H-1,,SIG",
+                    "unit": "79-AU-197(P,X)1-H-1,,SIG,,MSC",
                     "field": {
                       "reaction": "79-AU-197(P,X)1-H-1",
                       "target": "79-AU-197",
@@ -48305,7 +48299,7 @@
                       "product": "1-H-1",
                       "quantity": ",SIG",
                       "data_type": null,
-                      "general_quantity_modifier": null,
+                      "general_quantity_modifier": "MSC",
                       "quantity_236": ",SIG"
                     }
                   }
@@ -48313,19 +48307,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                "Cross section for production due to fireball process"
               ]
             }
           ],
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": [
-                "INTAD",
-                "INTED"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
+                "Fitting with INC and fireball spectrum shape"
               ]
             }
           ],
@@ -48356,6 +48348,18 @@
               },
               "free_text": [
                 " from 2.5 GeV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " On. REACTION and ANALYSIS revised."
               ]
             }
           ],
@@ -48409,22 +48413,22 @@
         {
           "SUBENT": {
             "N1": "D0512027",
-            "N2": 20090609,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "D068"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "79-AU-197(P,X)1-H-2,,SIG",
+                "code": "79-AU-197(P,X)1-H-2,,SIG,,MSC",
                 "code_unit": [
                   {
-                    "unit": "79-AU-197(P,X)1-H-2,,SIG",
+                    "unit": "79-AU-197(P,X)1-H-2,,SIG,,MSC",
                     "field": {
                       "reaction": "79-AU-197(P,X)1-H-2",
                       "target": "79-AU-197",
@@ -48433,7 +48437,7 @@
                       "product": "1-H-2",
                       "quantity": ",SIG",
                       "data_type": null,
-                      "general_quantity_modifier": null,
+                      "general_quantity_modifier": "MSC",
                       "quantity_236": ",SIG"
                     }
                   }
@@ -48441,19 +48445,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                "Cross section for production due to fireball process"
               ]
             }
           ],
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": [
-                "INTAD",
-                "INTED"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
+                "Fitting with INC and fireball spectrum shape"
               ]
             }
           ],
@@ -48484,6 +48486,18 @@
               },
               "free_text": [
                 " from 2.5 GeV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " On. REACTION and ANALYSIS revised."
               ]
             }
           ],
@@ -48537,22 +48551,22 @@
         {
           "SUBENT": {
             "N1": "D0512028",
-            "N2": 20090609,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "D068"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "79-AU-197(P,X)1-H-3,,SIG",
+                "code": "79-AU-197(P,X)1-H-3,,SIG,,MSC",
                 "code_unit": [
                   {
-                    "unit": "79-AU-197(P,X)1-H-3,,SIG",
+                    "unit": "79-AU-197(P,X)1-H-3,,SIG,,MSC",
                     "field": {
                       "reaction": "79-AU-197(P,X)1-H-3",
                       "target": "79-AU-197",
@@ -48561,7 +48575,7 @@
                       "product": "1-H-3",
                       "quantity": ",SIG",
                       "data_type": null,
-                      "general_quantity_modifier": null,
+                      "general_quantity_modifier": "MSC",
                       "quantity_236": ",SIG"
                     }
                   }
@@ -48569,19 +48583,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                "Cross section for production due to fireball process"
               ]
             }
           ],
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": [
-                "INTAD",
-                "INTED"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
+                "Fitting with INC and fireball spectrum shape"
               ]
             }
           ],
@@ -48612,6 +48624,18 @@
               },
               "free_text": [
                 " from 2.5 GeV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " On. REACTION and ANALYSIS revised."
               ]
             }
           ],
@@ -48665,22 +48689,22 @@
         {
           "SUBENT": {
             "N1": "D0512029",
-            "N2": 20090609,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "D068"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "79-AU-197(P,X)2-HE-3,,SIG",
+                "code": "79-AU-197(P,X)2-HE-3,,SIG,,MSC",
                 "code_unit": [
                   {
-                    "unit": "79-AU-197(P,X)2-HE-3,,SIG",
+                    "unit": "79-AU-197(P,X)2-HE-3,,SIG,,MSC",
                     "field": {
                       "reaction": "79-AU-197(P,X)2-HE-3",
                       "target": "79-AU-197",
@@ -48689,7 +48713,7 @@
                       "product": "2-HE-3",
                       "quantity": ",SIG",
                       "data_type": null,
-                      "general_quantity_modifier": null,
+                      "general_quantity_modifier": "MSC",
                       "quantity_236": ",SIG"
                     }
                   }
@@ -48697,19 +48721,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                "Cross section for production due to fireball process"
               ]
             }
           ],
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": [
-                "INTAD",
-                "INTED"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
+                "Fitting with INC and fireball spectrum shape"
               ]
             }
           ],
@@ -48740,6 +48762,18 @@
               },
               "free_text": [
                 " from 2.5 GeV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " On. REACTION and ANALYSIS revised."
               ]
             }
           ],
@@ -48793,22 +48827,22 @@
         {
           "SUBENT": {
             "N1": "D0512030",
-            "N2": 20090609,
+            "N2": 20260929,
             "alteration_flag": " ",
-            "transmission_identification": "D068"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "79-AU-197(P,X)2-HE-4,,SIG",
+                "code": "79-AU-197(P,X)2-HE-4,,SIG,,MSC",
                 "code_unit": [
                   {
-                    "unit": "79-AU-197(P,X)2-HE-4,,SIG",
+                    "unit": "79-AU-197(P,X)2-HE-4,,SIG,,MSC",
                     "field": {
                       "reaction": "79-AU-197(P,X)2-HE-4",
                       "target": "79-AU-197",
@@ -48817,7 +48851,7 @@
                       "product": "2-HE-4",
                       "quantity": ",SIG",
                       "data_type": null,
-                      "general_quantity_modifier": null,
+                      "general_quantity_modifier": "MSC",
                       "quantity_236": ",SIG"
                     }
                   }
@@ -48825,19 +48859,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                ""
+                "",
+                "Cross section for production due to fireball process"
               ]
             }
           ],
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": [
-                "INTAD",
-                "INTED"
-              ],
+              "coded_information": null,
               "free_text": [
-                ""
+                "Fitting with INC and fireball spectrum shape"
               ]
             }
           ],
@@ -48848,7 +48880,7 @@
                 "status": [
                   "DEP"
                 ],
-                "subentry_number": "D0512002",
+                "subentry_number": "D0512006",
                 "author": null,
                 "reference": null
               },
@@ -48862,12 +48894,24 @@
                 "status": [
                   "DEP"
                 ],
-                "subentry_number": "D0514002",
+                "subentry_number": "D0514006",
                 "author": null,
                 "reference": null
               },
               "free_text": [
                 " from 2.5 GeV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260929,
+                "history": "A"
+              },
+              "free_text": [
+                " On. REACTION and ANALYSIS revised."
               ]
             }
           ],

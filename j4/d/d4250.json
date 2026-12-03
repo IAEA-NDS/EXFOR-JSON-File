@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:14:09+0000",
+  "time_stamp": "2026-12-03T07:57:30+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D4250",
-        "N2": 20111208,
+        "N2": 20260615,
         "alteration_flag": " ",
-        "transmission_identification": "D081"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D4250001",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 13,
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "Study of activation cross-sections of deuteron",
-                "induced reactions on rhodium up to 40 MeV"
+                " induced reactions on rhodium up to 40 MeV"
               ]
             }
           ],
@@ -94,31 +94,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "nuclide": "45-RH-103",
-                "field_identifier": "NAT",
-                "value": 100.0
-              },
-              "free_text": [
-                " High purity 0.0123 mm Rh  foils"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "nuclide": null,
-                "field_identifier": null,
-                "value": null
-              },
-              "free_text": [
-                " were used interleaved with Al 0.1  mm",
-                "monitor foils."
-              ]
-            }
-          ],
           "FACILITY": [
             {
               "pointer": "",
@@ -130,6 +105,16 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "High purity 0.0123 mm Rh foils (Goodfellow)",
+                " were used interleaved with Al 0.1 mm monitor foils."
               ]
             }
           ],
@@ -156,18 +141,12 @@
                 "STTA"
               ],
               "free_text": [
-                "The irradiation of",
-                "the targets was performed in He gas atmosphere in a",
-                "water-cooled, Faraday-cup like target holder. For",
-                "determination of the beam intensity and the energy.",
-                "The target stack was irradiated with 40 MeV incident",
-                "energy, with collimated proton beam for 30 min, at",
-                "about 24 nA. The radioactivity of each sample and",
-                "monitor foil was measured nondestructively by HPGe",
-                "c-spectrometry twice. A first counting was started",
-                "about 20 h after the end of the bombardment (EOB),",
-                "the second series about 7-10 days after EOB. The",
-                "decay data were taken from NUDAT."
+                " Targets were",
+                " irradiated in He gas in a water-cooled Faraday-cup",
+                " holder using a 40 MeV collimated proton beam for",
+                " 30 min at ~24 nA. Activities were measured twice by",
+                " HPGe gamma-spectrometry: ~20 h after EOB and again",
+                " after 7-10 days, using decay data from NUDAT."
               ]
             }
           ],
@@ -237,7 +216,7 @@
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "F.TARKANYI+",
+                "author": "F.Tarkanyi+",
                 "reference": {
                   "code": "R,IAEA-NDS-1211,2001",
                   "field": {
@@ -261,6 +240,18 @@
               ]
             }
           ],
+          "ADD-RES": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "TTY-C"
+              ],
+              "free_text": [
+                " Fitted excitation functions were used for",
+                " calculation of thick target yields."
+              ]
+            }
+          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -271,11 +262,9 @@
                 "correlation_property": null
               },
               "free_text": [
-                "The uncertainty of the energy of the",
-                "bombarding beam in the middle of each irradiated foil",
-                "was estimated combining the uncertainties of the",
-                "energy degradation depending on the thickness of the",
-                "target foils in the stack and the energy straggling."
+                " The beam energy uncertainty at the foil center",
+                " was estimated from energy loss in the stack foils and",
+                " energy straggling effects."
               ]
             },
             {
@@ -287,45 +276,9 @@
                 "correlation_property": null
               },
               "free_text": [
-                "The uncertainties of the cross-section",
-                "values were estimated in the standard way: the",
-                "independent relative errors of the linearly",
-                "contributing processes were summed quadratically and",
-                "the square root of the sum was taken. The average",
-                "uncertainty was found  to be 12-14%."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "THEO"
-              ],
-              "free_text": [
-                " The experimental data were compared to the",
-                "results of the theoretical model codes TALYS, EMPIRE",
-                "and ALICE-IPPE."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "COMP"
-              ],
-              "free_text": [
-                " The measured experimental data were compared",
-                "to those found in the literature."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "TTY-C"
-              ],
-              "free_text": [
-                " Fitted excitation functions were used for",
-                "calculation of thick target yields."
+                " The uncertainties in cross-sections were",
+                " calculated by combining independent relative errors in",
+                " quadrature, giving an average uncertainty of 12-14%."
               ]
             }
           ],
@@ -338,6 +291,17 @@
               },
               "free_text": [
                 ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. SAMPLE:NAT=100->NAT=1.00 replaced.",
+                " Entry revised"
               ]
             }
           ],
@@ -357,12 +321,12 @@
         {
           "SUBENT": {
             "N1": "D4250002",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -428,11 +392,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 2 of the reference"
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -534,12 +524,12 @@
         {
           "SUBENT": {
             "N1": "D4250003",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -650,11 +640,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 2 of the reference"
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -726,12 +742,12 @@
         {
           "SUBENT": {
             "N1": "D4250004",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -806,11 +822,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 2 of the reference"
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -870,12 +912,12 @@
         {
           "SUBENT": {
             "N1": "D4250005",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -950,11 +992,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 2 of the reference"
+                " Table 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1044,12 +1112,12 @@
         {
           "SUBENT": {
             "N1": "D4250006",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -1169,11 +1237,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 3 of the reference"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1275,12 +1369,12 @@
         {
           "SUBENT": {
             "N1": "D4250007",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -1373,11 +1467,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 3 of the reference"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1479,12 +1599,12 @@
         {
           "SUBENT": {
             "N1": "D4250008",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -1569,11 +1689,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 3 of the reference"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1669,12 +1815,12 @@
         {
           "SUBENT": {
             "N1": "D4250009",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -1758,11 +1904,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 3 of the reference"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1834,41 +2006,49 @@
         {
           "SUBENT": {
             "N1": "D4250010",
-            "N2": 20111208,
+            "N2": 20260615,
             "alteration_flag": " ",
-            "transmission_identification": "D081"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "45-RH-103(D,X)45-RH-100-G,IND/M+,SIG",
+                "code": "45-RH-103(D,X)45-RH-100-G,M+,SIG",
                 "code_unit": [
                   {
-                    "unit": "45-RH-103(D,X)45-RH-100-G,IND/M+,SIG",
+                    "unit": "45-RH-103(D,X)45-RH-100-G,M+,SIG",
                     "field": {
                       "reaction": "45-RH-103(D,X)45-RH-100-G",
                       "target": "45-RH-103",
                       "projectile": "D",
                       "process": "X",
                       "product": "45-RH-100-G",
-                      "quantity": "IND/M+,SIG",
+                      "quantity": "M+,SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND/M+,SIG"
+                      "quantity_236": "M+,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "  Includes formation via decay of 100mRh but excludes",
-                "  formation via decay of 100Pd."
+                ""
+              ]
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Includes formation via decay of 100mRh but excludes",
+                " formation via decay of 100Pd."
               ]
             }
           ],
@@ -1934,11 +2114,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "F.Ditroi+",
+                "reference": {
+                  "code": "J,NIM/B,269,1963,2011",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM/B",
+                      "number": null,
+                      "volume": "269",
+                      "part": null,
+                      "issue": null,
+                      "page": "1963"
+                    },
+                    "date": 2011
+                  }
+                }
               },
               "free_text": [
-                "data were taken from table 3 of the reference"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260615,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. REACTION: SF5: IND deleted.",
+                " STATUS updated."
               ]
             }
           ],

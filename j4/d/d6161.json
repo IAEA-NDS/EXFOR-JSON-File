@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:20:22+0000",
+  "time_stamp": "2026-12-03T07:57:45+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D6161",
-        "N2": 20130109,
+        "N2": 20260728,
         "alteration_flag": " ",
-        "transmission_identification": "D087"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D6161001",
-            "N2": 20130109,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D087"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 13,
+            "N1": 12,
             "N2": 0
           },
           "TITLE": [
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "Exciton model analysis of alpha-induced reactions on",
-                "manganese"
+                " manganese"
               ]
             }
           ],
@@ -59,10 +59,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "J,NC/A,104,(4),475,1991",
+                "code": "J,NC/A,104,475,1991",
                 "code_unit": [
                   {
-                    "unit": "J,NC/A,104,(4),475,1991",
+                    "unit": "J,NC/A,104,475,1991",
                     "doi": "10.1007/BF02813585",
                     "field": {
                       "reference_type": "J",
@@ -71,7 +71,7 @@
                         "number": null,
                         "volume": "104",
                         "part": null,
-                        "issue": "4",
+                        "issue": null,
                         "page": "475"
                       },
                       "date": 1991
@@ -141,8 +141,19 @@
                 " thickness 6.75 mg/cm2.",
                 "The Al backing of samples served as the heat",
                 " conductors as well as energy degraders. Additional",
-                " degraders of aluminium have also been used in some",
+                " degraders of aluminum have also been used in some",
                 " cases."
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "GELI"
+              ],
+              "free_text": [
+                " Energy resolution 2 KeV for 1.33 MeV gamma ray"
               ]
             }
           ],
@@ -150,6 +161,7 @@
             {
               "pointer": "",
               "coded_information": [
+                "ACTIV",
                 "GSPEC",
                 "STTA",
                 "EDEG"
@@ -168,30 +180,6 @@
               "free_text": [
                 " Beam flux (~10E+12/s/cm2) was determined by",
                 " charge collected in Faraday cup."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Energy resolution 2 KeV for 1.33 MeV gamma ray"
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "COMP"
-              ],
-              "free_text": [
-                " Excitation functions have also been calculated",
-                " theoretically using two different computer codes, viz.",
-                " ALICE/LIVERMORE-82 and ACT"
               ]
             }
           ],
@@ -279,11 +267,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "B.P.Singh+",
+                "reference": {
+                  "code": "J,NC/A,104,475,1991",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NC/A",
+                      "number": null,
+                      "volume": "104",
+                      "part": null,
+                      "issue": null,
+                      "page": "475"
+                    },
+                    "date": 1991
+                  }
+                }
               },
               "free_text": [
-                " Table I of Nuovo.Cim.104A(1991)475"
+                " Table I"
               ]
             }
           ],
@@ -306,6 +308,17 @@
               },
               "free_text": [
                 " BL+On."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. METHOD: ACTIV added. REFERENCE: issue",
+                " deleted and STATUS added."
               ]
             }
           ],

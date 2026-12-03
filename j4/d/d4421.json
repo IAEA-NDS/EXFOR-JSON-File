@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:16:35+0000",
+  "time_stamp": "2026-12-03T07:57:43+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D4421",
-        "N2": 20220607,
+        "N2": 20260728,
         "alteration_flag": " ",
-        "transmission_identification": "D137"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D4421001",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 13,
+            "N1": 14,
             "N2": 0
           },
           "TITLE": [
@@ -27,7 +27,7 @@
               "coded_information": null,
               "free_text": [
                 "New experimental data on excitation functions of",
-                "3He-induced nuclear reactions on Ta up to 27MeV"
+                " 3He-induced nuclear reactions on Ta up to 27MeV"
               ]
             }
           ],
@@ -109,7 +109,7 @@
               "coded_information": null,
               "free_text": [
                 "High purity (99.98%) natural tantalum foils 8.6 um",
-                "thick as target and 12 um Ti as monitor foils."
+                " thick as target and 12 um Ti as monitor foils."
               ]
             }
           ],
@@ -132,7 +132,7 @@
               ],
               "free_text": [
                 " Cross sections were measured by using charged",
-                "particle activation method."
+                " particle activation method."
               ]
             },
             {
@@ -141,8 +141,8 @@
                 "STTA"
               ],
               "free_text": [
-                " Two stakcs were irradiated with 3He-particle",
-                "beam of 27 MeV, 100 nA for 1 h."
+                " Two stacks were irradiated with 3He-particle",
+                " beam of 27 MeV, 100 nA for 1 h."
               ]
             },
             {
@@ -152,7 +152,7 @@
               ],
               "free_text": [
                 " Activity measurement of the reaction products",
-                "was done by Gamma-spectrometry based on HPGe detectors."
+                " was done by Gamma-spectrometry based on HPGe detectors"
               ]
             },
             {
@@ -161,10 +161,10 @@
                 "EDEG"
               ],
               "free_text": [
-                "Energy degradation was calculated by using the",
-                "polynomial approximation of Andersen ad Ziegler.",
-                "The activities of the produced radionuclides were",
-                "measured nondestructively without chemical separation."
+                " Energy degradation was calculated by using the",
+                " polynomial approximation of Andersen ad Ziegler.",
+                " The activities of the produced radionuclides were",
+                " measured nondestructively without chemical separation."
               ]
             }
           ],
@@ -229,6 +229,18 @@
               ]
             }
           ],
+          "ADD-RES": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "TTY-C"
+              ],
+              "free_text": [
+                " Integral yields were calculated from the",
+                " fitted experimental cross sections."
+              ]
+            }
+          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -240,11 +252,12 @@
               },
               "free_text": [
                 "The mean energy in the first foil was estimated",
-                "as 26.41 +- 0.3MeV for the first stack and",
-                "26.65 +- 0.29 MeV for the second stack.",
+                " as",
+                ". for first stack 26.41 +/- 0.3 MeV",
+                ". for second stack 26.65 +- 0.29 MeV",
                 "The uncertainty on the median energy in the last foil",
-                "of the stacks reached a value of +- 1.43 MeV and",
-                "+- 1.41 MeV respectively."
+                " of the stacks reached a value of +/- 1.43 MeV and",
+                " +/- 1.41 MeV respectively."
               ]
             },
             {
@@ -257,10 +270,10 @@
               },
               "free_text": [
                 " The uncertainty on the cross section values",
-                "are estimated in the standard way as the square root",
-                "of the quadratic summation of the independently",
-                "contributing parameters. Uncertainty of time parameters",
-                "is not included."
+                " are estimated in the standard way as the square root",
+                " of the quadratic summation of the independently",
+                " contributing parameters. Uncertainty of time",
+                " parameters is not included."
               ]
             },
             {
@@ -272,7 +285,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " number of target atoms (3 %)"
+                " number of target atoms (3%)"
               ]
             },
             {
@@ -284,7 +297,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " detector efficiency (7 %)"
+                " detector efficiency (7%)"
               ]
             },
             {
@@ -296,7 +309,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " beam intensity including correction(7 %)"
+                " beam intensity including correction(7%)"
               ]
             },
             {
@@ -308,7 +321,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " decay data gamma intensities (3 %)"
+                " decay data gamma intensities (3%)"
               ]
             },
             {
@@ -320,19 +333,37 @@
                 "correlation_property": null
               },
               "free_text": [
-                " statistical and peak fitting (10 %)"
+                " statistical and peak fitting (10%)"
               ]
             }
           ],
-          "ADD-RES": [
+          "STATUS": [
             {
               "pointer": "",
-              "coded_information": [
-                "TTY-C"
-              ],
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "B.M.Ali",
+                "reference": {
+                  "code": "J,PR/C,102,064608,2020",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "102",
+                      "part": null,
+                      "issue": null,
+                      "page": "064608"
+                    },
+                    "date": 2020
+                  }
+                }
+              },
               "free_text": [
-                " Integral yields were calculated from the",
-                "fitted experimental cross sections."
+                " Table III"
               ]
             }
           ],
@@ -345,6 +376,16 @@
               },
               "free_text": [
                 "  ts."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260728,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised."
               ]
             }
           ],
@@ -396,12 +437,12 @@
         {
           "SUBENT": {
             "N1": "D4421002",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -450,7 +491,7 @@
                     "energy": [
                       360.7
                     ],
-                    "intensity": 0.2
+                    "intensity": 0.1045
                   },
                   {
                     "radiation_type": [
@@ -486,19 +527,26 @@
               ]
             }
           ],
-          "STATUS": [
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By M.Al-Abyad: The 360 keV gamma intensity newly",
+                " determined by authors (10.45%) is used instead of 20%."
+              ]
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
+                "date": 20260728,
+                "history": "A"
               },
               "free_text": [
-                " Data are from table 3. J,PR/C,102,064608,2020."
+                " VT. DECAY-DATA: 360 keV gamma intensity",
+                " 20%->10.45% replaced and COMMENT added."
               ]
             }
           ],
@@ -612,12 +660,12 @@
         {
           "SUBENT": {
             "N1": "D4421003",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -702,19 +750,25 @@
               ]
             }
           ],
-          "STATUS": [
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "182mRe contribution subtracted."
+              ]
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
+                "date": 20260728,
+                "history": "A"
               },
               "free_text": [
-                " Data are from table 3. J,PR/C,102,064608,2020."
+                " VT. STATUS updated and shifted to 001.",
+                " CORRECTION added."
               ]
             }
           ],
@@ -822,9 +876,9 @@
         {
           "SUBENT": {
             "N1": "D4421004",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 3,
@@ -903,19 +957,15 @@
               ]
             }
           ],
-          "STATUS": [
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
+                "date": 20260728,
+                "history": "U"
               },
               "free_text": [
-                " Data are from table 3. J,PR/C,102,064608,2020."
+                " VT. STATUS updated and shifted to 001"
               ]
             }
           ],
@@ -1029,9 +1079,9 @@
         {
           "SUBENT": {
             "N1": "D4421005",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 3,
@@ -1041,20 +1091,20 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "73-TA-181(HE3,X)73-TA-178-G,,SIG",
+                "code": "73-TA-181(HE3,X)73-TA-178-G,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "73-TA-181(HE3,X)73-TA-178-G,,SIG",
+                    "unit": "73-TA-181(HE3,X)73-TA-178-G,CUM,SIG",
                     "field": {
                       "reaction": "73-TA-181(HE3,X)73-TA-178-G",
                       "target": "73-TA-181",
                       "projectile": "HE3",
                       "process": "X",
                       "product": "73-TA-178-G",
-                      "quantity": ",SIG",
+                      "quantity": "CUM,SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": ",SIG"
+                      "quantity_236": "CUM,SIG"
                     }
                   }
                 ],
@@ -1110,19 +1160,16 @@
               ]
             }
           ],
-          "STATUS": [
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
+                "date": 20260728,
+                "history": "A"
               },
               "free_text": [
-                " Data are from table 3. J,PR/C,102,064608,2020."
+                " VT. REACTION: SF5: CUM added.",
+                " STATUS updated and shifted to 001"
               ]
             }
           ],
@@ -1212,12 +1259,12 @@
         {
           "SUBENT": {
             "N1": "D4421006",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
@@ -1284,19 +1331,26 @@
               ]
             }
           ],
-          "STATUS": [
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "The 178Ta contribution was subtracted due to the",
+                " overlap of its 93.32 keV gamma line with that of 180Ta"
+              ]
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
+                "date": 20260728,
+                "history": "U"
               },
               "free_text": [
-                " Data are from table 3. J,PR/C,102,064608,2020."
+                " VT. CORREACTION added. STATUS updated and",
+                " shifted to 001"
               ]
             }
           ],
@@ -1398,9 +1452,9 @@
         {
           "SUBENT": {
             "N1": "D4421007",
-            "N2": 20220607,
+            "N2": 20260728,
             "alteration_flag": " ",
-            "transmission_identification": "D137"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 3,
@@ -1531,19 +1585,15 @@
               ]
             }
           ],
-          "STATUS": [
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "TABLE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
+                "date": 20260728,
+                "history": "U"
               },
               "free_text": [
-                " Data are from table 3. J,PR/C,102,064608,2020."
+                " VT. STATUS updated and shifted to 001"
               ]
             }
           ],

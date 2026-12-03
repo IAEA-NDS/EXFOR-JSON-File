@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:08:48+0000",
+  "time_stamp": "2026-12-03T07:57:10+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D0966",
-        "N2": 20200107,
+        "N2": 20260507,
         "alteration_flag": " ",
-        "transmission_identification": "D125"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D0966001",
-            "N2": 20200107,
+            "N2": 20260507,
             "alteration_flag": " ",
-            "transmission_identification": "D125"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 11,
@@ -36,7 +36,7 @@
               "coded_information": [
                 "R.Pampa Condori",
                 "R.Lichtenthaeler",
-                "P.N de Faria",
+                "P.N.de Faria",
                 "A.Lepine-Szily",
                 "L.R.Gasques",
                 "M.C.Morais",
@@ -227,6 +227,17 @@
               "free_text": [
                 " On"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260507,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. AUTHOR: P.N de Faria->P.N.de Faria",
+                " replaced and STATUS updated in 002"
+              ]
             }
           ],
           "ENDBIB": {
@@ -245,50 +256,36 @@
         {
           "SUBENT": {
             "N1": "D0966002",
-            "N2": 20200107,
+            "N2": 20260507,
             "alteration_flag": " ",
-            "transmission_identification": "D125"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "(1-H-1(2-HE-6,EL)1-H-1,,DA)=(2-HE-6(P,EL)2-HE-6,,DA)",
+                "code": "1-H-1(2-HE-6,EL)1-H-1,,DA,P",
                 "code_unit": [
                   {
-                    "unit": "1-H-1(2-HE-6,EL)1-H-1,,DA",
+                    "unit": "1-H-1(2-HE-6,EL)1-H-1,,DA,P",
                     "field": {
                       "reaction": "1-H-1(2-HE-6,EL)1-H-1",
                       "target": "1-H-1",
                       "projectile": "2-HE-6",
                       "process": "EL",
                       "product": "1-H-1",
-                      "quantity": ",DA",
+                      "quantity": ",DA,P",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": ",DA"
-                    }
-                  },
-                  {
-                    "unit": "2-HE-6(P,EL)2-HE-6,,DA",
-                    "field": {
-                      "reaction": "2-HE-6(P,EL)2-HE-6",
-                      "target": "2-HE-6",
-                      "projectile": "P",
-                      "process": "EL",
-                      "product": "2-HE-6",
-                      "quantity": ",DA",
-                      "data_type": null,
-                      "general_quantity_modifier": null,
-                      "quantity_236": ",DA"
+                      "quantity_236": ",DA,*"
                     }
                   }
                 ],
-                "unit_combination": "((%)=(%))"
+                "unit_combination": "(%)"
               },
               "free_text": [
                 ""
@@ -303,13 +300,39 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "R.Pampa Condori+",
+                "reference": {
+                  "code": "S,AIP-1625,187,2014",
+                  "field": {
+                    "reference_type": "S",
+                    "reference": {
+                      "code": "AIP-",
+                      "number": "1625",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": "187"
+                    },
+                    "date": 2014
+                  }
+                }
               },
               "free_text": [
-                " Fig.6 of AIP Conf.Proc.1625(2014)187.",
+                " Fig.6",
                 " 20 deg was not digitized since the x-axis scale is",
                 " not printed on the figure image."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260507,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],

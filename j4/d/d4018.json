@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T14:10:45+0000",
+  "time_stamp": "2026-12-03T07:57:13+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "D4018",
-        "N2": 20060731,
+        "N2": 20260805,
         "alteration_flag": " ",
-        "transmission_identification": "D060"
+        "transmission_identification": "D154"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "D4018001",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 10,
@@ -27,9 +27,9 @@
               "coded_information": null,
               "free_text": [
                 "Excitation functions of some proton and deuteron",
-                "induced reactions on iron and alpha-particle induced",
-                "reactions on manganese in the energy region up to 25",
-                "MeV"
+                " induced reactions on iron and alpha-particle induced",
+                " reactions on manganese in the energy region up to",
+                " 25 MeV"
               ]
             }
           ],
@@ -121,22 +121,15 @@
                 "EXTB"
               ],
               "free_text": [
-                "decay data of the measured products",
-                "were taken from e. Browne and r.B.Firestone, table of",
-                "radioactive isotopes (V.S. Shirley, ed) wiley, new",
-                "york, 1986. The energy of the primary beam was",
-                "determined via measuring the distance between two beam",
-                "bounces according to z. Kormany, nim a337,258,1994.",
-                "the energy of the particles in each samples were",
-                "obtained from range-energy formula (C.F.Williamson et",
-                "Al.,Rapport CEA-R,3042,1966). When the covered energy",
-                "range in a foil was significant considering the",
-                "excitation functions of the investigated reactions",
-                "derived from model calculation the energy degradation",
-                "and the beam current along the stack were checked by",
-                "monitor reactions. The average beam current were",
-                "deduced from monitor reactions and from charge",
-                "collection in a faraday cup."
+                " Decay data were taken from Browne",
+                " and Firestone (1986). The primary beam energy was",
+                " determined according to Kormany (1994), and particle",
+                " energies in the samples were calculated using the",
+                " range-energy formula of Williamson et al. (1966).",
+                " Beam energy degradation and current were checked",
+                " using monitor reactions. The average beam current was",
+                " determined from monitor reactions and Faraday-cup",
+                " charge measurements."
               ]
             }
           ],
@@ -161,8 +154,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                "the primary energy was measured by time of",
-                "flight method and the uncertainty was +-0.15 Mev."
+                " The primary energy was measured by time of",
+                " flight method and the uncertainty was +/-0.15 Mev."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "DATA-ERR",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " No information on sources of uncertainty."
               ]
             }
           ],
@@ -194,7 +199,17 @@
                 "history": "A"
               },
               "free_text": [
-                " BIB section upgrated. Ref.corrected"
+                " BIB section upgraded. Ref.corrected"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised."
               ]
             }
           ],
@@ -214,51 +229,36 @@
         {
           "SUBENT": {
             "N1": "D4018002",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "26-FE-58(P,N)27-CO-58-G,M+,SIG",
+                "code": "26-FE-58(P,N)27-CO-58,,SIG",
                 "code_unit": [
                   {
-                    "unit": "26-FE-58(P,N)27-CO-58-G,M+,SIG",
+                    "unit": "26-FE-58(P,N)27-CO-58,,SIG",
                     "field": {
-                      "reaction": "26-FE-58(P,N)27-CO-58-G",
+                      "reaction": "26-FE-58(P,N)27-CO-58",
                       "target": "26-FE-58",
                       "projectile": "P",
                       "process": "N",
-                      "product": "27-CO-58-G",
-                      "quantity": "M+,SIG",
+                      "product": "27-CO-58",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-58-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -292,36 +292,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary proton energy used were:",
-                "18.61 Mev and 14.87 Mev and had an uncertainty of +-",
-                "0.15 Mev. High purity Cu and Ni foils were inserted",
-                "into the stacks with different thicknesses allowing",
-                "changes in the  mean energies of the irradiated Fe",
-                "samples. Four stacks were irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary proton energies were 18.61 and 14.87 MeV",
+                " (+/-0.15 MeV). The Cu and Ni foils of different",
+                " thicknesses were used for energy degradation. Four",
+                " stacks were irradiated for 20-30 min"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -350,7 +344,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -379,7 +373,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -408,7 +402,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -437,7 +431,7 @@
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -468,11 +462,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "F.TARKANYI+",
+                "author": "F.Tarkanyi+",
                 "reference": {
                   "code": "J,ARI,42,513,1991",
                   "field": {
@@ -492,15 +486,15 @@
                 }
               },
               "free_text": [
-                ""
+                " Ni(p,x)57Co"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "R.COLLE+",
+                "author": "R.Colle+",
                 "reference": {
                   "code": "J,PR/C,9,1819,1974",
                   "field": {
@@ -520,15 +514,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(p,n)63Zn"
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "P.KOPECKY",
+                "author": "P.Kopecky+",
                 "reference": {
                   "code": "J,ARI,36,657,1985",
                   "field": {
@@ -548,7 +542,7 @@
                 }
               },
               "free_text": [
-                ""
+                " 65Cu(p,n)65Zn"
               ]
             }
           ],
@@ -558,7 +552,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "A0146012",
-                "author": "R.MICHEL+",
+                "author": "R.Michel+",
                 "reference": {
                   "code": "J,NP/A,322,40,1979",
                   "field": {
@@ -584,7 +578,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "A0145009",
-                "author": "R.MICHEL+",
+                "author": "R.Michel+",
                 "reference": {
                   "code": "J,JRC,59,467,1980",
                   "field": {
@@ -603,6 +597,50 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table III"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4-SF5: -G,M+ deleted.",
+                " Pointer deleted from MONITOR and MONIT-REF. RAD-DET",
+                " deleted and STATUS added."
               ]
             }
           ],
@@ -806,12 +844,12 @@
         {
           "SUBENT": {
             "N1": "D4018003",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -836,21 +874,6 @@
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-57",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -893,36 +916,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary proton energy used were:",
-                "18.61 Mev and 14.87 Mev and had an uncertainty of +-",
-                "0.15 Mev. High purity Cu and Ni foils were inserted",
-                "into the stacks with different thicknesses allowing",
-                "changes in the  mean energies of the irradiated Fe",
-                "samples. Four stacks were irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary proton energies were 18.61 and 14.87 MeV",
+                " (+/-0.15 MeV). The Cu and Ni foils of different",
+                " thicknesses were used for energy degradation. Four",
+                " stacks were irradiated for 20-30 min"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -951,7 +968,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -980,7 +997,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1009,7 +1026,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1038,7 +1055,7 @@
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1069,11 +1086,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "F.TARKANYI+",
+                "author": "F.Tarkanyi+",
                 "reference": {
                   "code": "J,ARI,42,513,1991",
                   "field": {
@@ -1093,15 +1110,15 @@
                 }
               },
               "free_text": [
-                ""
+                " Ni(p,x)57Co"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "R.COLLE+",
+                "author": "R.Colle+",
                 "reference": {
                   "code": "J,PR/C,9,1819,1974",
                   "field": {
@@ -1121,15 +1138,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(p,n)63Zn"
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "P.KOPECKY",
+                "author": "P.Kopecky+",
                 "reference": {
                   "code": "J,ARI,36,657,1985",
                   "field": {
@@ -1149,7 +1166,7 @@
                 }
               },
               "free_text": [
-                ""
+                " 65Cu(p,n)65Zn"
               ]
             }
           ],
@@ -1159,7 +1176,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "A0146011",
-                "author": "R.MICHEL+",
+                "author": "R.Michel+",
                 "reference": {
                   "code": "J,NP/A,322,40,1979",
                   "field": {
@@ -1185,7 +1202,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "A0145009",
-                "author": "R.MICHEL+",
+                "author": "R.Michel+",
                 "reference": {
                   "code": "J,JRC,59,467,1980",
                   "field": {
@@ -1211,7 +1228,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "T0276005",
-                "author": "N.C.SCHOEN+",
+                "author": "N.C.Schoen+",
                 "reference": {
                   "code": "J,PR/C,20,88,1979",
                   "field": {
@@ -1263,7 +1280,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": null,
-                "author": "C.H.JOHNSON+",
+                "author": "C.H.Johnson+",
                 "reference": {
                   "code": "R,ORNL-2910,1960",
                   "field": {
@@ -1282,6 +1299,49 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table III"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Pointer deleted form MONITOR and",
+                " MONIT-REF. RAD-DET deleted and STATUS added."
               ]
             }
           ],
@@ -1485,12 +1545,12 @@
         {
           "SUBENT": {
             "N1": "D4018004",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -1515,21 +1575,6 @@
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-56",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1572,36 +1617,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary proton energy used were:",
-                "18.61 Mev and 14.87 Mev and had an uncertainty of +-",
-                "0.15 Mev. High purity Cu and Ni foils were inserted",
-                "into the stacks with different thicknesses allowing",
-                "changes in the  mean energies of the irradiated Fe",
-                "samples. Four stacks were irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary proton energies were 18.61 and 14.87 MeV",
+                " (+/-0.15 MeV). Cu and Ni foils of different",
+                " thicknesses were used for energy degradation.",
+                " Four stacks were irradiated for 20-30 min"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1630,7 +1669,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1659,7 +1698,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1688,7 +1727,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1717,7 +1756,7 @@
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -1748,11 +1787,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "F.TARKANYI+",
+                "author": "F.Tarkanyi+",
                 "reference": {
                   "code": "J,ARI,42,513,1991",
                   "field": {
@@ -1772,15 +1811,15 @@
                 }
               },
               "free_text": [
-                ""
+                " Ni(p,x)57Co"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "R.COLLE+",
+                "author": "R.Colle+",
                 "reference": {
                   "code": "J,PR/C,9,1819,1974",
                   "field": {
@@ -1800,15 +1839,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(p,n)63Zn"
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "P.KOPECKY",
+                "author": "P.Kopecky+",
                 "reference": {
                   "code": "J,ARI,36,657,1985",
                   "field": {
@@ -1828,7 +1867,7 @@
                 }
               },
               "free_text": [
-                ""
+                " 65Cu(p,n)65Zn"
               ]
             }
           ],
@@ -1838,7 +1877,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "B0041002",
-                "author": "I.L.JENKINS+",
+                "author": "I.L.Jenkins+",
                 "reference": {
                   "code": "J,JIN,32,1419,1970",
                   "field": {
@@ -1864,7 +1903,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "C0481020",
-                "author": "P.DYER+",
+                "author": "P.Dyer+",
                 "reference": {
                   "code": "J,PR/C,23,1865,1981",
                   "field": {
@@ -1890,7 +1929,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "O0086007",
-                "author": "J.N.BARRANDON",
+                "author": "J.N.Barrandon",
                 "reference": {
                   "code": "J,NIM,127,269,1975",
                   "field": {
@@ -1916,7 +1955,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "A0146010",
-                "author": "R.MICHEL+",
+                "author": "R.Michel+",
                 "reference": {
                   "code": "J,NP/A,322,40,1979",
                   "field": {
@@ -1942,7 +1981,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "A0145007",
-                "author": "R.MICHEL+",
+                "author": "R.Michel+",
                 "reference": {
                   "code": "J,JRC,59,467,1980",
                   "field": {
@@ -1968,7 +2007,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "T0276004",
-                "author": "N.C.SCHOEN+",
+                "author": "N.C.Schoen+",
                 "reference": {
                   "code": "J,PR/C,20,88,1979",
                   "field": {
@@ -2020,7 +2059,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "D4026002",
-                "author": "S.TAKACS+",
+                "author": "S.Takacs+",
                 "reference": {
                   "code": "J,NIM/B,89,88,1994",
                   "field": {
@@ -2039,6 +2078,49 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table III"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Pointer deleted form MONITOR and",
+                " MONIT-REF. RAD-DET deleted and STATUS added."
               ]
             }
           ],
@@ -2236,9 +2318,9 @@
         {
           "SUBENT": {
             "N1": "D4018005",
-            "N2": 20080520,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D060"
+            "transmission_identification": "D154"
           },
           "BIB": {
             "N1": 9,
@@ -2272,21 +2354,6 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-54",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -2314,36 +2381,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary proton energy used were:",
-                "18.61 Mev and 14.87 Mev and had an uncertainty of +-",
-                "0.15 Mev. High purity Cu and Ni foils were inserted",
-                "into the stacks with different thicknesses allowing",
-                "changes in the  mean energies of the irradiated Fe",
-                "samples. Four stacks were irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary proton energies were 18.61 and 14.87 MeV",
+                " (+/-0.15 MeV). Cu and Ni foils of different",
+                " thicknesses were used for energy degradation.",
+                " Four stacks were irradiated for 20-30 min"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2372,7 +2433,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2401,7 +2462,7 @@
               ]
             },
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2430,7 +2491,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2459,7 +2520,7 @@
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2490,7 +2551,7 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
@@ -2514,11 +2575,11 @@
                 }
               },
               "free_text": [
-                ""
+                " Ni(p,x)57CO"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
@@ -2542,15 +2603,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(p,n)63Zn"
               ]
             },
             {
-              "pointer": "3",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "P.Kopecky",
+                "author": "P.Kopecky+",
                 "reference": {
                   "code": "J,ARI,36,657,1985",
                   "field": {
@@ -2570,7 +2631,7 @@
                 }
               },
               "free_text": [
-                ""
+                " 65Cu(p,n)65Zn"
               ]
             }
           ],
@@ -2680,6 +2741,36 @@
               ]
             }
           ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table III"
+              ]
+            }
+          ],
           "HISTORY": [
             {
               "pointer": "",
@@ -2689,6 +2780,17 @@
               },
               "free_text": [
                 " On. SF1 and SF3 corrected"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Pointer deleted form MONITOR and",
+                " MONIT-REF. RAD-DET deleted and STATUS added."
               ]
             }
           ],
@@ -2796,51 +2898,36 @@
         {
           "SUBENT": {
             "N1": "D4018006",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "26-FE-0(D,X)27-CO-58-G,M+,SIG",
+                "code": "26-FE-0(D,X)27-CO-58,,SIG",
                 "code_unit": [
                   {
-                    "unit": "26-FE-0(D,X)27-CO-58-G,M+,SIG",
+                    "unit": "26-FE-0(D,X)27-CO-58,,SIG",
                     "field": {
-                      "reaction": "26-FE-0(D,X)27-CO-58-G",
+                      "reaction": "26-FE-0(D,X)27-CO-58",
                       "target": "26-FE-0",
                       "projectile": "D",
                       "process": "X",
-                      "product": "27-CO-58-G",
-                      "quantity": "M+,SIG",
+                      "product": "27-CO-58",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-58-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -2874,34 +2961,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary deuteron energy was:",
-                "13.40 +-0.15 Mev. High purity Al foils were used as",
-                "beam monitors and energy degraders. Four stacks were",
-                "irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary proton energies were 13.40 MeV (+/-0.15 MeV).",
+                " The Cu and Ni foils of different thicknesses were used",
+                " for energy degradation. Four stacks were irradiated",
+                " for 20-30 min"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2930,7 +3013,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -2961,11 +3044,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "T.ZHENLAN+",
+                "author": "T.Zhenlan+",
                 "reference": {
                   "code": "J,CST,5,506,1983",
                   "field": {
@@ -2985,15 +3068,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 56Fe(d,n)57Co"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "H.F.ROEHM+",
+                "author": "H.F.Roehm+",
                 "reference": {
                   "code": "J,INC,31,3345,1969",
                   "field": {
@@ -3013,15 +3096,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 27Al(d,x)24Na"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "H.F.ROEHM+",
+                "author": "H.F.Roehm+",
                 "reference": {
                   "code": "J,INC,32,2111,1970",
                   "field": {
@@ -3043,6 +3126,50 @@
               "free_text": [
                 " - erratum to",
                 "                       J,INC,31,3345,1969"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table IV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4-SF5: -G,M+ deleted.",
+                " Pointer deleted from MONITOR and MONIT-REF. RAD-DET",
+                " deleted and STATUS added."
               ]
             }
           ],
@@ -3246,12 +3373,12 @@
         {
           "SUBENT": {
             "N1": "D4018007",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -3276,21 +3403,6 @@
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-56",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -3333,34 +3445,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary deuteron energy was:",
-                "13.40 +-0.15 Mev. High purity Al foils were used as",
-                "beam monitors and energy degraders. Four stacks were",
-                "irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary deuteron energy was 13.40 +/- 0.15 MeV.",
+                " High-purity Al foils were used as beam monitors and",
+                " energy degraders. Four stacks were irradiated for",
+                " 20-30 min."
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -3389,7 +3497,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -3420,11 +3528,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "T.ZHENLAN+",
+                "author": "T.Zhenlan+",
                 "reference": {
                   "code": "J,CST,5,506,1983",
                   "field": {
@@ -3444,15 +3552,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 56Fe(d,n)57Co"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "H.F.ROEHM+",
+                "author": "H.F.Roehm+",
                 "reference": {
                   "code": "J,INC,31,3345,1969",
                   "field": {
@@ -3472,15 +3580,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 27Al(d,x)24Na"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "H.F.ROEHM+",
+                "author": "H.F.Roehm+",
                 "reference": {
                   "code": "J,INC,32,2111,1970",
                   "field": {
@@ -3511,7 +3619,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "S0015004",
-                "author": "T.ZHENLAN+",
+                "author": "T.Zhenlan+",
                 "reference": {
                   "code": "J,CST,5,506,1983",
                   "field": {
@@ -3530,6 +3638,49 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table IV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Pointer deleted from MONITOR and",
+                " MONIT-REF. RAD-DET deleted and STATUS added."
               ]
             }
           ],
@@ -3709,12 +3860,12 @@
         {
           "SUBENT": {
             "N1": "D4018008",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -3739,21 +3890,6 @@
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-54",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -3787,34 +3923,18 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary deuteron energy was:",
-                "13.40 +-0.15 Mev. High purity Al foils were used as",
-                "beam monitors and energy degraders. Four stacks were",
-                "irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "high purity 99.95% 25 Microns thick iron foils"
+                "High purity 99.95% 25 Microns thick iron foils"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -3843,7 +3963,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -3874,11 +3994,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "T.ZHENLAN+",
+                "author": "T.Zhenlan+",
                 "reference": {
                   "code": "J,CST,5,506,1983",
                   "field": {
@@ -3898,15 +4018,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 56Fe(d,n)57Co"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "H.F.ROEHM+",
+                "author": "H.F.Roehm+",
                 "reference": {
                   "code": "J,INC,31,3345,1969",
                   "field": {
@@ -3926,15 +4046,15 @@
                 }
               },
               "free_text": [
-                ""
+                " 27Al(d,x)24Na"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "H.F.ROEHM+",
+                "author": "H.F.Roehm+",
                 "reference": {
                   "code": "J,INC,32,2111,1970",
                   "field": {
@@ -3965,7 +4085,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "S0015001",
-                "author": "T.ZHENLAN+",
+                "author": "T.Zhenlan+",
                 "reference": {
                   "code": "J,CST,5,506,1983",
                   "field": {
@@ -3984,6 +4104,61 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary deuteron energy was 13.40 +/- 0.15 MeV.",
+                " High-purity Al foils were used as beam monitors and",
+                " energy degraders. Four stacks were irradiated for",
+                " 20-30 min."
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table IV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Pointer deleted from MONITOR and",
+                " MONIT-REF. RAD-DET deleted and STATUS added."
               ]
             }
           ],
@@ -4187,51 +4362,36 @@
         {
           "SUBENT": {
             "N1": "D4018009",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "25-MN-55(A,N)27-CO-58-G,M+,SIG",
+                "code": "25-MN-55(A,N)27-CO-58,,SIG",
                 "code_unit": [
                   {
-                    "unit": "25-MN-55(A,N)27-CO-58-G,M+,SIG",
+                    "unit": "25-MN-55(A,N)27-CO-58,,SIG",
                     "field": {
-                      "reaction": "25-MN-55(A,N)27-CO-58-G",
+                      "reaction": "25-MN-55(A,N)27-CO-58",
                       "target": "25-MN-55",
                       "projectile": "A",
                       "process": "N",
-                      "product": "27-CO-58-G",
-                      "quantity": "M+,SIG",
+                      "product": "27-CO-58",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-58-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -4265,38 +4425,22 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary deuteron energy was:",
-                "26.70 +-0.15 Mev. High purity Cu foils were used as",
-                "beam monitors and energy degraders. Four stacks were",
-                "irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "20 microns thick Mn/Ni alloy",
-                "composition:          Mn 87.10 +-0.05%",
-                "                      Ni 12.89 +-0.05%",
-                "                      Fe 0.018 +-0.002%",
-                "determined by : oes-icp"
+                "composition:          Mn 87.10 +/-0.05%",
+                "                      Ni 12.89 +/-0.05%",
+                "                      Fe 0.018 +/-0.002%",
+                " determined by : oes-icp"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -4325,7 +4469,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -4356,11 +4500,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "E.A.BRYANT+",
+                "author": "E.A.Bryant+",
                 "reference": {
                   "code": "J,PR,130,1512,1963",
                   "field": {
@@ -4380,17 +4524,17 @@
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(a,n)66Ga"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "N.T.PORILE+",
+                "author": "N.T.Porile+",
                 "reference": {
-                  "code": "J,PR,116,1193,1954",
+                  "code": "J,PR,116,1193,1959",
                   "field": {
                     "reference_type": "J",
                     "reference": {
@@ -4403,12 +4547,12 @@
                       "version": null,
                       "material_number": null
                     },
-                    "date": 1954
+                    "date": 1959
                   }
                 }
               },
               "free_text": [
-                ""
+                " 65Zn(a,n+p)63Cu"
               ]
             }
           ],
@@ -4418,7 +4562,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": null,
-                "author": "B.P.SINGH+",
+                "author": "B.P.Singh+",
                 "reference": {
                   "code": "J,NC/A,104,475,1991",
                   "field": {
@@ -4437,6 +4581,62 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary deuteron energy was 26.70 +/- 0.15 MeV.",
+                " High-purity Cu foils were used as beam monitors and",
+                " energy degraders. Four stacks were irradiated for",
+                " 20-30 min."
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table IV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4-SF5: -G,M+ deleted.",
+                " Pointer deleted from MONITOR and MONIT-REF. RAD-DET",
+                " deleted and STATUS added."
               ]
             }
           ],
@@ -4568,12 +4768,12 @@
         {
           "SUBENT": {
             "N1": "D4018010",
-            "N2": 20060731,
+            "N2": 20260805,
             "alteration_flag": " ",
-            "transmission_identification": "D048"
+            "transmission_identification": "D154"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 9,
             "N2": 0
           },
           "REACTION": [
@@ -4598,21 +4798,6 @@
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-57",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -4655,38 +4840,22 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "ACTIV"
-              ],
-              "free_text": [
-                " the primary deuteron energy was:",
-                "26.70 +-0.15 Mev. High purity Cu foils were used as",
-                "beam monitors and energy degraders. Four stacks were",
-                "irradiated for 20-30 min."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
                 "20 microns thick Mn/Ni alloy",
-                "composition:          Mn 87.10 +-0.05%",
-                "                      Ni 12.89 +-0.05%",
-                "                      Fe 0.018 +-0.002%",
+                "composition:          Mn 87.10 +/-0.05%",
+                "                      Ni 12.89 +/-0.05%",
+                "                      Fe 0.018 +-/0.002%",
                 "determined by : oes-icp"
               ]
             }
           ],
           "MONITOR": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -4715,7 +4884,7 @@
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
@@ -4746,11 +4915,11 @@
           ],
           "MONIT-REF": [
             {
-              "pointer": "1",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "E.A.BRYANT+",
+                "author": "E.A.Bryant+",
                 "reference": {
                   "code": "J,PR,130,1512,1963",
                   "field": {
@@ -4770,17 +4939,17 @@
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(a,n)66Ga"
               ]
             },
             {
-              "pointer": "2",
+              "pointer": "",
               "coded_information": {
                 "heading": null,
                 "subentry_number": null,
-                "author": "N.T.PORILE+",
+                "author": "N.T.Porile+",
                 "reference": {
-                  "code": "J,PR,116,1193,1954",
+                  "code": "J,PR,116,1193,1959",
                   "field": {
                     "reference_type": "J",
                     "reference": {
@@ -4793,12 +4962,12 @@
                       "version": null,
                       "material_number": null
                     },
-                    "date": 1954
+                    "date": 1959
                   }
                 }
               },
               "free_text": [
-                ""
+                " 63Cu(a,n+p)65Zn"
               ]
             }
           ],
@@ -4808,7 +4977,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": null,
-                "author": "B.P.SINGH+",
+                "author": "B.P.Singh+",
                 "reference": {
                   "code": "J,NC/A,104,475,1991",
                   "field": {
@@ -4834,7 +5003,7 @@
               "coded_information": {
                 "code": "A",
                 "subentry_number": "P0056003",
-                "author": "S.TANAKA+",
+                "author": "S.Tanaka+",
                 "reference": {
                   "code": "J,JPJ,15,545,1960",
                   "field": {
@@ -4853,6 +5022,61 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary deuteron energy was 26.70 +/- 0.15 MeV.",
+                " High-purity Cu foils were used as beam monitors and",
+                " energy degraders. Four stacks were irradiated for",
+                " 20-30 min."
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "S.Sudar+",
+                "reference": {
+                  "code": "J,PR/C,50,2408,1994",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "50",
+                      "part": null,
+                      "issue": null,
+                      "page": "2408"
+                    },
+                    "date": 1994
+                  }
+                }
+              },
+              "free_text": [
+                " Table IV"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260806,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. Pointer deleted from MONITOR and",
+                " MONIT-REF. RAD-DET deleted and STATUS added."
               ]
             }
           ],
