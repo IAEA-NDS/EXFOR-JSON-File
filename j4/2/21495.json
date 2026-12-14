@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T11:27:50+0000",
+  "time_stamp": "2026-12-14T17:16:13+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "21495",
-        "N2": 20201003,
+        "N2": 20251215,
         "alteration_flag": " ",
-        "transmission_identification": "2291"
+        "transmission_identification": "2325"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "21495001",
-            "N2": 20201003,
+            "N2": 20251215,
             "alteration_flag": " ",
-            "transmission_identification": "2291"
+            "transmission_identification": "2325"
           },
           "BIB": {
-            "N1": 13,
+            "N1": 12,
             "N2": 0
           },
           "TITLE": [
@@ -26,9 +26,9 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                " Prompt fission neutrons. Measurement of nu-bar and",
-                " of the probabilities p(nu) for the emission of nu",
-                " neutrons"
+                " Prompt fission neutrons - Measurement of nu-bar and",
+                "  of the probabilities P(nu) of emission of",
+                "  nu-neutrons"
               ]
             }
           ],
@@ -87,15 +87,6 @@
               ]
             }
           ],
-          "FACILITY": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                " No details given."
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -105,13 +96,12 @@
                 "FISCH"
               ],
               "free_text": [
-                " Large Gd-loaded liquid",
-                " scintillator made by nuclear enterprises, spherical,",
-                " type NE-5562, containing 230 liters of scintillating",
-                " NE-323, operated in coincidence and delayed",
-                " coincidence (for background measurements) with a",
-                " fission chamber. No details are given about the",
-                " fission chamber."
+                "",
+                "Large Gd-loaded spherical liquid scintillator (NE-5562)",
+                " containing 230 liters of scintillating NE-323",
+                " operated in coincidence and delayed coincidence (for",
+                " background measurements) with a fission chamber.",
+                "No details are given about the fission chamber."
               ]
             }
           ],
@@ -151,7 +141,7 @@
               "pointer": "",
               "coded_information": {
                 "heading": null,
-                "subentry_number": null,
+                "subentry_number": "21252001",
                 "author": "A.Moat+",
                 "reference": {
                   "code": "J,JNE/AB,15,102,1961",
@@ -200,9 +190,9 @@
                 }
               },
               "free_text": [
-                " Efficiency",
-                " was not measured under good conditions in",
-                " this 1966 work"
+                "",
+                "Efficiency was not measured under good conditions in",
+                " this 1966 work."
               ]
             }
           ],
@@ -210,22 +200,16 @@
             {
               "pointer": "",
               "coded_information": [
-                "FF"
+                "FF",
+                "N",
+                "G"
               ],
               "free_text": [
                 " Fissions detected as coincidences between",
                 " the fission fragments in the fission chamber and",
                 " the recoil protons from the prompt neutron slowing",
-                " down + fission gammas in the scintillator, and"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "N"
-              ],
-              "free_text": [
-                " prompt neutrons by their capture gammas",
+                " down + fission gammas in the scintillator, and prompt",
+                " neutrons by their capture gammas",
                 " after slowing down."
               ]
             }
@@ -235,7 +219,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                " Background, dead time, efficiency."
+                "Background, dead time and efficiency"
               ]
             }
           ],
@@ -249,13 +233,15 @@
                 "correlation_property": null
               },
               "free_text": [
-                "  Error includes errors from normalization,",
-                " dead time correction, statistics and the integration",
-                " of the curve giving the neutron emission probability",
-                " as a function of time.",
+                " including errors from",
+                " . normalization,",
+                " . dead time correction,",
+                " . statistics",
+                " . integration of the curve giving the neutron",
+                "   emission probability as a function of time.",
                 " Errors from electronics, fission fragment loss within",
-                " the source, geometry of the liquid scintillator are",
-                " minimized."
+                "  the source, geometry of the liquid scintillator are",
+                "  minimized."
               ]
             }
           ],
@@ -277,10 +263,9 @@
                 "history": "A"
               },
               "free_text": [
-                " SD: Updated to new date formats,lower case.",
-                " Corrected according last EXFOR rules and Dict.",
-                " INC-SOURCE was deleted. Units were corrected in Sub.2",
-                " Subents 3,4 were added."
+                " SD: Corrected according last EXFOR rules",
+                " and Dict. INC-SOURCE was deleted. Units were",
+                " corrected in Sub.2. Subents 3,4 were added."
               ]
             },
             {
@@ -291,6 +276,16 @@
               },
               "free_text": [
                 " SD: REL-REF added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20251215,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Major revisions in 002-004."
               ]
             }
           ],
@@ -330,9 +325,9 @@
         {
           "SUBENT": {
             "N1": "21495002",
-            "N2": 20120917,
+            "N2": 20251215,
             "alteration_flag": " ",
-            "transmission_identification": "2234"
+            "transmission_identification": "2325"
           },
           "BIB": {
             "N1": 3,
@@ -374,11 +369,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "E.Baron+",
+                "reference": {
+                  "code": "C,66PARIS,2,57,1966",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "66PARIS",
+                      "number": null,
+                      "volume": "2",
+                      "part": null,
+                      "issue": null,
+                      "page": "57"
+                    },
+                    "date": 1966
+                  }
+                }
               },
               "free_text": [
-                " Data from the text on p.65 of 66PARIS,2,57"
+                " Text (p.65)"
               ]
             }
           ],
@@ -390,8 +399,17 @@
                 "history": "A"
               },
               "free_text": [
-                " SD: Units in DATA section were corrected.",
-                "               (NO-DIM -> PRT/FIS)."
+                " SD: Units corrected (NO-DIM -> PRT/FIS)"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20251215,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Number expressions corrected."
               ]
             }
           ],
@@ -437,9 +455,9 @@
         {
           "SUBENT": {
             "N1": "21495003",
-            "N2": 20120917,
+            "N2": 20251215,
             "alteration_flag": " ",
-            "transmission_identification": "2234"
+            "transmission_identification": "2325"
           },
           "BIB": {
             "N1": 3,
@@ -449,20 +467,20 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "98-CF-252(0,F)NPART,NUM,NU",
+                "code": "98-CF-252(0,F),PR/NUM,NU",
                 "code_unit": [
                   {
-                    "unit": "98-CF-252(0,F)NPART,NUM,NU",
+                    "unit": "98-CF-252(0,F),PR/NUM,NU",
                     "field": {
-                      "reaction": "98-CF-252(0,F)NPART",
+                      "reaction": "98-CF-252(0,F)",
                       "target": "98-CF-252",
                       "projectile": "0",
                       "process": "F",
-                      "product": "NPART",
-                      "quantity": "NUM,NU",
+                      "product": "",
+                      "quantity": "PR/NUM,NU",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "NUM,NU"
+                      "quantity_236": "PR/NUM,NU"
                     }
                   }
                 ],
@@ -481,11 +499,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "E.Baron+",
+                "reference": {
+                  "code": "C,66PARIS,2,57,1966",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "66PARIS",
+                      "number": null,
+                      "volume": "2",
+                      "part": null,
+                      "issue": null,
+                      "page": "57"
+                    },
+                    "date": 1966
+                  }
+                }
               },
               "free_text": [
-                " Data from the Tbl.I of 66PARIS,2,57"
+                " Table I"
               ]
             }
           ],
@@ -499,33 +531,23 @@
               "free_text": [
                 " SD"
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20251215,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION revised. ERR-1, ERR-2 deleted."
+              ]
             }
           ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
           },
-          "COMMON": {
-            "N1": 2,
-            "N2": 0,
-            "pointer": [
-              "",
-              ""
-            ],
-            "heading": [
-              "ERR-1",
-              "ERR-2"
-            ],
-            "unit": [
-              "PER-CENT",
-              "PER-CENT"
-            ],
-            "value": [
-              0.15,
-              3.8
-            ]
-          },
-          "ENDCOMMON": {
+          "NOCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -607,9 +629,9 @@
         {
           "SUBENT": {
             "N1": "21495004",
-            "N2": 20120917,
+            "N2": 20251215,
             "alteration_flag": " ",
-            "transmission_identification": "2234"
+            "transmission_identification": "2325"
           },
           "BIB": {
             "N1": 3,
@@ -619,20 +641,20 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "94-PU-240(0,F)NPART,NUM,NU",
+                "code": "94-PU-240(0,F),PR/NUM,NU",
                 "code_unit": [
                   {
-                    "unit": "94-PU-240(0,F)NPART,NUM,NU",
+                    "unit": "94-PU-240(0,F),PR/NUM,NU",
                     "field": {
-                      "reaction": "94-PU-240(0,F)NPART",
+                      "reaction": "94-PU-240(0,F)",
                       "target": "94-PU-240",
                       "projectile": "0",
                       "process": "F",
-                      "product": "NPART",
-                      "quantity": "NUM,NU",
+                      "product": "",
+                      "quantity": "PR/NUM,NU",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "NUM,NU"
+                      "quantity_236": "PR/NUM,NU"
                     }
                   }
                 ],
@@ -651,11 +673,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "E.Baron+",
+                "reference": {
+                  "code": "C,66PARIS,2,57,1966",
+                  "field": {
+                    "reference_type": "C",
+                    "reference": {
+                      "code": "66PARIS",
+                      "number": null,
+                      "volume": "2",
+                      "part": null,
+                      "issue": null,
+                      "page": "57"
+                    },
+                    "date": 1966
+                  }
+                }
               },
               "free_text": [
-                " Data from Tbl.II on p.65 of 66PARIS,2,57"
+                " Table II"
               ]
             }
           ],
@@ -668,6 +704,16 @@
               },
               "free_text": [
                 " SD"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20251215,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION revised."
               ]
             }
           ],

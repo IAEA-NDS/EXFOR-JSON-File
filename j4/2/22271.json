@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T11:39:07+0000",
+  "time_stamp": "2026-12-14T17:16:13+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "22271",
-        "N2": 20170130,
+        "N2": 20251215,
         "alteration_flag": " ",
-        "transmission_identification": "2258"
+        "transmission_identification": "2325"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "22271001",
-            "N2": 20170130,
+            "N2": 20251215,
             "alteration_flag": " ",
-            "transmission_identification": "2258"
+            "transmission_identification": "2325"
           },
           "BIB": {
             "N1": 13,
@@ -36,7 +36,8 @@
               "pointer": "",
               "coded_information": [
                 "Y.Nagai",
-                "M.Igashira K.Takeda",
+                "M.Igashira",
+                "K.Takeda",
                 "N.Mukai",
                 "S.Motoyama",
                 "F.Uesawa",
@@ -114,7 +115,8 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Same cross sections in text"
+                " Same cross sections in text",
+                "#doi:10.1016/0168-583X(91)96078-Y"
               ]
             }
           ],
@@ -232,11 +234,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Y.Nagai+",
+                "reference": {
+                  "code": "J,AJ,372,683,1991",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "AJ",
+                      "number": null,
+                      "volume": "372",
+                      "part": null,
+                      "issue": null,
+                      "page": "683"
+                    },
+                    "date": 1991
+                  }
+                }
               },
               "free_text": [
-                " Table 1 of Astrophys.J.372(1991)683"
+                " Table 1"
               ]
             }
           ],
@@ -316,6 +332,16 @@
               },
               "free_text": [
                 " On. 7Li(n,g) data sets returned to 22272."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20251215,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Major revision in 007."
               ]
             }
           ],
@@ -835,12 +861,12 @@
         {
           "SUBENT": {
             "N1": "22271007",
-            "N2": 20170130,
+            "N2": 20251215,
             "alteration_flag": " ",
-            "transmission_identification": "2258"
+            "transmission_identification": "2325"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -871,19 +897,64 @@
               ]
             }
           ],
-          "STATUS": [
+          "MONITOR": [
             {
               "pointer": "",
               "coded_information": {
-                "status": [
-                  "DEP"
-                ],
-                "subentry_number": "22271006",
-                "author": null,
-                "reference": null
+                "heading": null,
+                "reaction": {
+                  "code": "79-AU-197(N,G)79-AU-198,,SIG",
+                  "code_unit": [
+                    {
+                      "unit": "79-AU-197(N,G)79-AU-198,,SIG",
+                      "field": {
+                        "reaction": "79-AU-197(N,G)79-AU-198",
+                        "target": "79-AU-197",
+                        "projectile": "N",
+                        "process": "G",
+                        "product": "79-AU-198",
+                        "quantity": ",SIG",
+                        "data_type": null,
+                        "general_quantity_modifier": null,
+                        "quantity_236": ",SIG"
+                      }
+                    }
+                  ],
+                  "unit_combination": "(%)"
+                }
               },
               "free_text": [
-                " Partial cross sections"
+                ""
+              ]
+            }
+          ],
+          "MONIT-REF": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "subentry_number": null,
+                "author": "S.Mughabghab",
+                "reference": {
+                  "code": "3,ENDF/B-V,1379,1979",
+                  "field": {
+                    "reference_type": "3",
+                    "reference": {
+                      "code": "ENDF/B-",
+                      "number": null,
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null,
+                      "version": "V",
+                      "material_number": "1379"
+                    },
+                    "date": 1979
+                  }
+                }
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -898,8 +969,8 @@
               },
               "free_text": [
                 " Total uncertainty propagated from",
-                " - statistical error of prompt gamma rays (10-33%),",
-                " - detector efficiency,                     (3-5%),"
+                " - statistical error of prompt gamma rays (10-33%)",
+                " - detector efficiency,                     (3-5%)"
               ]
             },
             {
@@ -911,7 +982,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " pulse-heigh weighting technique       (5%),"
+                " pulse-height weighting technique      (5%)"
               ]
             },
             {
@@ -923,7 +994,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " neutron flux normalization            (5%),"
+                " neutron flux normalization            (5%)"
               ]
             },
             {
@@ -936,6 +1007,22 @@
               },
               "free_text": [
                 " Au standard cross section         (5%)"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "DEP"
+                ],
+                "subentry_number": "22271006",
+                "author": null,
+                "reference": null
+              },
+              "free_text": [
+                " Partial cross sections"
               ]
             }
           ],
@@ -958,6 +1045,16 @@
               },
               "free_text": [
                 " On. REACTION(SF8): SPA added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20251215,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. MONITOR and MONIT-REF added."
               ]
             }
           ],
