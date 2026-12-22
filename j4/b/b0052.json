@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:12+0000",
+  "time_stamp": "2026-12-22T12:04:48+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0052",
-        "N2": 20190120,
+        "N2": 20260619,
         "alteration_flag": " ",
-        "transmission_identification": "B029"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0052001",
-            "N2": 20190120,
+            "N2": 20260619,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 13,
@@ -93,7 +93,7 @@
                 "institute": "1USAORL"
               },
               "free_text": [
-                ".86 inch pole face diameter"
+                " 86 inch pole face diameter"
               ]
             }
           ],
@@ -173,13 +173,21 @@
             {
               "pointer": "",
               "coded_information": [
+                "ACTIV"
+              ],
+              "free_text": [
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
                 "INTB",
                 "EDEG"
               ],
               "free_text": [
-                "",
-                "The proton energy was degraded to 12 MeV by passing",
-                "the beam through an appropriate Cu-Absorber"
+                " The proton energy was degraded to 12 MeV",
+                " by passing the beam through an appropriate Cu-Absorber"
               ]
             }
           ],
@@ -189,8 +197,8 @@
               "coded_information": null,
               "free_text": [
                 "Corrections for absorption in the air and in the",
-                "counter windows, for self-scattering and self-",
-                "absorption in the samples were made."
+                " counter windows, for self-scattering and self-",
+                " absorption in the samples were made."
               ]
             }
           ],
@@ -204,11 +212,10 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The quoted errors are the standard",
-                "deviations resulting from 4 to 12 irradiations each,",
-                "enlarged by from 10 to 20% to take account of  possible",
-                "additional beta-counting errors. Excluded are",
-                "systematic errors of decay scheme data."
+                " The quoted errors are standard deviations",
+                "  from 4-12 irradiations, increased by 10-20% for",
+                "  beta-counting errors, excluding systematic",
+                "  decay-scheme errors."
               ]
             }
           ],
@@ -220,11 +227,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "H.G.Blosser+",
+                "reference": {
+                  "code": "J,PR,100,1340,1955",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR",
+                      "number": null,
+                      "volume": "100",
+                      "part": null,
+                      "issue": null,
+                      "page": "1340"
+                    },
+                    "date": 1955
+                  }
+                }
               },
               "free_text": [
-                " Table I, Phys.Rev.,100,1340,1955"
+                " Table I"
               ]
             }
           ],
@@ -236,7 +257,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Lapf"
+                " Lapf"
               ]
             },
             {
@@ -274,16 +295,6 @@
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011109,
-                "history": "U"
-              },
-              "free_text": [
-                " Last checking has been done."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
                 "date": 20190120,
                 "history": "A"
               },
@@ -291,6 +302,17 @@
                 " So NDS. Delete -G,M+ from REACTION in 016.",
                 "            Deleted RAD-DET from all subentries.",
                 "            Delete SF9=EXP from all subentries."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260619,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 003 and 010 subents.",
+                "               METHOD: ACTIV added in 001"
               ]
             }
           ],
@@ -442,12 +464,12 @@
         {
           "SUBENT": {
             "N1": "B0052003",
-            "N2": 20190120,
+            "N2": 20260619,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
@@ -480,20 +502,20 @@
             {
               "pointer": "G",
               "coded_information": {
-                "code": "24-CR-52(P,N)25-MN-52-G,M-,SIG",
+                "code": "24-CR-52(P,N)25-MN-52-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "24-CR-52(P,N)25-MN-52-G,M-,SIG",
+                    "unit": "24-CR-52(P,N)25-MN-52-G,,SIG",
                     "field": {
                       "reaction": "24-CR-52(P,N)25-MN-52-G",
                       "target": "24-CR-52",
                       "projectile": "P",
                       "process": "N",
                       "product": "25-MN-52-G",
-                      "quantity": "M-,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -570,6 +592,18 @@
               ],
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260619,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION G: SF5: M- deleted."
               ]
             }
           ],
@@ -1404,32 +1438,32 @@
         {
           "SUBENT": {
             "N1": "B0052010",
-            "N2": 20190120,
+            "N2": 20260619,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "35-BR-79(P,N)36-KR-79-G,M+,SIG",
+                "code": "35-BR-79(P,N)36-KR-79,,SIG",
                 "code_unit": [
                   {
-                    "unit": "35-BR-79(P,N)36-KR-79-G,M+,SIG",
+                    "unit": "35-BR-79(P,N)36-KR-79,,SIG",
                     "field": {
-                      "reaction": "35-BR-79(P,N)36-KR-79-G",
+                      "reaction": "35-BR-79(P,N)36-KR-79",
                       "target": "35-BR-79",
                       "projectile": "P",
                       "process": "N",
-                      "product": "36-KR-79-G",
-                      "quantity": "M+,SIG",
+                      "product": "36-KR-79",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -1484,6 +1518,18 @@
               ],
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260619,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4-SF5: -G,M+ deleted."
               ]
             }
           ],

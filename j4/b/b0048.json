@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:10+0000",
+  "time_stamp": "2026-12-22T12:04:48+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0048",
-        "N2": 20190120,
+        "N2": 20260721,
         "alteration_flag": " ",
-        "transmission_identification": "B029"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0048001",
-            "N2": 20190120,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 10,
+            "N1": 9,
             "N2": 0
           },
           "TITLE": [
@@ -99,6 +99,17 @@
               ]
             }
           ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "GEMUC"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "METHOD": [
             {
               "pointer": "",
@@ -120,30 +131,8 @@
               "free_text": [
                 "",
                 "The maximum energy of the protons was 6.5 MeV. The",
-                "energy degradation was calculated according to",
-                "J.H.Smith, phys.Rev.71,32(1947)."
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GEMUC"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "ERR-ANALYS": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "No errors are specified. In a following paper (J.P.",
-                "Blaser et al. Helv. Phys.Acta,24,441,1951) a global",
-                "error discussion for similar experiments is contained."
+                " energy degradation was calculated according to",
+                " J.H.Smith, phys.Rev.71,32(1947)."
               ]
             }
           ],
@@ -159,7 +148,35 @@
                 "reference": null
               },
               "free_text": [
-                " Helvetica Physica Acta,24,3,1951."
+                ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "J.-P.Blaser+",
+                "reference": {
+                  "code": "J,HPA,24,3,1951",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "HPA",
+                      "number": null,
+                      "volume": "24",
+                      "part": null,
+                      "issue": null,
+                      "page": "3"
+                    },
+                    "date": 1951
+                  }
+                }
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -188,22 +205,22 @@
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011108,
-                "history": "U"
-              },
-              "free_text": [
-                " Last checking has been done."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
                 "date": 20190120,
                 "history": "A"
               },
               "free_text": [
                 " So NDS. Delete -G,M+ from reaction in 010.",
                 "                    Delete SF9=EXP from all subentries."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 011, 014-015"
               ]
             }
           ],
@@ -1662,32 +1679,32 @@
         {
           "SUBENT": {
             "N1": "B0048011",
-            "N2": 20190120,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "48-CD-112(P,N)49-IN-112-G,M+,SIG",
+                "code": "48-CD-112(P,N)49-IN-112,,SIG",
                 "code_unit": [
                   {
-                    "unit": "48-CD-112(P,N)49-IN-112-G,M+,SIG",
+                    "unit": "48-CD-112(P,N)49-IN-112,,SIG",
                     "field": {
-                      "reaction": "48-CD-112(P,N)49-IN-112-G",
+                      "reaction": "48-CD-112(P,N)49-IN-112",
                       "target": "48-CD-112",
                       "projectile": "P",
                       "process": "N",
-                      "product": "49-IN-112-G",
-                      "quantity": "M+,SIG",
+                      "product": "49-IN-112",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -1737,8 +1754,20 @@
               "free_text": [
                 "",
                 "Branches were estimated by means of the Fermi theory.",
-                "For the isomeric transition in In-112 a total",
-                "conversion coefficient of 90% was used."
+                " For the isomeric transition in In-112 a total",
+                " conversion coefficient of 90% was used."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4:-G; SF5: M+ deleted"
               ]
             }
           ],
@@ -2200,39 +2229,39 @@
         {
           "SUBENT": {
             "N1": "B0048014",
-            "N2": 20190120,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "50-SN-120(P,N)51-SB-120-G,M-,SIG",
+                "code": "50-SN-120(P,N)51-SB-120-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "50-SN-120(P,N)51-SB-120-G,M-,SIG",
+                    "unit": "50-SN-120(P,N)51-SB-120-G,,SIG",
                     "field": {
                       "reaction": "50-SN-120(P,N)51-SB-120-G",
                       "target": "50-SN-120",
                       "projectile": "P",
                       "process": "N",
                       "product": "51-SB-120-G",
-                      "quantity": "M-,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Shielded."
+                ""
               ]
             }
           ],
@@ -2260,7 +2289,19 @@
               "free_text": [
                 "",
                 "Decay-data used are not further specified",
-                "preliminary results from the authors."
+                " preliminary results from the authors."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF5: M- deleted."
               ]
             }
           ],
@@ -2358,39 +2399,39 @@
         {
           "SUBENT": {
             "N1": "B0048015",
-            "N2": 20190120,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B029"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 3,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "50-SN-122(P,N)51-SB-122-G,M+,SIG",
+                "code": "50-SN-122(P,N)51-SB-122,,SIG",
                 "code_unit": [
                   {
-                    "unit": "50-SN-122(P,N)51-SB-122-G,M+,SIG",
+                    "unit": "50-SN-122(P,N)51-SB-122,,SIG",
                     "field": {
-                      "reaction": "50-SN-122(P,N)51-SB-122-G",
+                      "reaction": "50-SN-122(P,N)51-SB-122",
                       "target": "50-SN-122",
                       "projectile": "P",
                       "process": "N",
-                      "product": "51-SB-122-G",
-                      "quantity": "M+,SIG",
+                      "product": "51-SB-122",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Shielded."
+                ""
               ]
             }
           ],
@@ -2417,8 +2458,20 @@
               },
               "free_text": [
                 "",
-                "decay-data given by Mattauch-Flammersfeld, Isotopen-",
-                "Bericht (1949) were used."
+                " decay-data given by Mattauch-Flammersfeld, Isotopen-",
+                " Bericht (1949) were used."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4: -G; SF5:M+ deleted."
               ]
             }
           ],

@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:17:00+0000",
+  "time_stamp": "2026-12-22T12:04:55+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0109",
-        "N2": 20180516,
+        "N2": 20260727,
         "alteration_flag": " ",
-        "transmission_identification": "B027"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0109001",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 12,
@@ -47,19 +47,19 @@
             {
               "pointer": "",
               "coded_information": [
-                "3CZRCZR"
+                "3CZRUJV"
               ],
               "free_text": [
-                " Inst. of Mineral Raw Materials, Kutna Hora"
+                ""
               ]
             },
             {
               "pointer": "",
               "coded_information": [
-                "3CZRUJV"
+                "3CZRCZR"
               ],
               "free_text": [
-                ""
+                " Inst. of Mineral Raw Materials, Kutna Hora"
               ]
             }
           ],
@@ -90,20 +90,6 @@
               },
               "free_text": [
                 ""
-              ]
-            }
-          ],
-          "FACILITY": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "facility": [
-                  "CYCLO"
-                ],
-                "institute": "3CZRUJV"
-              },
-              "free_text": [
-                " U-120 Cyclotron"
               ]
             }
           ],
@@ -163,6 +149,41 @@
               ]
             }
           ],
+          "FACILITY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "facility": [
+                  "CYCLO"
+                ],
+                "institute": "3CZRUJV"
+              },
+              "free_text": [
+                " U-120 Cyclotron"
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "GELI"
+              ],
+              "free_text": [
+                " Resolution 2.6 to 2.9 KeV (FWHM) at 661.59 keV"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                "SILI"
+              ],
+              "free_text": [
+                " A planar Si(Li) detector for low energy gamma",
+                " rays from 97mTc"
+              ]
+            }
+          ],
           "METHOD": [
             {
               "pointer": "",
@@ -174,7 +195,7 @@
               ],
               "free_text": [
                 "",
-                "Beam Energies 12 and 13.5 MeV, Respectively."
+                "Beam Energies 12 and 13.5 MeV, respectively."
               ]
             }
           ],
@@ -236,27 +257,6 @@
               },
               "free_text": [
                 ""
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Resolution 2.6 to 2.9 KeV (FWHM) at 661.59 keV"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "SILI"
-              ],
-              "free_text": [
-                " A planar Si(Li) detector for low energy gamma",
-                " rays from 97mTc"
               ]
             }
           ],
@@ -330,6 +330,16 @@
               "free_text": [
                 " On. Recompiled. 013 split to 013-019."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised"
+              ]
             }
           ],
           "ENDBIB": {
@@ -348,12 +358,12 @@
         {
           "SUBENT": {
             "N1": "B0109002",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -386,20 +396,20 @@
             {
               "pointer": "2",
               "coded_information": {
-                "code": "42-MO-92(D,N)43-TC-93-G,M-,SIG",
+                "code": "42-MO-92(D,N)43-TC-93-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "42-MO-92(D,N)43-TC-93-G,M-,SIG",
+                    "unit": "42-MO-92(D,N)43-TC-93-G,,SIG",
                     "field": {
                       "reaction": "42-MO-92(D,N)43-TC-93-G",
                       "target": "42-MO-92",
                       "projectile": "D",
                       "process": "N",
                       "product": "43-TC-93-G",
-                      "quantity": "M-,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -534,7 +544,7 @@
               "pointer": "2",
               "coded_information": null,
               "free_text": [
-                "Corrected for isomeric transision contribution"
+                "Corrected for isomeric transition distribution."
               ]
             }
           ],
@@ -546,11 +556,38 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Tables 3+6 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Tables 3+6"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION2: SF5: M- deleted. STATUS",
+                " updated."
               ]
             }
           ],
@@ -652,12 +689,12 @@
         {
           "SUBENT": {
             "N1": "B0109003",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -756,11 +793,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 3 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -865,12 +928,12 @@
         {
           "SUBENT": {
             "N1": "B0109004",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -966,7 +1029,7 @@
               "coded_information": null,
               "free_text": [
                 "Corrected for 100Mo(d,p)101Mo and 100Mo(n,g)101Mo",
-                " baesd on estimated 101Mo activities."
+                " based on estimated 101Mo activities."
               ]
             }
           ],
@@ -978,11 +1041,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 3 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -1060,9 +1149,9 @@
         {
           "SUBENT": {
             "N1": "B0109005",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -1334,11 +1423,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 4 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 4"
               ]
             }
           ],
@@ -1350,7 +1453,17 @@
                 "history": "A"
               },
               "free_text": [
-                " On. Stack 1 and 2 separated dy pointers."
+                " On. Stack 1 and 2 separated by pointers."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -1506,9 +1619,9 @@
         {
           "SUBENT": {
             "N1": "B0109006",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -1844,11 +1957,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
               ]
             }
           ],
@@ -1860,7 +1987,17 @@
                 "history": "A"
               },
               "free_text": [
-                " On. Stack 1 and 2 separated dy pointers."
+                " On. Stack 1 and 2 separated by pointers."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -2090,9 +2227,9 @@
         {
           "SUBENT": {
             "N1": "B0109007",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -2278,11 +2415,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
               ]
             }
           ],
@@ -2294,7 +2445,17 @@
                 "history": "A"
               },
               "free_text": [
-                " On. Stack 1 and 2 separated dy pointers."
+                " On. Stack 1 and 2 separated by pointers."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -2468,12 +2629,12 @@
         {
           "SUBENT": {
             "N1": "B0109008",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -2586,11 +2747,37 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -2672,9 +2859,9 @@
         {
           "SUBENT": {
             "N1": "B0109009",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 3,
@@ -2742,11 +2929,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
               ]
             },
             {
@@ -2772,7 +2973,17 @@
                 "history": "A"
               },
               "free_text": [
-                " On. Stack 1 and 2 separated dy pointers."
+                " On. Stack 1 and 2 separated by pointers."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -2856,12 +3067,12 @@
         {
           "SUBENT": {
             "N1": "B0109010",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -2900,11 +3111,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
               ]
             },
             {
@@ -2919,6 +3144,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -2968,9 +3205,9 @@
         {
           "SUBENT": {
             "N1": "B0109011",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 3,
@@ -3038,11 +3275,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
               ]
             },
             {
@@ -3068,7 +3319,17 @@
                 "history": "A"
               },
               "free_text": [
-                " On. Stack 1 and 2 separated dy pointers."
+                " On. Stack 1 and 2 separated by pointers."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -3152,12 +3413,12 @@
         {
           "SUBENT": {
             "N1": "B0109012",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 2,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
@@ -3196,11 +3457,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 5 of J.Inorg.Nucl.Chem.38(1976)2289"
+                " Table 5"
               ]
             },
             {
@@ -3215,6 +3490,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -3260,9 +3547,9 @@
         {
           "SUBENT": {
             "N1": "B0109013",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -3324,20 +3611,20 @@
             {
               "pointer": "3",
               "coded_information": {
-                "code": "42-MO-0(D,X)43-TC-93-G,M-,TTY,,PHY,DERIV",
+                "code": "42-MO-0(D,X)43-TC-93-G,,TTY,,PHY,DERIV",
                 "code_unit": [
                   {
-                    "unit": "42-MO-0(D,X)43-TC-93-G,M-,TTY,,PHY,DERIV",
+                    "unit": "42-MO-0(D,X)43-TC-93-G,,TTY,,PHY,DERIV",
                     "field": {
                       "reaction": "42-MO-0(D,X)43-TC-93-G",
                       "target": "42-MO-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "43-TC-93-G",
-                      "quantity": "M-,TTY,,PHY",
+                      "quantity": ",TTY,,PHY",
                       "data_type": "DERIV",
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,TTY,,PHY"
+                      "quantity_236": ",TTY,,PHY"
                     }
                   }
                 ],
@@ -3350,20 +3637,20 @@
             {
               "pointer": "4",
               "coded_information": {
-                "code": "42-MO-0(D,X)43-TC-93-G,M-,TTY,,SAT,DERIV",
+                "code": "42-MO-0(D,X)43-TC-93-G,,TTY,,SAT,DERIV",
                 "code_unit": [
                   {
-                    "unit": "42-MO-0(D,X)43-TC-93-G,M-,TTY,,SAT,DERIV",
+                    "unit": "42-MO-0(D,X)43-TC-93-G,,TTY,,SAT,DERIV",
                     "field": {
                       "reaction": "42-MO-0(D,X)43-TC-93-G",
                       "target": "42-MO-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "43-TC-93-G",
-                      "quantity": "M-,TTY,,SAT",
+                      "quantity": ",TTY,,SAT",
                       "data_type": "DERIV",
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,TTY,,SAT"
+                      "quantity_236": ",TTY,,SAT"
                     }
                   }
                 ],
@@ -3377,9 +3664,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -3391,11 +3680,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -3409,7 +3712,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -3422,6 +3725,17 @@
               },
               "free_text": [
                 " On. Split to 013-019."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION3,4: SF5: M- deleted and",
+                " STATUS updated."
               ]
             }
           ],
@@ -3479,9 +3793,9 @@
         {
           "SUBENT": {
             "N1": "B0109014",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -3596,9 +3910,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -3610,11 +3926,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -3628,7 +3958,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -3641,6 +3971,16 @@
               },
               "free_text": [
                 " On. Moved from 013."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -3698,9 +4038,9 @@
         {
           "SUBENT": {
             "N1": "B0109015",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -3815,9 +4155,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -3829,11 +4171,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -3847,7 +4203,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -3860,6 +4216,16 @@
               },
               "free_text": [
                 " On. Moved from 013."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -3924,9 +4290,9 @@
         {
           "SUBENT": {
             "N1": "B0109016",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -3989,9 +4355,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -4003,11 +4371,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -4021,7 +4403,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -4034,6 +4416,16 @@
               },
               "free_text": [
                 " On. Moved from 013."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -4088,9 +4480,9 @@
         {
           "SUBENT": {
             "N1": "B0109017",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -4153,9 +4545,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -4167,11 +4561,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -4185,7 +4593,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -4198,6 +4606,16 @@
               },
               "free_text": [
                 " On. Moved from 013."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -4247,9 +4665,9 @@
         {
           "SUBENT": {
             "N1": "B0109018",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -4259,20 +4677,20 @@
             {
               "pointer": "1",
               "coded_information": {
-                "code": "42-MO-0(D,X)43-TC-99-M,IND,TTY,,PHY,DERIV",
+                "code": "42-MO-0(D,X)43-TC-99-M,,TTY,,PHY,DERIV",
                 "code_unit": [
                   {
-                    "unit": "42-MO-0(D,X)43-TC-99-M,IND,TTY,,PHY,DERIV",
+                    "unit": "42-MO-0(D,X)43-TC-99-M,,TTY,,PHY,DERIV",
                     "field": {
                       "reaction": "42-MO-0(D,X)43-TC-99-M",
                       "target": "42-MO-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "43-TC-99-M",
-                      "quantity": "IND,TTY,,PHY",
+                      "quantity": ",TTY,,PHY",
                       "data_type": "DERIV",
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,TTY,,PHY"
+                      "quantity_236": ",TTY,,PHY"
                     }
                   }
                 ],
@@ -4285,20 +4703,20 @@
             {
               "pointer": "2",
               "coded_information": {
-                "code": "42-MO-0(D,X)43-TC-99-M,IND,TTY,,SAT,DERIV",
+                "code": "42-MO-0(D,X)43-TC-99-M,,TTY,,SAT,DERIV",
                 "code_unit": [
                   {
-                    "unit": "42-MO-0(D,X)43-TC-99-M,IND,TTY,,SAT,DERIV",
+                    "unit": "42-MO-0(D,X)43-TC-99-M,,TTY,,SAT,DERIV",
                     "field": {
                       "reaction": "42-MO-0(D,X)43-TC-99-M",
                       "target": "42-MO-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "43-TC-99-M",
-                      "quantity": "IND,TTY,,SAT",
+                      "quantity": ",TTY,,SAT",
                       "data_type": "DERIV",
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,TTY,,SAT"
+                      "quantity_236": ",TTY,,SAT"
                     }
                   }
                 ],
@@ -4312,9 +4730,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -4326,11 +4746,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -4344,7 +4778,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -4357,6 +4791,17 @@
               },
               "free_text": [
                 " On. Moved from 013."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION1,2: SF5: IND deleted and",
+                " STATUS updated."
               ]
             }
           ],
@@ -4406,9 +4851,9 @@
         {
           "SUBENT": {
             "N1": "B0109019",
-            "N2": 20180516,
+            "N2": 20260727,
             "alteration_flag": " ",
-            "transmission_identification": "B027"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -4418,20 +4863,20 @@
             {
               "pointer": "1",
               "coded_information": {
-                "code": "42-MO-0(D,X)43-TC-101,IND,TTY,,PHY,DERIV",
+                "code": "42-MO-0(D,X)43-TC-101,,TTY,,PHY,DERIV",
                 "code_unit": [
                   {
-                    "unit": "42-MO-0(D,X)43-TC-101,IND,TTY,,PHY,DERIV",
+                    "unit": "42-MO-0(D,X)43-TC-101,,TTY,,PHY,DERIV",
                     "field": {
                       "reaction": "42-MO-0(D,X)43-TC-101",
                       "target": "42-MO-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "43-TC-101",
-                      "quantity": "IND,TTY,,PHY",
+                      "quantity": ",TTY,,PHY",
                       "data_type": "DERIV",
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,TTY,,PHY"
+                      "quantity_236": ",TTY,,PHY"
                     }
                   }
                 ],
@@ -4444,20 +4889,20 @@
             {
               "pointer": "2",
               "coded_information": {
-                "code": "42-MO-0(D,X)43-TC-101,IND,TTY,,SAT,DERIV",
+                "code": "42-MO-0(D,X)43-TC-101,,TTY,,SAT,DERIV",
                 "code_unit": [
                   {
-                    "unit": "42-MO-0(D,X)43-TC-101,IND,TTY,,SAT,DERIV",
+                    "unit": "42-MO-0(D,X)43-TC-101,,TTY,,SAT,DERIV",
                     "field": {
                       "reaction": "42-MO-0(D,X)43-TC-101",
                       "target": "42-MO-0",
                       "projectile": "D",
                       "process": "X",
                       "product": "43-TC-101",
-                      "quantity": "IND,TTY,,SAT",
+                      "quantity": ",TTY,,SAT",
                       "data_type": "DERIV",
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,TTY,,SAT"
+                      "quantity_236": ",TTY,,SAT"
                     }
                   }
                 ],
@@ -4471,9 +4916,11 @@
           "ANALYSIS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": [
+                "INTEF"
+              ],
               "free_text": [
-                "Integration of measured excitation function"
+                ""
               ]
             }
           ],
@@ -4485,11 +4932,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "Z.Randa+",
+                "reference": {
+                  "code": "J,JIN,38,2289,1976",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "38",
+                      "part": null,
+                      "issue": null,
+                      "page": "2289"
+                    },
+                    "date": 1976
+                  }
+                }
               },
               "free_text": [
-                " Table 7 of J.Inorg.Nucl.Chem.39(1977)2121"
+                " Table 7"
               ]
             },
             {
@@ -4503,7 +4964,7 @@
                 "reference": null
               },
               "free_text": [
-                " Excitation fuction given"
+                " Excitation function given"
               ]
             }
           ],
@@ -4516,6 +4977,17 @@
               },
               "free_text": [
                 " On. Moved from 013."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260727,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION1,2: SF5: IND deleted and",
+                " STATUS updated."
               ]
             }
           ],

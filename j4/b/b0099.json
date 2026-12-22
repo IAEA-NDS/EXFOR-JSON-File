@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:47+0000",
+  "time_stamp": "2026-12-22T12:04:54+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0099",
-        "N2": 20011220,
+        "N2": 20260717,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0099001",
-            "N2": 20011220,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 10,
+            "N1": 11,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Excitation Functions For the Mg-24(D,A)Na-22,",
-                "Mg-26(D,A)Na-24 and Al-27(D,A+P)Na-24 Reactions"
+                "Excitation functions for the 24Mg(d,a)22Na,",
+                " 26Mg(d,a)24Na and 27Al(d,a+p)24Na reactions"
               ]
             }
           ],
@@ -35,10 +35,10 @@
             {
               "pointer": "",
               "coded_information": [
-                "H.F.ROEHM",
-                "C.J.VERWEY",
-                "J.STEYN",
-                "W.L.RAUTENBACH"
+                "H.F.Roehm",
+                "C.J.Verwey",
+                "J.Steyn",
+                "W.L.Rautenbach"
               ],
               "free_text": [
                 ""
@@ -124,10 +124,46 @@
                 "institute": "3SAFNLP"
               },
               "free_text": [
-                "",
-                "It was Experimentally Checked That the Deuteron Beam",
-                "Was Free of H2+ Ions and That the Beam Intensity",
-                "Measurement was not Influenced by Secondary Electrons."
+                ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Natural Mg foils (0.3-2.7 mg/cm2) prepared from",
+                " spectrographically pure Mg rods by alternate rolling",
+                " and annealing, Al foils (99.997% purity, 3.416 and",
+                " 6.833 mg/cm2), and Mylar foils (~3.5 mg/cm2) were used"
+              ]
+            }
+          ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "NAICR"
+              ],
+              "free_text": [
+                " Well-type crystal used for relative",
+                " measurements."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                "COIN",
+                "PROPC",
+                "NAICR"
+              ],
+              "free_text": [
+                "4PI-geometry.",
+                "Used for absolute counting of the irradiated foils.",
+                " The electronic drift in the counting system showed a",
+                " maximum variation in the gain of +/-1% of the mean",
+                " value over a period of two weeks."
               ]
             }
           ],
@@ -143,50 +179,16 @@
               "free_text": [
                 ""
               ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "NAICR"
-              ],
-              "free_text": [
-                ".Well-Type Crystal Used For Relative",
-                "Measurements."
-              ]
             },
             {
               "pointer": "",
               "coded_information": [
-                "COIN",
-                "PROPC",
-                "NAICR"
+                "EDEG"
               ],
               "free_text": [
-                ".4Pi-Geometry.",
-                "Used For Absolute Counting of the Irradiated Foils.",
-                "The Electronic Drift in the Counting System Showed a",
-                "Maximum Variation in the Gain of +-1% of the Mean Value",
-                "Over a Period of Two Weeks."
-              ]
-            }
-          ],
-          "ERR-ANALYS": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "The Uncertainty of the Beam Energy, Determined Via",
-                "Elastic Scattering from a Gold Foil, was +-0.1 MeV.",
-                "Energy-Fluctuations During Bombardments were Estimated",
-                "To be Less Than 0.2 MeV from Effective Energy Spreads",
-                "At Several Deuteron Energies. Contributions from",
-                "Secondary Electrons in the Faraday Cup were Found to be",
-                "Negligible.",
-                "The Accuracy of the 4Pi-Beta/Gamma Counting was Between",
-                "0.5 and 1%.",
-                "No Further Details Nor Total Error Values are Quoted."
+                " Incident deuteron energies were 16.2+/-0.1 and",
+                " 16.4+/-0.1 MeV. Energy degradation was calculated",
+                " using Williamson et al. (1966) and Brandt (1960)."
               ]
             }
           ],
@@ -195,11 +197,38 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Recoil Losses were Corrected For by Measuring the",
-                "Activities of the Recoils in Suitable Adjacent Catcher",
-                "Or Degrader Foils. These Foils were Chosen in Such a",
-                "Way That Only Activities Dissimilar to the Respective",
-                "Recoils from the Targets Could be Produced."
+                "Recoil losses were corrected using adjacent catcher",
+                " or degrader foils."
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "H.F.Roehm+",
+                "reference": {
+                  "code": "J,JIN,31,3345,1969",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JIN",
+                      "number": null,
+                      "volume": "31",
+                      "part": null,
+                      "issue": null,
+                      "page": "3345"
+                    },
+                    "date": 1969
+                  }
+                }
+              },
+              "free_text": [
+                " Table 4"
               ]
             }
           ],
@@ -211,7 +240,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Lakw"
+                " Lakw"
               ]
             },
             {
@@ -221,18 +250,18 @@
                 "history": "A"
               },
               "free_text": [
-                " Lower Case. Method is Corrected. A Little",
-                "Correction For Data Section has Been Made Too."
+                " Lower case. Method is corrected. a little",
+                " correction for data section has been made too."
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011011,
-                "history": "U"
+                "date": 20260717,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised"
               ]
             }
           ],
@@ -252,22 +281,22 @@
         {
           "SUBENT": {
             "N1": "B0099002",
-            "N2": 20011220,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "12-MG-24(D,A)11-NA-22,,SIG,,,EXP",
+                "code": "12-MG-24(D,A)11-NA-22,,SIG",
                 "code_unit": [
                   {
-                    "unit": "12-MG-24(D,A)11-NA-22,,SIG,,,EXP",
+                    "unit": "12-MG-24(D,A)11-NA-22,,SIG",
                     "field": {
                       "reaction": "12-MG-24(D,A)11-NA-22",
                       "target": "12-MG-24",
@@ -275,32 +304,13 @@
                       "process": "A",
                       "product": "11-NA-22",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                "",
-                "At Energies Above 10 MeV the Reaction Mg-25(D,A+N)Na-22",
-                "Can Contribute But is Suggested to be Less Important",
-                "Due to the Small Abundance of Mg-25."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-22",
-                "radiation_type": [
-                  "DG",
-                  "B+"
-                ]
               },
               "free_text": [
                 ""
@@ -339,45 +349,13 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EDEG"
-              ],
-              "free_text": [
-                "",
-                "The Incident Deuteron Energy was 16.2+-0.1 MeV. The",
-                "Energy Degradation in the Stack was Calculated",
-                "According to C.F.Williamson Et Al.,Cea-R3402(1966)"
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Three Stacks Consisting of Foils of Natural Mg,",
-                "Thickness Varying from 0.3 to 2.7 Mg/Cm**2, Produced",
-                "From Spectrographically Pure Mg Rods by Rolling and",
-                "Annealing Alternately, and of Al-Catcher and Degrader",
-                "Foils of 3.416 Mg/Cm**2 Thickness and 99.997% Purity.",
-                "Overlapping of Cross Sections was Avoided by Staggering",
-                "The Target Foils with Respect to One Another in the",
-                "Different Stacks."
-              ]
-            }
-          ],
           "COMMENT": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Na-22 Counting was Started One Month After Bombardment.",
-                "Na-22 Activity Originating from Na-23 Contamination",
-                "Was Negligible. From the Three Stacks Irradiated",
-                "20 Mg-Foils were Used For Absolute Counting."
+                "22Na counting began one month after irradiation; 20Mg",
+                " foils were used for absolute counting."
               ]
             }
           ],
@@ -388,13 +366,20 @@
                 "TTY-C"
               ],
               "free_text": [
-                " Total Activities of Na-22 Produced by Deuteron",
-                "Reactions on Natural Mg are Presented As Numerical Data",
-                "Given in Microcurie/Mg/Cm**2/Microampere-Hours.",
-                "Thick Target Yields in Microcurie/Microampere-Hours",
-                "Calculated from the Experimental Excitation Function",
-                "Are Given. A Thick Target Yield of 2.93 Microcurie/",
-                "Microampere-Hour is Quoted For 16 MeV Deuterons."
+                " The calculated production rate of 22Na from",
+                " natural Mg at 16 MeV was 2.93 uCi/uA-h."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260717,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP and RAD-DET deleted."
               ]
             }
           ],
@@ -568,22 +553,22 @@
         {
           "SUBENT": {
             "N1": "B0099003",
-            "N2": 20011220,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "12-MG-26(D,A)11-NA-24,,SIG,,,EXP",
+                "code": "12-MG-26(D,A)11-NA-24,,SIG",
                 "code_unit": [
                   {
-                    "unit": "12-MG-26(D,A)11-NA-24,,SIG,,,EXP",
+                    "unit": "12-MG-26(D,A)11-NA-24,,SIG",
                     "field": {
                       "reaction": "12-MG-26(D,A)11-NA-24",
                       "target": "12-MG-26",
@@ -591,7 +576,7 @@
                       "process": "A",
                       "product": "11-NA-24",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -604,43 +589,12 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "DG",
-                  "B-"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.02,
-                  "unit": "SEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                " About 100% Isomeric Transition"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.0,
                   "unit": "HR"
@@ -667,46 +621,14 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EDEG"
-              ],
-              "free_text": [
-                "",
-                "The Incident Deuteron Energy was 16.2+-0.1 MeV. The",
-                "Energy Degradation in the Stack was Calculated",
-                "According to C.F.Williamson Et Al.,Cea-R3402(1966)",
-                "For Metallic Foils and According to W.Brandt, Research",
-                "Report, Du Pont De Nemours, Delaware(1960) For Mylar",
-                "Foils."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Three Stacks Consisting of Foils of Natural Mg,",
-                "Thickness Varying from 0.3 to 2.7 Mg/Cm**2, Produced",
-                "From Spectrographically Pure Mg Rods by Rolling and",
-                "Annealing Alternately and of Mylar Catcher and Degrader",
-                "Foils of About 3.5 Mg/Cm**2. Overlapping of Cross",
-                "Sections was Avoided by Staggering the Target Foils",
-                "With Respect to One Another in the Different Stacks."
-              ]
-            }
-          ],
           "COMMENT": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Na-24 Counting was Started After the F-18 Activity",
-                "Had Decayed. From the Three Stacks Irradiated 11",
-                "Mg-Foils were Used For Absolute Counting."
+                " Na-24 counting was started after the F-18 activity",
+                " had decayed. From the three stacks irradiated 11",
+                " Mg-foils were used for absolute counting."
               ]
             }
           ],
@@ -717,13 +639,8 @@
                 "TTY-C"
               ],
               "free_text": [
-                " Total Activities of Na-22 Produced by Deuteron",
-                "Reactions on Natural Mg are Presented As Numerical Data",
-                "Given in Microcurie/Mg/Cm**2/Microampere-Hours.",
-                "Thick Target Yields in Microcurie/Microampere-Hours",
-                "Calculated from the Experimental Excitation Function",
-                "Are Given. A Thick Target Yield of 578.34 Microcurie/",
-                "Microampere-Hour is Quoted For 16 MeV Deuterons."
+                " The calculated production rate of 24Na from",
+                " natural Mg at 16 MeV was 578.34 uCi/uA-h."
               ]
             }
           ],
@@ -734,12 +651,9 @@
                 1.0
               ],
               "free_text": [
-                " Mg-25(D,HE-3)Na-24 (THRESHOLD 7.09 MEV) And",
-                "Mg-24(D,2P)Na-24 (THRESHOLD 7.54 MEV) Contribute at",
-                "Deuteron Energies Higher Than About 10 MeV. The Given",
-                "Cross Sections are Related to 100% Mg-25.",
-                "Consequently this Value May be Affected by Unknown",
-                "Portions of the Above Given Reactions."
+                " Above about 10 MeV, contributions from",
+                " 25Mg(d,3He)24Na and 24Mg(d,2p)24Na may affect the",
+                " cross sections."
               ]
             },
             {
@@ -748,10 +662,23 @@
                 2.0
               ],
               "free_text": [
-                " This Value Tabulated in the Second Reference May",
-                "Be a Misprint. The Multiplication of the Original Value",
-                "With the Given Factor of 0.936 would Result in 112 Mb",
-                "Instead of 102 (COMMENT BY THE COMPILER)."
+                " This Value tabulated in the second reference may",
+                " be a Misprint. The multiplication of the original",
+                " value with the given factor of 0.936 would result in",
+                " 112 Mb instead of 104 (By Compiler)"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260717,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP and RAD-DET deleted.",
+                " DECAY-DATA: NA-24-G -> NA-24 replaced."
               ]
             }
           ],
@@ -1036,22 +963,22 @@
         {
           "SUBENT": {
             "N1": "B0099004",
-            "N2": 20011220,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(D,P+A)11-NA-24,,SIG,,,EXP",
+                "code": "13-AL-27(D,P+A)11-NA-24,,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(D,P+A)11-NA-24,,SIG,,,EXP",
+                    "unit": "13-AL-27(D,P+A)11-NA-24,,SIG",
                     "field": {
                       "reaction": "13-AL-27(D,P+A)11-NA-24",
                       "target": "13-AL-27",
@@ -1059,7 +986,7 @@
                       "process": "P+A",
                       "product": "11-NA-24",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -1072,43 +999,12 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "DG",
-                  "B-"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.02,
-                  "unit": "SEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                " About 100% Isomeric Transition"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.0,
                   "unit": "HR"
@@ -1135,35 +1031,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EDEG"
-              ],
-              "free_text": [
-                "",
-                "The Incident Deuteron Energy was 16.4+-0.1 MeV. The",
-                "Energy Degradation in the Stack was Calculated",
-                "According to C.F.Williamson Et Al.,Cea-R3402(1966)"
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Three Stacks Consisting of Al Foils of 99.997 %",
-                "Purity, Thickness 3.416 and 6.833 Mg/Cm**2 Serving As",
-                "Target and Degrader Foils, Respectively. Since No Mylar",
-                "Catchers Could be Used Due to the Necessary High Beam",
-                "Flux, the Percentage Recoils were Determined in a",
-                "Separate Experiment at Lower Beam Flux Using Stacks",
-                "With Mylar Catchers."
-              ]
-            }
-          ],
           "ADD-RES": [
             {
               "pointer": "",
@@ -1171,10 +1038,21 @@
                 "TTY-C"
               ],
               "free_text": [
-                " Thick Target Yields Calculated from the",
-                "Experimental Excitation Function are Given.  A Value of",
-                "170.562 Microcurie/Microampere-Hour is Quoted For 16",
-                "MeV Deuterons."
+                " The calculated production rate of 24Na from",
+                " Al at 16 MeV was 170.562 uCi/uA-h."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260717,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP and RAD-DET deleted.",
+                " DECAY-DATA: NA-24-G -> NA-24 replaced."
               ]
             }
           ],

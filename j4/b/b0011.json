@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:15:47+0000",
+  "time_stamp": "2026-12-22T12:04:45+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0011",
-        "N2": 20011220,
+        "N2": 20260715,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0011001",
-            "N2": 20011220,
+            "N2": 20260715,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 13,
+            "N1": 12,
             "N2": 0
           },
           "TITLE": [
@@ -26,7 +26,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Relative Excitations of the Pu-237 Shape Isomers"
+                "Relative excitations of the 237Pu shape isomers"
               ]
             }
           ],
@@ -34,10 +34,10 @@
             {
               "pointer": "",
               "coded_information": [
-                "R.VANDENBOSCH",
-                "P.A.RUSSO",
-                "G.SLETTEN",
-                "M.MEHTA"
+                "R.Vandenbosch",
+                "P.A.Russo",
+                "G.Sletten",
+                "M.Mehta"
               ],
               "free_text": [
                 ""
@@ -99,6 +99,20 @@
               ]
             }
           ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "nuclide": "92-U-235",
+                "field_identifier": "ENR",
+                "value": 0.93
+              },
+              "free_text": [
+                " 235U target of thickness 48 ug/cm2",
+                " evaporated onto a Ni- and Cu-Backing"
+              ]
+            }
+          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -106,7 +120,7 @@
                 "SOLST"
               ],
               "free_text": [
-                ".For Detection of Prompt Fission Fragments"
+                " For detection of prompt fission fragments"
               ]
             },
             {
@@ -115,66 +129,11 @@
                 "TRD"
               ],
               "free_text": [
-                ".For Detection of Spontaneous Fission Fragments.",
-                "The Collimated Recoiling Compound Nuclei from a Thin",
-                "Target Travel Down an Evacuated Path Surronded For the",
-                "First 12 Inches in Near 2Pi Axial Geometry by Plastic",
-                "Foils."
-              ]
-            }
-          ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "SITA",
-                "EXTB",
-                "REC",
-                "TOF"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "92-U-235, Enrichment 93% U-235, Thickness",
-                "48 Microgram/Cm**2,Evaporated onto a Ni- And Cu-Backing"
-              ]
-            }
-          ],
-          "ERR-ANALYS": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                " The Tabulated Errors are Standard Deviations",
-                "Of  a Least-Squares Fit to a Two-Component Decay Curve.",
-                "Systematic Errors are not Included."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "POT",
-                "STRUC"
-              ],
-              "free_text": [
-                "",
-                "The Excitation Energy of the 1120-Nsec Spontaneous -",
-                "Fission Isomer of 237-Pu has Been Shown to be 0.30+-",
-                "0.15 MeV Above That  of the 82-Nsec Isomer."
+                " For detection of spontaneous fission fragments.",
+                "The collimated recoiling compound nuclei from a thin",
+                " target travel down an evacuated path surrounded for",
+                " the first 12 inches in near 2Pi axial geometry by",
+                " plastic foils."
               ]
             }
           ],
@@ -185,9 +144,9 @@
                 "DECAY"
               ],
               "free_text": [
-                " The Excitation Fucnions have Been Fitted with a",
-                "Modified Jackson Neutron Evapration Model to Extract",
-                "The Thresholds."
+                " The excitation functions have been fitted with",
+                " modified Jackson neutron evaporation model to extract",
+                " the thresholds."
               ]
             }
           ],
@@ -197,7 +156,7 @@
               "coded_information": {
                 "code": "N",
                 "subentry_number": null,
-                "author": "R.VANDENBOCH",
+                "author": "R.Vandenbosch",
                 "reference": {
                   "code": "J,PR/C,5,1428,1972",
                   "field": {
@@ -215,7 +174,34 @@
                 }
               },
               "free_text": [
-                " Jackson Model."
+                " Jackson Model"
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "EXTB",
+                "REC"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "DATA-ERR",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " The tabulated errors are standard deviations",
+                " of a least-squares fit to a two-component decay curve."
               ]
             }
           ],
@@ -227,7 +213,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Lapf"
+                " Lapf"
               ]
             },
             {
@@ -237,7 +223,7 @@
                 "history": "A"
               },
               "free_text": [
-                " Some Corrections have Been Included by",
+                " Some corrections have been included by",
                 " CAJAD"
               ]
             },
@@ -248,19 +234,18 @@
                 "history": "A"
               },
               "free_text": [
-                " Bib Section is Corrected, Lower Case.",
-                " Rel-Ref",
-                "Is Addedd. Analysis is Added."
+                " Bib Section corrected, Lower Case.",
+                " Rel-Ref added. Analysis Added."
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011010,
-                "history": "U"
+                "date": 20260715,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised"
               ]
             }
           ],
@@ -280,9 +265,9 @@
         {
           "SUBENT": {
             "N1": "B0011002",
-            "N2": 20011220,
+            "N2": 20260715,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -292,34 +277,34 @@
             {
               "pointer": "1",
               "coded_information": {
-                "code": "(92-U-235(A,2N)94-PU-237-M1,,SIG,,REL,EXP)/(92-U-235(A,F),PR,SIG,,REL,EXP)",
+                "code": "(92-U-235(A,2N)94-PU-237-L1,,SIG,,REL)/(92-U-235(A,F),,SIG,,REL)",
                 "code_unit": [
                   {
-                    "unit": "92-U-235(A,2N)94-PU-237-M1,,SIG,,REL,EXP",
+                    "unit": "92-U-235(A,2N)94-PU-237-L1,,SIG,,REL",
                     "field": {
-                      "reaction": "92-U-235(A,2N)94-PU-237-M1",
+                      "reaction": "92-U-235(A,2N)94-PU-237-L1",
                       "target": "92-U-235",
                       "projectile": "A",
                       "process": "2N",
-                      "product": "94-PU-237-M1",
+                      "product": "94-PU-237-L1",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": "REL",
                       "quantity_236": ",SIG"
                     }
                   },
                   {
-                    "unit": "92-U-235(A,F),PR,SIG,,REL,EXP",
+                    "unit": "92-U-235(A,F),,SIG,,REL",
                     "field": {
                       "reaction": "92-U-235(A,F)",
                       "target": "92-U-235",
                       "projectile": "A",
                       "process": "F",
                       "product": "",
-                      "quantity": "PR,SIG",
-                      "data_type": "EXP",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": "REL",
-                      "quantity_236": "PR,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -332,34 +317,34 @@
             {
               "pointer": "2",
               "coded_information": {
-                "code": "(92-U-235(A,2N)94-PU-237-M2,,SIG,,REL,EXP)/(92-U-235(A,F),PR,SIG,,REL,EXP)",
+                "code": "(92-U-235(A,2N)94-PU-237-L2,,SIG,,REL)/(92-U-235(A,F),,SIG,,REL)",
                 "code_unit": [
                   {
-                    "unit": "92-U-235(A,2N)94-PU-237-M2,,SIG,,REL,EXP",
+                    "unit": "92-U-235(A,2N)94-PU-237-L2,,SIG,,REL",
                     "field": {
-                      "reaction": "92-U-235(A,2N)94-PU-237-M2",
+                      "reaction": "92-U-235(A,2N)94-PU-237-L2",
                       "target": "92-U-235",
                       "projectile": "A",
                       "process": "2N",
-                      "product": "94-PU-237-M2",
+                      "product": "94-PU-237-L2",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": "REL",
                       "quantity_236": ",SIG"
                     }
                   },
                   {
-                    "unit": "92-U-235(A,F),PR,SIG,,REL,EXP",
+                    "unit": "92-U-235(A,F),,SIG,,REL",
                     "field": {
                       "reaction": "92-U-235(A,F)",
                       "target": "92-U-235",
                       "projectile": "A",
                       "process": "F",
                       "product": "",
-                      "quantity": "PR,SIG",
-                      "data_type": "EXP",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": "REL",
-                      "quantity_236": "PR,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -367,34 +352,6 @@
               },
               "free_text": [
                 ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "1",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "94-PU-237-M1",
-                "radiation_type": [
-                  "SF"
-                ]
-              },
-              "free_text": [
-                " Spontaneous Fission"
-              ]
-            },
-            {
-              "pointer": "2",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "94-PU-237-M2",
-                "radiation_type": [
-                  "SF"
-                ]
-              },
-              "free_text": [
-                " Spontaneous Fission"
               ]
             }
           ],
@@ -405,7 +362,7 @@
                 "FF"
               ],
               "free_text": [
-                ".Prompt Fission"
+                ""
               ]
             }
           ],
@@ -414,20 +371,12 @@
               "pointer": "1",
               "coded_information": {
                 "flag": null,
-                "nuclide": "94-PU-237-M1",
+                "nuclide": "94-PU-237-L1",
                 "half-life": {
                   "value": 82.0,
                   "unit": "NSEC"
                 },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "SF"
-                    ],
-                    "energy": null,
-                    "intensity": null
-                  }
-                ]
+                "radiation": []
               },
               "free_text": [
                 ""
@@ -437,26 +386,15 @@
               "pointer": "2",
               "coded_information": {
                 "flag": null,
-                "nuclide": "94-PU-237-M2",
+                "nuclide": "94-PU-237-L2",
                 "half-life": {
                   "value": 1120.0,
                   "unit": "NSEC"
                 },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "SF"
-                    ],
-                    "energy": null,
-                    "intensity": null
-                  }
-                ]
+                "radiation": []
               },
               "free_text": [
-                "",
-                "It is Uncertain, Whether the 1120 Nsec Isomer Decays",
-                "By Spontaneous Fission Directly or by Gamma Rays",
-                "Feeding the 82 Nsec Isomer."
+                ""
               ]
             }
           ],
@@ -465,9 +403,9 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The Values have to be Divided by a Factor of About",
-                "10**7 to Give Peak Ratios Consistent with Measured",
-                "Absolute Values."
+                "The values have to be multiplied by a factor of about",
+                " E-07 to give peak ratios consistent with measured",
+                " absolute values."
               ]
             }
           ],
@@ -479,11 +417,39 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "R.Vandenbosch+",
+                "reference": {
+                  "code": "J,PR/C,8,1080,1973",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "8",
+                      "part": null,
+                      "issue": null,
+                      "page": "1080"
+                    },
+                    "date": 1973
+                  }
+                }
               },
               "free_text": [
-                ""
+                " Table I"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260715,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION1,2: SF4: M1->L1, M2->L2",
+                " replaced and SF5:PR; SF9:EXP deleted.",
+                " DECAY-DATA: M1->L1, M2->L2 replaced."
               ]
             }
           ],
@@ -514,10 +480,10 @@
             ],
             "unit": [
               "MEV",
-              "NO-DIM",
-              "NO-DIM",
-              "NO-DIM",
-              "NO-DIM"
+              "ARB-UNITS",
+              "ARB-UNITS",
+              "ARB-UNITS",
+              "ARB-UNITS"
             ],
             "value": [
               [

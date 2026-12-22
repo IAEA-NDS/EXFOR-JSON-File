@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:21+0000",
+  "time_stamp": "2026-12-22T12:04:49+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0069",
-        "N2": 20160824,
+        "N2": 20260722,
         "alteration_flag": " ",
-        "transmission_identification": "B025"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0069001",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 15,
@@ -397,7 +397,7 @@
                 " - chemical yields",
                 " - pipetting",
                 " - weighing",
-                "etc, but excluding",
+                " etc., but excluding",
                 " - decay data",
                 " - monitor cross sections."
               ]
@@ -461,21 +461,21 @@
             {
               "pointer": "",
               "coded_information": {
-                "date": 20020117,
-                "history": "U"
-              },
-              "free_text": [
-                " Last checking has been done."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
                 "date": 20160824,
                 "history": "A"
               },
               "free_text": [
                 " On. Major revisions in 002-010."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002-010"
               ]
             }
           ],
@@ -495,9 +495,9 @@
         {
           "SUBENT": {
             "N1": "B0069002",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 5,
@@ -577,11 +577,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table III of Can.J.Chem.45(1967)1149"
+                " Table III"
               ]
             }
           ],
@@ -594,6 +608,16 @@
               },
               "free_text": [
                 " On. MONIT1 and MONIT2 added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated."
               ]
             }
           ],
@@ -771,12 +795,12 @@
         {
           "SUBENT": {
             "N1": "B0069003",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 8,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
@@ -809,20 +833,20 @@
             {
               "pointer": "G",
               "coded_information": {
-                "code": "38-SR-88(P,2N)39-Y-87-G,M-,SIG",
+                "code": "38-SR-88(P,2N)39-Y-87-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "38-SR-88(P,2N)39-Y-87-G,M-,SIG",
+                    "unit": "38-SR-88(P,2N)39-Y-87-G,,SIG",
                     "field": {
                       "reaction": "38-SR-88(P,2N)39-Y-87-G",
                       "target": "38-SR-88",
                       "projectile": "P",
                       "process": "2N",
                       "product": "39-Y-87-G",
-                      "quantity": "M-,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -898,24 +922,8 @@
               },
               "free_text": [
                 "",
-                "The abundance was calculated by KaChaPaG from the next",
-                "parameters in Table I of Can.J.Chem.45(1967)1149:",
-                " branch abundance=98.6%, conversion coefficient=0.0035"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "39-Y-87-G",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
+                "Abundance was calculated using KaChaPaG with 98.6%",
+                " branch abundance and 0.0035 conversion coefficient."
               ]
             }
           ],
@@ -958,11 +966,26 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Tables III and IV of Can.J.Chem.45(1967)1149"
+                " Table III and",
+                " IV"
               ]
             }
           ],
@@ -975,6 +998,17 @@
               },
               "free_text": [
                 " On. MONIT1 and MONIT2 added,SF5=M- added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION G: SF5: M- deleted. STATUS",
+                " updated."
               ]
             }
           ],
@@ -1130,9 +1164,9 @@
         {
           "SUBENT": {
             "N1": "B0069004",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -1168,20 +1202,20 @@
             {
               "pointer": "G",
               "coded_information": {
-                "code": "38-SR-88(P,3N)39-Y-86-G,M-,SIG",
+                "code": "38-SR-88(P,3N)39-Y-86-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "38-SR-88(P,3N)39-Y-86-G,M-,SIG",
+                    "unit": "38-SR-88(P,3N)39-Y-86-G,,SIG",
                     "field": {
                       "reaction": "38-SR-88(P,3N)39-Y-86-G",
                       "target": "38-SR-88",
                       "projectile": "P",
                       "process": "3N",
                       "product": "39-Y-86-G",
-                      "quantity": "M-,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M-,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -1242,9 +1276,8 @@
               },
               "free_text": [
                 "",
-                "The abundance was calculated by KaChaPaG from the next",
-                "parameters in Table I of Can.J.Chem.45(1967)1149:",
-                " branch abundance=100%, conversion coefficient=0.05"
+                "Abundance was calculated using KaChaPaG with 100%",
+                " branch abundance and a 0.05 conversion coefficient."
               ]
             },
             {
@@ -1298,7 +1331,7 @@
               "pointer": "G",
               "coded_information": null,
               "free_text": [
-                "Corrected for decay of 86mY during and after the",
+                " Corrected for decay of 86mY during and after the",
                 " bombardment."
               ]
             }
@@ -1311,11 +1344,26 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Tables III and IV of Can.J.Chem.45(1967)1149"
+                " Table III and",
+                " IV"
               ]
             }
           ],
@@ -1328,6 +1376,17 @@
               },
               "free_text": [
                 " On. MONIT2 added. M- added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION G: SF5: M- deleted.",
+                " STATUS updated"
               ]
             }
           ],
@@ -1486,9 +1545,9 @@
         {
           "SUBENT": {
             "N1": "B0069005",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 5,
@@ -1643,11 +1702,26 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Tables III and IV of Can.J.Chem.45(1967)1149"
+                " Table III and",
+                " IV"
               ]
             }
           ],
@@ -1660,6 +1734,16 @@
               },
               "free_text": [
                 " On. MONIT2 added. g.s. and m.s. swapped."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -1797,9 +1881,9 @@
         {
           "SUBENT": {
             "N1": "B0069006",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -1894,11 +1978,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table III of Can.J.Chem.45(1967)1149"
+                " Table III"
               ]
             }
           ],
@@ -1911,6 +2009,16 @@
               },
               "free_text": [
                 " On. MONIT2 added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -2001,9 +2109,9 @@
         {
           "SUBENT": {
             "N1": "B0069007",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 6,
@@ -2013,20 +2121,20 @@
             {
               "pointer": "M",
               "coded_information": {
-                "code": "38-SR-88(P,X)38-SR-85-M,IND,SIG",
+                "code": "38-SR-88(P,X)38-SR-85-M,,SIG",
                 "code_unit": [
                   {
-                    "unit": "38-SR-88(P,X)38-SR-85-M,IND,SIG",
+                    "unit": "38-SR-88(P,X)38-SR-85-M,,SIG",
                     "field": {
                       "reaction": "38-SR-88(P,X)38-SR-85-M",
                       "target": "38-SR-88",
                       "projectile": "P",
                       "process": "X",
                       "product": "38-SR-85-M",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -2039,20 +2147,20 @@
             {
               "pointer": "G",
               "coded_information": {
-                "code": "38-SR-88(P,X)38-SR-85-G,IND,SIG",
+                "code": "38-SR-88(P,X)38-SR-85-G,,SIG",
                 "code_unit": [
                   {
-                    "unit": "38-SR-88(P,X)38-SR-85-G,IND,SIG",
+                    "unit": "38-SR-88(P,X)38-SR-85-G,,SIG",
                     "field": {
                       "reaction": "38-SR-88(P,X)38-SR-85-G",
                       "target": "38-SR-88",
                       "projectile": "P",
                       "process": "X",
                       "product": "38-SR-85-G",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -2065,20 +2173,20 @@
             {
               "pointer": "T",
               "coded_information": {
-                "code": "38-SR-88(P,X)38-SR-85,IND,SIG",
+                "code": "38-SR-88(P,X)38-SR-85,,SIG",
                 "code_unit": [
                   {
-                    "unit": "38-SR-88(P,X)38-SR-85,IND,SIG",
+                    "unit": "38-SR-88(P,X)38-SR-85,,SIG",
                     "field": {
                       "reaction": "38-SR-88(P,X)38-SR-85",
                       "target": "38-SR-88",
                       "projectile": "P",
                       "process": "X",
                       "product": "38-SR-85",
-                      "quantity": "IND,SIG",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -2113,9 +2221,8 @@
               },
               "free_text": [
                 "",
-                "The abundance was calculated by KaChaPaG from the next",
-                "parameters in Table I of Can.J.Chem.45(1967)1149:",
-                " branch abundance=86%, conversion coefficient=0.024"
+                "Abundance was calculated using KaChaPaG with an 86%",
+                " branch abundance and a 0.024 conversion coefficient."
               ]
             },
             {
@@ -2141,9 +2248,8 @@
               },
               "free_text": [
                 "",
-                "The abundance was calculated by KaChaPaG from the next",
-                "parameters in Table I of Can.J.Chem.45(1967)1149:",
-                " branch abundance=100%, conversion coefficient=0.007"
+                "Abundance was calculated using KaChaPaG with 100%",
+                " branch abundance and conversion coefficient of 0.007."
               ]
             }
           ],
@@ -2176,11 +2282,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table V of Can.J.Chem.45(1967)1149"
+                " Table V"
               ]
             }
           ],
@@ -2193,6 +2313,17 @@
               },
               "free_text": [
                 " On. MONIT2 added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF5: IND deleted. STATUS",
+                " updated."
               ]
             }
           ],
@@ -2323,9 +2454,9 @@
         {
           "SUBENT": {
             "N1": "B0069008",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 5,
@@ -2403,11 +2534,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table VI of Can.J.Chem.45(1967)1149"
+                " Table VI"
               ]
             }
           ],
@@ -2420,6 +2565,16 @@
               },
               "free_text": [
                 " On. MONIT2 added. REACTION: -G,M+ deleted."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -2535,9 +2690,9 @@
         {
           "SUBENT": {
             "N1": "B0069009",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 5,
@@ -2617,11 +2772,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table VI of Can.J.Chem.45(1967)1149"
+                " Table VI"
               ]
             }
           ],
@@ -2634,6 +2803,16 @@
               },
               "free_text": [
                 " On. MONIT2 added. REACTION: -G,M+ deleted."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],
@@ -2759,9 +2938,9 @@
         {
           "SUBENT": {
             "N1": "B0069010",
-            "N2": 20160824,
+            "N2": 20260722,
             "alteration_flag": " ",
-            "transmission_identification": "B025"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 5,
@@ -2841,11 +3020,25 @@
                   "TABLE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "D.R.Sachdev+",
+                "reference": {
+                  "code": "J,CJC,45,1149,1967",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "CJC",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "1149"
+                    },
+                    "date": 1967
+                  }
+                }
               },
               "free_text": [
-                " Table VI of Can.J.Chem.45(1967)1149"
+                " Table VI"
               ]
             }
           ],
@@ -2858,6 +3051,16 @@
               },
               "free_text": [
                 " On. MONIT2 added. REACTION: (CUM) added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260722,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated"
               ]
             }
           ],

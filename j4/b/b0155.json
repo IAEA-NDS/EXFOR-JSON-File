@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:17:35+0000",
+  "time_stamp": "2026-12-22T12:05:06+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0155",
-        "N2": 20020115,
+        "N2": 20261001,
         "alteration_flag": " ",
-        "transmission_identification": "B019"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0155001",
-            "N2": 20020115,
+            "N2": 20261001,
             "alteration_flag": " ",
-            "transmission_identification": "B019"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 14,
@@ -26,7 +26,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Fission Isomer of Np-237."
+                "Fission isomer of 237mNp"
               ]
             }
           ],
@@ -34,10 +34,10 @@
             {
               "pointer": "",
               "coded_information": [
-                "E.MIGNECO",
-                "G.RUSSO",
-                "R.DE LEO",
-                "A.PANTALEO"
+                "E.Migneco",
+                "G.Russo",
+                "R.De Leo",
+                "A.Pantaleo"
               ],
               "free_text": [
                 ""
@@ -102,12 +102,15 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "92-U-23",
+                "field_identifier": "ENR",
+                "value": 0.9999
+              },
               "free_text": [
-                "Uranium Oxide Target, Enrichment in U-238",
-                "99.99%, Evaporated onto an Aluminium Backing of 50",
-                "Microgram/Cm**2.  The U-Oxide Layer was 2 Mg/Cm**2",
-                "Thick."
+                " A uranium oxide target was",
+                " evaporated onto an aluminum backing of 50 ug/cm2.",
+                " The UO2 oxide layer was 2 mg/cm2 thick."
               ]
             }
           ],
@@ -123,16 +126,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "A Lifetime T=(45+-5)Ns of the Np-237 Fission Isomer",
-                "Was Measured."
-              ]
-            }
-          ],
           "METHOD": [
             {
               "pointer": "",
@@ -143,16 +136,20 @@
               ],
               "free_text": [
                 "",
-                "Al-Energy Degraders at the Entrance of the Scattering",
-                "Chamber Reduced the Primary Beam Energy of 20 MeV.",
-                "The Fission-In-Flight Method was Used. Fission",
-                "Fragments Emitted Backwards are Detected by a Thin",
-                "Annular Makrofol Foil, 10 Micrometer Thick, Placed on",
-                "The Target Plane. Prompt Fission Yields were Measured",
-                "With Glass Track Detectors, Placed at Several Angles",
-                "With Respect to the Incident Beam Direction. After",
-                "Exposure Glasses and Makrofol Foils were Etched and",
-                "Tracks of Fission Fragments Optically Scanned."
+                "Fission-in-flight method used; prompt fission yields",
+                " measured with glass track detectors at several angles.",
+                " After exposure, the detectors were etched and tracks",
+                " optically scanned."
+              ]
+            }
+          ],
+          "ADD-RES": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                " A Lifetime T=(45+/-5)Ns of the 237Np fission isomer",
+                " was measured."
               ]
             }
           ],
@@ -161,15 +158,52 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "To Calculate Delayed-To-Prompt Fission Ratios the",
-                "Detection Efficiency of the Experimental Geometry and",
-                "The Angular Distribution of Prompt Fission Fragments",
-                "Were Taken Into Account. The Range of Np Recoils in",
-                "U-Oxide was Calculated to be About 110 Microgram/Cm**2.",
-                "For Determination of Escape Efficiencies of Recoiling",
-                "Np Nuclei Calculated Values Based on Lindhard, Sharff",
-                "And Schiott Theory were Used (K.DAN.VIDENSK.SELSK.",
-                "MATH.-FYS.MEDD.33,N0.14 (1963))."
+                "Delayed-to-prompt fission ratios corrected for",
+                " detection efficiency and prompt-fragment angular",
+                " distribution; Np recoil escape efficiencies calculated",
+                " using Lindhard-Scharff-Schiott theory."
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By Authors: The given ratios are 1.7 times higher than",
+                " those reported by K.L.Wolf and J.P.Unik.Phys.Lett.43B,",
+                " 25(1973)"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "E.Migneco+",
+                "reference": {
+                  "code": "J,PR/C,16,1919,1977",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "PR/C",
+                      "number": null,
+                      "volume": "16",
+                      "part": null,
+                      "issue": null,
+                      "page": "1919"
+                    },
+                    "date": 1977
+                  }
+                }
+              },
+              "free_text": [
+                " Fig.2",
+                "  By KaChaPaG."
               ]
             }
           ],
@@ -183,47 +217,7 @@
                 "correlation_property": null
               },
               "free_text": [
-                " No Error-Analysis is Given. The Significance",
-                "Of the Quoted Errors is Unknown."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "EN-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                ". See Data-Err."
-              ]
-            }
-          ],
-          "COMMENT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "- Comment by the Authors - The Given Ratios are a",
-                "Factor  1.7 Higher Than Those of K.L.Wolf and J.P.Unik,",
-                "Phys.Lett.43B,25(1973)"
-              ]
-            }
-          ],
-          "STATUS": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "status": [
-                  "CURVE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
-              },
-              "free_text": [
-                " By Kachapag."
+                " No information on the source of uncertainty"
               ]
             }
           ],
@@ -273,11 +267,11 @@
             {
               "pointer": "",
               "coded_information": {
-                "date": 20020115,
-                "history": "U"
+                "date": 20261001,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Revision in 002"
               ]
             }
           ],
@@ -297,9 +291,9 @@
         {
           "SUBENT": {
             "N1": "B0155002",
-            "N2": 20020115,
+            "N2": 20261001,
             "alteration_flag": " ",
-            "transmission_identification": "B019"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -309,34 +303,34 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "(92-U-238(P,2N)93-NP-237-M,,SIG,,,EXP)/(92-U-238(P,F),PR,SIG,,,EXP)",
+                "code": "(92-U-238(P,2N)93-NP-237-L,,SIG)/(92-U-238(P,F),,SIG)",
                 "code_unit": [
                   {
-                    "unit": "92-U-238(P,2N)93-NP-237-M,,SIG,,,EXP",
+                    "unit": "92-U-238(P,2N)93-NP-237-L,,SIG",
                     "field": {
-                      "reaction": "92-U-238(P,2N)93-NP-237-M",
+                      "reaction": "92-U-238(P,2N)93-NP-237-L",
                       "target": "92-U-238",
                       "projectile": "P",
                       "process": "2N",
-                      "product": "93-NP-237-M",
+                      "product": "93-NP-237-L",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   },
                   {
-                    "unit": "92-U-238(P,F),PR,SIG,,,EXP",
+                    "unit": "92-U-238(P,F),,SIG",
                     "field": {
                       "reaction": "92-U-238(P,F)",
                       "target": "92-U-238",
                       "projectile": "P",
                       "process": "F",
                       "product": "",
-                      "quantity": "PR,SIG",
-                      "data_type": "EXP",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "PR,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
@@ -358,27 +352,12 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "93-NP-237-M",
-                "radiation_type": [
-                  "SF"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "93-NP-237-M",
+                "nuclide": "93-NP-237-L",
                 "half-life": {
                   "value": 45.0,
                   "unit": "NSEC"
@@ -394,8 +373,22 @@
                 ]
               },
               "free_text": [
-                " The Half-Life has Been",
-                "Measured by the Authors."
+                " The half-life has been",
+                " measured by the authors."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20261001,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION,DECAY-DATA:93-NP-237-M->",
+                " 93-NP-237-L replaced and SF5: PR deleted.",
+                " RAD-DET deleted."
               ]
             }
           ],

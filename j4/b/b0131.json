@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:17:14+0000",
+  "time_stamp": "2026-12-22T12:04:57+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0131",
-        "N2": 20110607,
+        "N2": 20260720,
         "alteration_flag": " ",
-        "transmission_identification": "B023"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0131001",
-            "N2": 20110607,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "B023"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 12,
@@ -26,7 +26,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Production of Na-24 from Al-27 by (35-100) MeV protons."
+                "Production of 24Na from 27Al by (35-100) MeV protons"
               ]
             }
           ],
@@ -34,8 +34,8 @@
             {
               "pointer": "",
               "coded_information": [
-                "J.J.HOGAN",
-                "E.GADIOLI"
+                "J.J.Hogan",
+                "E.Gadioli"
               ],
               "free_text": [
                 ""
@@ -97,33 +97,13 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "SITA",
-                "EDEG",
-                "BCINT"
-              ],
-              "free_text": [
-                "",
-                "The Beam was Degraded from Its Nominal Extraction",
-                "Energy of 102 MeV by Passing Through Beryllium Foils.",
-                "Range-Energy Values were Taken from C.F.Williamson+,",
-                "Cea-R3042(1966). Targets Consisted of a Stack of",
-                "Three Al-Foils, the Centre One Being Used in the",
-                "Analysis, the Outer Ones Serving As Guard Foils."
-              ]
-            }
-          ],
           "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Aluminium Foil, Enrichment 99.99%, Thickness 19.8",
-                "Micrometer."
+                "The target was 99.99% pure Al foil with a measured",
+                " thickness 0.00198cm (0.779 mil)."
               ]
             }
           ],
@@ -134,7 +114,7 @@
                 "PROPC"
               ],
               "free_text": [
-                ". For Beta-Counting."
+                " For beta-counting."
               ]
             },
             {
@@ -143,7 +123,64 @@
                 "NAICR"
               ],
               "free_text": [
-                ". For Gamma-Counting."
+                " For gamma-counting."
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "ACTIV",
+                "STTA",
+                "EXTB"
+              ],
+              "free_text": [
+                " The aluminum foils were irradiated",
+                " with the external proton beam. The beam intensity was",
+                " 20-24 nA for proton energies above 50 MeV and",
+                " 1.3-20 nA for proton energies below 50 MeV."
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "The production of 24Na by secondary neutrons inducing",
+                " the Al-27(n,a) reaction has been taken into account",
+                " both theoretically and experimentally."
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "J.J.Hogan+",
+                "reference": {
+                  "code": "J,NC/A,45,341,1978",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NC/A",
+                      "number": null,
+                      "volume": "45",
+                      "part": null,
+                      "issue": null,
+                      "page": "341"
+                    },
+                    "date": 1978
+                  }
+                }
+              },
+              "free_text": [
+                " Table I"
               ]
             }
           ],
@@ -157,55 +194,24 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Quoted errors represent only the",
-                "statistical uncertainties, arising from peak-area",
-                "determination, fitting procedure, counter efficiencies,",
-                "target  weighing and  Na-24 Decay-Data.  Not Included",
-                "are systematic errors, e.g.  from determination of  the",
-                "beam intensity, estimated to be about 1%."
+                " Statistical uncertainty propagated from",
+                ". Photopeak area determination",
+                ". Least-square analysis of counting data",
+                ". Counter efficiency",
+                ". Decay characteristics of 24Na",
+                ". Weighing"
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "heading": "EN-ERR",
+                "heading": "ERR-1",
                 "minimum_value": null,
                 "maximum_value": null,
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors in the Determination of the",
-                "absolute value of the beam energy, estimated to be",
-                "about 0.5% at all Energies.  The energy spread of the",
-                "degraded beam decreases from about 2 MeV at 50 MeV of",
-                "incident energy to about 0.5 MeV at 100 MeV."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "THEO"
-              ],
-              "free_text": [
-                "",
-                "The Experimental Results are Compared to Calculations",
-                "In the Framework of the Exciton Model. A Possible",
-                "Contribution of a He-3 Producing Reaction Mechanism",
-                "Is Discussed."
-              ]
-            }
-          ],
-          "CORRECTION": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "The Production of Na-24 by Secondary Neutrons",
-                "Inducing the Al-27(N,A) Reaction has Been Taken",
-                "Into Accout in Both a Theoretical and an Experimental",
-                "Way."
+                " Beam intensity ~1%"
               ]
             }
           ],
@@ -227,8 +233,8 @@
                 "history": "A"
               },
               "free_text": [
-                " Some Corrections have Been Included by",
-                "CAJAD. Converted to Lower Case."
+                " Some corrections have been included by",
+                " CAJAD. Converted to lower case."
               ]
             },
             {
@@ -238,7 +244,7 @@
                 "history": "A"
               },
               "free_text": [
-                " V.McLane Remark is included"
+                " V.Mclane remark is included"
               ]
             },
             {
@@ -248,8 +254,18 @@
                 "history": "A"
               },
               "free_text": [
-                ".Correction in Reference code was made,",
-                "according Memo CP-D/688."
+                " Correction in reference code was made,",
+                " according memo CP-D/688."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260720,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised. STATUS added."
               ]
             }
           ],
@@ -257,7 +273,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "ERR-1"
+            ],
+            "unit": [
+              "PER-CENT"
+            ],
+            "value": [
+              1.0
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -269,9 +301,9 @@
         {
           "SUBENT": {
             "N1": "B0131002",
-            "N2": 20020115,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "B019"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 3,
@@ -281,10 +313,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(P,X)11-NA-24,CUM,SIG,,,EXP",
+                "code": "13-AL-27(P,X)11-NA-24,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(P,X)11-NA-24,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(P,X)11-NA-24,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(P,X)11-NA-24",
                       "target": "13-AL-27",
@@ -292,7 +324,7 @@
                       "process": "X",
                       "product": "11-NA-24",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
@@ -305,28 +337,12 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "DG",
-                  "B-"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.02,
                   "unit": "HR"
@@ -352,6 +368,18 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260720,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: -G deleted."
               ]
             }
           ],

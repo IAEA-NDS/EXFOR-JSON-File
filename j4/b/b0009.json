@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:15:46+0000",
+  "time_stamp": "2026-12-22T12:04:45+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0009",
-        "N2": 20011220,
+        "N2": 20260714,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0009001",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 10,
+            "N1": 13,
             "N2": 0
           },
           "TITLE": [
@@ -26,9 +26,9 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Reactions of V-51 and Al-27 with 7-120 MeV Alpha-",
-                "Particles - Equilibrium and Non-Equilibrium Statistical",
-                "Analyses"
+                "Reactions of 51V and 27Al with 7-120 MeV",
+                " alpha-particles",
+                " (Equilibrium and non-equilibrium statistical analyses)"
               ]
             }
           ],
@@ -36,8 +36,8 @@
             {
               "pointer": "",
               "coded_information": [
-                "W.W.BOWMAN",
-                "M.BLANN"
+                "W.W.Bowman",
+                "M.Blann"
               ],
               "free_text": [
                 ""
@@ -85,22 +85,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "REC",
-                "STTA",
-                "BCINT",
-                "EDEG"
-              ],
-              "free_text": [
-                ".Projectile Energies Within",
-                "Target Stacks were Calculated According to C.Williamson",
-                "Et Al., Cea-R3042(1966)"
-              ]
-            }
-          ],
           "FACILITY": [
             {
               "pointer": "",
@@ -111,8 +95,8 @@
                 "institute": "1USAANL"
               },
               "free_text": [
-                ".Incident Beam Energy 42.0+-0.1 MeV,",
-                "Beam Energy on the Last of 15 Target Units 7+-2 MeV."
+                " En=42.0+/-0.1 MeV,",
+                "Beam Energy on the Last of 15 Target Units 7+/-2 MeV."
               ]
             },
             {
@@ -124,8 +108,8 @@
                 "institute": "1USABRK"
               },
               "free_text": [
-                ".Incident Beam Energy 120.0+-0.5 MeV,",
-                "Beam Energy on the Last of 55 Target Units 61+-4 MeV."
+                " En= 120.0+/-0.5 MeV,",
+                "Beam Energy on the Last of 55 Target Units 61+/-4 MeV."
               ]
             },
             {
@@ -137,8 +121,18 @@
                 "institute": "1USAORL"
               },
               "free_text": [
-                ".Incident Beam Energy 85.7+-0.5 MeV,",
-                "Beam Energy on the Last of 40 Target Units 46+-2 MeV."
+                " En=85.7+/-0.5 MeV,",
+                "Beam Energy on the Last of 40 Target Units 46+/-2 MeV."
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Natural 51V and Al foils (99.9% purity, ~12.5 um",
+                " thickness) used as targets."
               ]
             }
           ],
@@ -153,14 +147,30 @@
               ]
             }
           ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "REC",
+                "STTA",
+                "BCINT",
+                "EDEG"
+              ],
+              "free_text": [
+                " Projectile Energies Within",
+                " target Stacks were calculated according to",
+                " C.Williamson et al., Cea-R3042(1966)"
+              ]
+            }
+          ],
           "CORRECTION": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The Cross Sections were Calculated from the Sum of the",
-                "Activities of the Product Nuclide in the Target- And",
-                "The Catcher Foils."
+                "The cross sections were calculated from the sum of the",
+                " activities of the product nuclide in the target and",
+                " the catcher foils."
               ]
             }
           ],
@@ -172,14 +182,49 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "W.W.Bowman+",
+                "reference": {
+                  "code": "J,NP/A,131,513,1969",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "131",
+                      "part": null,
+                      "issue": null,
+                      "page": "513"
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                ".There are So Many Points Given in the",
-                "Figures That It is Difficult to Recognize All of Them.",
-                "Therefore, Some of the Experimental Values May be",
-                "Missing in the Table. Comment by Kachapag."
+                " Figures"
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By KaChaPaG: Poor figure quality prevented the",
+                " digitization of some data points."
+              ]
+            }
+          ],
+          "ERR-ANALYS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-1",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Thickness of the foil (10%)"
               ]
             }
           ],
@@ -191,7 +236,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Mzla"
+                " Mzla"
               ]
             },
             {
@@ -219,11 +264,11 @@
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011010,
-                "history": "U"
+                "date": 20260714,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised"
               ]
             }
           ],
@@ -231,7 +276,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "ERR-1"
+            ],
+            "unit": [
+              "PER-CENT"
+            ],
+            "value": [
+              10.0
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -243,22 +304,22 @@
         {
           "SUBENT": {
             "N1": "B0009002",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,N)25-MN-54,,SIG,,,EXP",
+                "code": "23-V-51(A,N)25-MN-54,,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,N)25-MN-54,,SIG,,,EXP",
+                    "unit": "23-V-51(A,N)25-MN-54,,SIG",
                     "field": {
                       "reaction": "23-V-51(A,N)25-MN-54",
                       "target": "23-V-51",
@@ -266,7 +327,7 @@
                       "process": "N",
                       "product": "25-MN-54",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -282,25 +343,10 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-54",
-                "radiation_type": [
-                  "DG"
-                ]
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
               "free_text": [
                 ""
@@ -334,18 +380,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -356,25 +390,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 30 %. Some",
-                "Characteristic Values are Given in the Figures. See",
-                "Data Section."
+                " Total uncertainty range from 20-30%"
               ]
-            },
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "EN-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "date": 20260714,
+                "history": "A"
               },
               "free_text": [
-                ". See Facility in B0009001"
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -692,22 +721,22 @@
         {
           "SUBENT": {
             "N1": "B0009003",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,3N)25-MN-52-G,M+,SIG,,,EXP",
+                "code": "23-V-51(A,3N)25-MN-52-G,M+,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,3N)25-MN-52-G,M+,SIG,,,EXP",
+                    "unit": "23-V-51(A,3N)25-MN-52-G,M+,SIG",
                     "field": {
                       "reaction": "23-V-51(A,3N)25-MN-52-G",
                       "target": "23-V-51",
@@ -715,43 +744,13 @@
                       "process": "3N",
                       "product": "25-MN-52-G",
                       "quantity": "M+,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "M+,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                "",
-                "The Inclusion of Mn-52-M (ABOUT 2 %) Is  Most  Probable",
-                "- Comment by the Compiler of Kachapag."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-52-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -783,31 +782,16 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "SAMPLE": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-52-M",
-                "half-life": {
-                  "value": 21.0,
-                  "unit": "MIN"
-                },
-                "radiation": []
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
-              "free_text": [
-                " ~2 % Isomeric Transition.  Comment",
-                "By the Compiler of Kachapag ."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
               "free_text": [
                 ""
               ]
@@ -823,25 +807,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 30 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-30%"
               ]
-            },
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "EN-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "date": 20260714,
+                "history": "A"
               },
               "free_text": [
-                ". See Facility in B0009001"
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -1441,22 +1420,22 @@
         {
           "SUBENT": {
             "N1": "B0009004",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,X)24-CR-51,CUM,SIG,,,EXP",
+                "code": "23-V-51(A,X)24-CR-51,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,X)24-CR-51,CUM,SIG,,,EXP",
+                    "unit": "23-V-51(A,X)24-CR-51,CUM,SIG",
                     "field": {
                       "reaction": "23-V-51(A,X)24-CR-51",
                       "target": "23-V-51",
@@ -1464,7 +1443,7 @@
                       "process": "X",
                       "product": "24-CR-51",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
@@ -1473,33 +1452,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Possible Parent of Cr-51 is Mn-51 (T1/2=46 MIN)."
+                ""
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "24-CR-51",
-                "radiation_type": [
-                  "DG"
-                ]
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
               "free_text": [
                 ""
@@ -1533,18 +1496,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -1555,13 +1506,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current, Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 25 to 40 %.  Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-40%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -2001,66 +1959,49 @@
         {
           "SUBENT": {
             "N1": "B0009005",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,X)23-V-48,CUM,SIG,,,EXP",
+                "code": "23-V-51(A,X)23-V-48,(CUM),SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,X)23-V-48,CUM,SIG,,,EXP",
+                    "unit": "23-V-51(A,X)23-V-48,(CUM),SIG",
                     "field": {
                       "reaction": "23-V-51(A,X)23-V-48",
                       "target": "23-V-51",
                       "projectile": "A",
                       "process": "X",
                       "product": "23-V-48",
-                      "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "quantity": "(CUM),SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "CUM,SIG"
+                      "quantity_236": "(CUM),SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Main Reaction is V-51(3N+A)V-48, But Production of",
-                "Cr-48 can not be Excluded."
+                ""
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "23-V-48",
-                "radiation_type": [
-                  "DG"
-                ]
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
               "free_text": [
                 ""
@@ -2094,18 +2035,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -2116,13 +2045,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current, Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 30 %. Some",
-                "Characteristic Values are Given on the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-30%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -2572,22 +2508,22 @@
         {
           "SUBENT": {
             "N1": "B0009006",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,X)21-SC-48,,SIG,,,EXP",
+                "code": "23-V-51(A,X)21-SC-48,,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,X)21-SC-48,,SIG,,,EXP",
+                    "unit": "23-V-51(A,X)21-SC-48,,SIG",
                     "field": {
                       "reaction": "23-V-51(A,X)21-SC-48",
                       "target": "23-V-51",
@@ -2595,7 +2531,7 @@
                       "process": "X",
                       "product": "21-SC-48",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -2604,32 +2540,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Shielded"
+                ""
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "21-SC-48",
-                "radiation_type": [
-                  "DG"
-                ]
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
               "free_text": [
                 ""
@@ -2663,17 +2584,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -2684,13 +2594,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 30 to 45 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 30-45%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -3050,22 +2967,22 @@
         {
           "SUBENT": {
             "N1": "B0009007",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,X)21-SC-47,(CUM),SIG,,,EXP",
+                "code": "23-V-51(A,X)21-SC-47,(CUM),SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,X)21-SC-47,(CUM),SIG,,,EXP",
+                    "unit": "23-V-51(A,X)21-SC-47,(CUM),SIG",
                     "field": {
                       "reaction": "23-V-51(A,X)21-SC-47",
                       "target": "23-V-51",
@@ -3073,7 +2990,7 @@
                       "process": "X",
                       "product": "21-SC-47",
                       "quantity": "(CUM),SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "(CUM),SIG"
                     }
@@ -3082,45 +2999,17 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "Main Reaction is (A,2A), But Production of Ca-47",
-                " (T1/2=4.54D) Can not be Excluded"
-              ]
-            }
-          ],
-          "COMMENT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "- By CAJAD -",
-                "This Cross Section is Cumulative, Probably.  The",
-                "Authors did not Measure Ca-47 Production Cross Section."
+                ""
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "21-SC-47",
-                "radiation_type": [
-                  "DG"
-                ]
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
               "free_text": [
                 ""
@@ -3154,18 +3043,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -3176,13 +3053,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 40 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-40%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -3587,66 +3471,36 @@
         {
           "SUBENT": {
             "N1": "B0009008",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,X)21-SC-46-G,,SIG,,,EXP",
+                "code": "23-V-51(A,X)21-SC-46,,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,X)21-SC-46-G,,SIG,,,EXP",
+                    "unit": "23-V-51(A,X)21-SC-46,,SIG",
                     "field": {
-                      "reaction": "23-V-51(A,X)21-SC-46-G",
+                      "reaction": "23-V-51(A,X)21-SC-46",
                       "target": "23-V-51",
                       "projectile": "A",
                       "process": "X",
-                      "product": "21-SC-46-G",
+                      "product": "21-SC-46",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Shielded",
-                "Main Reaction is (A,N+A), But (A,3N+2P) Is Possible",
-                "Too."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "21-SC-46-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -3678,30 +3532,16 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "SAMPLE": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "21-SC-46-M",
-                "half-life": {
-                  "value": 18.75,
-                  "unit": "SEC"
-                },
-                "radiation": []
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
               },
-              "free_text": [
-                " 100% Isomer Transition. (ENSDF)"
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
               "free_text": [
                 ""
               ]
@@ -3717,13 +3557,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 40 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-40%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP; SF4:-G deleted.",
+                " RAD-DET deleted."
               ]
             }
           ],
@@ -3993,66 +3840,36 @@
         {
           "SUBENT": {
             "N1": "B0009009",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(A,3N+2A)21-SC-44-M,,SIG,,,EXP",
+                "code": "23-V-51(A,X)21-SC-44-M,,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(A,3N+2A)21-SC-44-M,,SIG,,,EXP",
+                    "unit": "23-V-51(A,X)21-SC-44-M,,SIG",
                     "field": {
-                      "reaction": "23-V-51(A,3N+2A)21-SC-44-M",
+                      "reaction": "23-V-51(A,X)21-SC-44-M",
                       "target": "23-V-51",
                       "projectile": "A",
-                      "process": "3N+2A",
+                      "process": "X",
                       "product": "21-SC-44-M",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                "",
-                "Main Reaction is (A,3N+A), But (A,5N+2P) Is Possible",
-                "Too."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of Natural Vanadium, Thickness Approximately",
-                "12.5 Micrometer, Purity 99.9 %, Each Followed by One",
-                "Aluminium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "21-SC-44-M",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -4086,13 +3903,14 @@
               ]
             }
           ],
-          "ADD-RES": [
+          "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
+              "coded_information": {
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.9976
+              },
               "free_text": [
                 ""
               ]
@@ -4108,13 +3926,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current, Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 30 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-30%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF3: 3N+2A->X replaced.",
+                " SF9: EXP deleted, RAD-DET deleted"
               ]
             }
           ],
@@ -4404,22 +4229,22 @@
         {
           "SUBENT": {
             "N1": "B0009010",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(A,X)11-NA-22,CUM,SIG,,,EXP",
+                "code": "13-AL-27(A,X)11-NA-22,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(A,X)11-NA-22,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(A,X)11-NA-22,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(A,X)11-NA-22",
                       "target": "13-AL-27",
@@ -4427,41 +4252,13 @@
                       "process": "X",
                       "product": "11-NA-22",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Aluminium Foils, Thickness Approximately 12.5",
-                "Micrometer, Purity 99.9%, Each Followed by One",
-                "Vanadium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-22",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -4495,18 +4292,6 @@
               ]
             }
           ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
@@ -4517,13 +4302,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 30 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-30%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted"
               ]
             }
           ],
@@ -4753,22 +4545,22 @@
         {
           "SUBENT": {
             "N1": "B0009011",
-            "N2": 20011220,
+            "N2": 20260714,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 4,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(A,X)11-NA-24,CUM,SIG,,,EXP",
+                "code": "13-AL-27(A,X)11-NA-24,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(A,X)11-NA-24,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(A,X)11-NA-24,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(A,X)11-NA-24",
                       "target": "13-AL-27",
@@ -4776,7 +4568,7 @@
                       "process": "X",
                       "product": "11-NA-24",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
@@ -4789,40 +4581,12 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Aluminium Foils, Thickness Approximately 12.5",
-                "Micrometer, Purity 99.9%, Each Followed by One",
-                "Vanadium Catcher Foil of the Same Thickness and",
-                "Additional Aluminium Beam-Energy Degrader Foils Placed",
-                "Between these Units For the Higher-Energy Bombardments."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 14.96,
                   "unit": "HR"
@@ -4842,34 +4606,6 @@
               "free_text": [
                 ""
               ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.02,
-                  "unit": "SEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                " ~100% Isomeric Transition",
-                " (COMMENT BY THE COMPILER)."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "RANGE",
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
             }
           ],
           "ERR-ANALYS": [
@@ -4882,13 +4618,20 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given Include Uncertainties in",
-                "Target Thickness, Counting Statistics, Detector",
-                "Efficiencies, Beam Current,Decay Scheme Data and",
-                "Photopeak Integration.",
-                "The Estimated Ranges of Error are 20 to 40 %. Some",
-                "Characteristic Values are Given in the Figures, See",
-                "Data Section."
+                " Total uncertainty range from 20-40%"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260714,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF9: EXP deleted, RAD-DET",
+                " deleted. DECAY-DATA: -G deleted."
               ]
             }
           ],

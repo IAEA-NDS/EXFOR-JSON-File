@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:07+0000",
+  "time_stamp": "2026-12-22T12:04:47+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0043",
-        "N2": 20011220,
+        "N2": 20260721,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0043001",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 8,
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Excitation Functions For (P,N) Reactions with Titanium,",
-                "Vanadium, Chromium, Iron and Nickel Up to 14 MeV"
+                "Excitation functions for (p,n) reactions with titanium,",
+                " vanadium, chromium, iron and nickel up to 14 MeV"
               ]
             }
           ],
@@ -35,8 +35,8 @@
             {
               "pointer": "",
               "coded_information": [
-                "S.TANAKA",
-                "M.FURUKAWA"
+                "S.Tanaka",
+                "M.Furukawa"
               ],
               "free_text": [
                 ""
@@ -50,7 +50,7 @@
                 "2JPNTOK"
               ],
               "free_text": [
-                ".Institute For Nuclear Study"
+                ""
               ]
             }
           ],
@@ -98,42 +98,30 @@
               ]
             }
           ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "ACTIV",
+                "STTA",
+                "EXTB"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
           "ERR-ANALYS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "+DATA-ERR",
+                "heading": "DATA-ERR",
                 "minimum_value": null,
                 "maximum_value": null,
                 "correlation_property": null
               },
               "free_text": [
-                " The Errors Given are the Estimated Standard",
-                "Errors not Including the Uncertainty in the Nuclear",
-                "Data.  No Details are Given."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "-DATA-ERR",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                ". See Above."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "COMP"
-              ],
-              "free_text": [
-                ""
+                " No information about source of uncertainties"
               ]
             }
           ],
@@ -145,7 +133,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Pfla"
+                " Pfla"
               ]
             },
             {
@@ -155,7 +143,7 @@
                 "history": "A"
               },
               "free_text": [
-                " Some Corrections have Been Included by",
+                " Some corrections have been included by",
                 " CAJAD"
               ]
             },
@@ -166,7 +154,7 @@
                 "history": "A"
               },
               "free_text": [
-                " Reaction Lines are Corrected. Lower Case."
+                " Reaction lines are corrected. Lower case."
               ]
             },
             {
@@ -176,17 +164,17 @@
                 "history": "A"
               },
               "free_text": [
-                " Correction According to O.Schwerer Remarks."
+                " Correction according to O.Schwerer remarks."
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011010,
-                "history": "U"
+                "date": 20260721,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised, METHOD: ACTIV added"
               ]
             }
           ],
@@ -206,9 +194,9 @@
         {
           "SUBENT": {
             "N1": "B0043002",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 7,
@@ -218,10 +206,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "22-TI-48(P,N)23-V-48,,SIG,,,EXP",
+                "code": "22-TI-48(P,N)23-V-48,,SIG",
                 "code_unit": [
                   {
-                    "unit": "22-TI-48(P,N)23-V-48,,SIG,,,EXP",
+                    "unit": "22-TI-48(P,N)23-V-48,,SIG",
                     "field": {
                       "reaction": "22-TI-48(P,N)23-V-48",
                       "target": "22-TI-48",
@@ -229,29 +217,13 @@
                       "process": "N",
                       "product": "23-V-48",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "23-V-48",
-                "radiation_type": [
-                  "AR",
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -293,10 +265,14 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "22-TI-48",
+                "field_identifier": "NAT",
+                "value": 0.739
+              },
               "free_text": [
-                "Metallic Foils of Natural Titanium Containing 73.9%",
-                "Ti-48, Thickness 2 to 5 Mg/Cm**2."
+                " Natural titanium 48Ti foil of",
+                " thickness 2-5 mg/cm2."
               ]
             }
           ],
@@ -310,12 +286,8 @@
               ],
               "free_text": [
                 "",
-                "From the Given Decay Probability of B+ Emission It is",
-                "Assumed That the Coincidence of the Annihilation",
-                "Radiation was Measured - Comment by the Compiler of",
-                "Kachapag.",
-                "Used For the Determination of the Disintegration Rate",
-                "After Decay of the Short-Lived Interferences."
+                "Used for the determination of the disintegration rate",
+                " after decay of the short-lived interferences."
               ]
             },
             {
@@ -324,27 +296,18 @@
                 "NAICR"
               ],
               "free_text": [
-                "",
-                "Used For Relative Measurements"
+                " For relative measurements"
               ]
             }
           ],
-          "METHOD": [
+          "COMMENT": [
             {
               "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT"
-              ],
+              "coded_information": null,
               "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                "By compiler of KaChaPaG: From the given decay",
+                " probability of B+ emission it is assumed that the",
+                " coincidence of annihilation radiation was measured."
               ]
             }
           ],
@@ -356,11 +319,38 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
               },
               "free_text": [
-                " By Kachapag."
+                " Fig. 1"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -498,22 +488,22 @@
         {
           "SUBENT": {
             "N1": "B0043003",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "22-TI-47(P,N)23-V-47,,SIG,,,EXP",
+                "code": "22-TI-47(P,N)23-V-47,,SIG",
                 "code_unit": [
                   {
-                    "unit": "22-TI-47(P,N)23-V-47,,SIG,,,EXP",
+                    "unit": "22-TI-47(P,N)23-V-47,,SIG",
                     "field": {
                       "reaction": "22-TI-47(P,N)23-V-47",
                       "target": "22-TI-47",
@@ -521,28 +511,13 @@
                       "process": "N",
                       "product": "23-V-47",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "23-V-47",
-                "radiation_type": [
-                  "AR"
-                ]
               },
               "free_text": [
                 ""
@@ -577,10 +552,14 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "22-TI-47",
+                "field_identifier": "NAT",
+                "value": 0.0728
+              },
               "free_text": [
-                "Metallic Foils of Natural Titanium Containing 7.28%",
-                "Ti-47, Thickness 2 to 5 Mg/Cm**2."
+                " Natural titanium metal foils,",
+                " 2-5 mg/cm2 thick."
               ]
             }
           ],
@@ -591,29 +570,10 @@
                 "NAICR"
               ],
               "free_text": [
-                ".For Measurement of the Ratios V-47/V-48 from",
-                "Annihilation Radiation. V-47 Cross Sections were",
-                "Given by Applying these Ratios to the Absolute Cross",
-                "Sections of V-48."
-              ]
-            }
-          ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT"
-              ],
-              "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                " For measurement of the ratios V-47/V-48 from",
+                " annihilation radiation. V-47 cross sections were",
+                " given by applying these ratios to the absolute cross",
+                " sections of V-48."
               ]
             }
           ],
@@ -625,11 +585,38 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
               },
               "free_text": [
-                " By Kachapag."
+                " Fig. 1"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -779,22 +766,22 @@
         {
           "SUBENT": {
             "N1": "B0043004",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "23-V-51(P,N)24-CR-51,,SIG,,,EXP",
+                "code": "23-V-51(P,N)24-CR-51,,SIG",
                 "code_unit": [
                   {
-                    "unit": "23-V-51(P,N)24-CR-51,,SIG,,,EXP",
+                    "unit": "23-V-51(P,N)24-CR-51,,SIG",
                     "field": {
                       "reaction": "23-V-51(P,N)24-CR-51",
                       "target": "23-V-51",
@@ -802,28 +789,13 @@
                       "process": "N",
                       "product": "24-CR-51",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "24-CR-51",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -860,11 +832,15 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "23-V-51",
+                "field_identifier": "NAT",
+                "value": 0.998
+              },
               "free_text": [
-                "Slurries of Vanadium Pentoxide in Clear Lacquer",
-                "Were Spattered onto Thin Al-Foils of Known Thickness.",
-                "Isotopic Abundance 99.8% V-51."
+                " Slurries of vanadium pentoxide",
+                " in clear lacquer were spattered onto thin Al-foils",
+                " of known thickness."
               ]
             }
           ],
@@ -879,25 +855,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT"
-              ],
-              "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
-              ]
-            }
-          ],
           "STATUS": [
             {
               "pointer": "",
@@ -906,11 +863,38 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
               },
               "free_text": [
-                " By Kachapag"
+                " Fig. 2"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -1006,9 +990,9 @@
         {
           "SUBENT": {
             "N1": "B0043005",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 7,
@@ -1018,10 +1002,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "24-CR-52(P,N)25-MN-52,,SIG,,,EXP",
+                "code": "24-CR-52(P,N)25-MN-52,,SIG",
                 "code_unit": [
                   {
-                    "unit": "24-CR-52(P,N)25-MN-52,,SIG,,,EXP",
+                    "unit": "24-CR-52(P,N)25-MN-52,,SIG",
                     "field": {
                       "reaction": "24-CR-52(P,N)25-MN-52",
                       "target": "24-CR-52",
@@ -1029,45 +1013,13 @@
                       "process": "N",
                       "product": "25-MN-52",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                "",
-                "Sum Cross Sections For Isomer and Ground State",
-                "Production."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-52-M",
-                "radiation_type": [
-                  "AR",
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "25-MN-52-G",
-                "radiation_type": [
-                  "AR",
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1143,10 +1095,14 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "24-CR-52",
+                "field_identifier": "NAT",
+                "value": 0.838
+              },
               "free_text": [
-                "Metallic Foils of Natural Chromium Containing 83.8%",
-                "Cr-52, Prepared by Electrodeposition."
+                " Metallic foils of 52Cr prepared by",
+                " electrodeposition."
               ]
             }
           ],
@@ -1160,12 +1116,8 @@
               ],
               "free_text": [
                 "",
-                "From the Given Decay Probability of B+ Emission It is",
-                "Assumed That the Coincidence of the Annihilation",
-                "Radiation was Measured - Comment by the Compiler of",
-                "Kachapag.",
-                "Used For the Determination of the Disintegration Rate",
-                "After Decay of the Short-Lived Interferences."
+                "Used for the determination of the disintegration rate",
+                " after decay of the short-lived interferences."
               ]
             },
             {
@@ -1174,27 +1126,18 @@
                 "NAICR"
               ],
               "free_text": [
-                "",
-                "Used For Relative Measurements"
+                " For relative measurements"
               ]
             }
           ],
-          "METHOD": [
+          "COMMENT": [
             {
               "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT"
-              ],
+              "coded_information": null,
               "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                "By compiler of KaChaPaG: From the given decay",
+                " probability of B+ emission it is assumed that the",
+                " coincidence of the annihilation radiation was measured"
               ]
             }
           ],
@@ -1206,11 +1149,38 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
               },
               "free_text": [
-                " By Kachapag."
+                " Fig. 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -1324,22 +1294,22 @@
         {
           "SUBENT": {
             "N1": "B0043006",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "26-FE-56(P,N)27-CO-56,,SIG,,,EXP",
+                "code": "26-FE-56(P,N)27-CO-56,,SIG",
                 "code_unit": [
                   {
-                    "unit": "26-FE-56(P,N)27-CO-56,,SIG,,,EXP",
+                    "unit": "26-FE-56(P,N)27-CO-56,,SIG",
                     "field": {
                       "reaction": "26-FE-56(P,N)27-CO-56",
                       "target": "26-FE-56",
@@ -1347,29 +1317,13 @@
                       "process": "N",
                       "product": "27-CO-56",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-56",
-                "radiation_type": [
-                  "B+",
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1411,10 +1365,14 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "26-FE-56",
+                "field_identifier": "NAT",
+                "value": 0.917
+              },
               "free_text": [
-                "Metallic Foils of Natural Iron Containing 91.7% Fe-56,",
-                "Thickness 2 to 5 Mg/Cm**2."
+                " Metallic foils of 56Fe of",
+                " thickness 2 to 5 mg/cm2"
               ]
             }
           ],
@@ -1426,11 +1384,10 @@
                 "NAICR"
               ],
               "free_text": [
-                "",
-                "A 4 Pi Methane Proportional Counter was Used For the",
-                "Determination of the Disintegration Rate, While",
-                "Relative Measurements were Obtained with a Na-I",
-                "Scintillation Counter."
+                " A 4 pi methane proportional counter was",
+                " used for the determination of the disintegration rate,",
+                " while relative measurements were obtained with a Na-I",
+                " scintillation counter."
               ]
             }
           ],
@@ -1438,23 +1395,42 @@
             {
               "pointer": "",
               "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT",
                 "CHSEP"
               ],
               "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                ""
               ]
             }
           ],
           "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
+              },
+              "free_text": [
+                " Fig. 4"
+              ]
+            },
             {
               "pointer": "",
               "coded_information": {
@@ -1466,10 +1442,31 @@
                 "reference": null
               },
               "free_text": [
-                "",
-                "The Symmetric Error Given in Ornl-Cpx-1 was Changed",
-                "Into the Unsymmetric Error According to the Publication",
-                "By the Compiler of Kachapag."
+                " Data from CPX file"
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler of KaChaPaG: The symmetric error given in",
+                " ORNL-CPX-1 was changed into the unsymmetric error",
+                " according to the publication."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -1619,22 +1616,22 @@
         {
           "SUBENT": {
             "N1": "B0043007",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "26-FE-57(P,N)27-CO-57,,SIG,,,EXP",
+                "code": "26-FE-57(P,N)27-CO-57,,SIG",
                 "code_unit": [
                   {
-                    "unit": "26-FE-57(P,N)27-CO-57,,SIG,,,EXP",
+                    "unit": "26-FE-57(P,N)27-CO-57,,SIG",
                     "field": {
                       "reaction": "26-FE-57(P,N)27-CO-57",
                       "target": "26-FE-57",
@@ -1642,28 +1639,13 @@
                       "process": "N",
                       "product": "27-CO-57",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "27-CO-57",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1694,18 +1676,22 @@
               },
               "free_text": [
                 "",
-                "The 130 KeV Gamma Ray Gives the Sum of the Unresolved",
-                "Rays of 122 and 136 KeV."
+                " The 130 keV gamma ray gives the sum of the unresolved",
+                " rays of 122 and 136 keV."
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "26-FE-57",
+                "field_identifier": "NAT",
+                "value": 0.0219
+              },
               "free_text": [
-                "Metallic Foils of Natural Iron Containing 2.19% Fe-57,",
-                "Thickness 2 to 5 Mg/Cm**2."
+                " Metallic foils 57Fe of thickness",
+                " 2 to 5 mg/cm2"
               ]
             }
           ],
@@ -1716,7 +1702,7 @@
                 "NAICR"
               ],
               "free_text": [
-                ".Well Crystal"
+                " Well crystal"
               ]
             }
           ],
@@ -1724,23 +1710,42 @@
             {
               "pointer": "",
               "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT",
                 "CHSEP"
               ],
               "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                ""
               ]
             }
           ],
           "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
+              },
+              "free_text": [
+                " Fig. 4"
+              ]
+            },
             {
               "pointer": "",
               "coded_information": {
@@ -1752,10 +1757,31 @@
                 "reference": null
               },
               "free_text": [
-                "",
-                "The Symmetric Error Given in Ornl-Cpx-1 was Changed",
-                "Into the Unsymmetric Error According to the Publication",
-                "By the Compiler."
+                ""
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By compiler of KaChaPaG: The symmetric error given in",
+                " ORNL-CPX-1 was changed into the unsymmetric error",
+                " according to the publication."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -1881,9 +1907,9 @@
         {
           "SUBENT": {
             "N1": "B0043008",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 8,
@@ -1893,10 +1919,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "28-NI-61(P,N)29-CU-61,,SIG,,,EXP",
+                "code": "28-NI-61(P,N)29-CU-61,,SIG",
                 "code_unit": [
                   {
-                    "unit": "28-NI-61(P,N)29-CU-61,,SIG,,,EXP",
+                    "unit": "28-NI-61(P,N)29-CU-61,,SIG",
                     "field": {
                       "reaction": "28-NI-61(P,N)29-CU-61",
                       "target": "28-NI-61",
@@ -1904,28 +1930,13 @@
                       "process": "N",
                       "product": "29-CU-61",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "29-CU-61",
-                "radiation_type": [
-                  "B+"
-                ]
               },
               "free_text": [
                 ""
@@ -1960,10 +1971,14 @@
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "28-NI-61",
+                "field_identifier": "NAT",
+                "value": 0.0119
+              },
               "free_text": [
-                "Metallic Foils of Natural Nickel Containing 1.19%",
-                "Ni-61, Thickness 2 to 5 Mg/Cm**2."
+                " Metallic foils of 61Ni of",
+                " thickness 2 to 5 mg/cm2."
               ]
             }
           ],
@@ -1983,9 +1998,9 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "By the Gm-Counter the Cu-61/Cu-64 Ratios were Measured.",
-                "The Cu-61 Cross Sections were Obtained from these",
-                "Ratios and the Disintegration Rate of Cu-64."
+                "By the GM-counter the Cu-61/Cu-64 ratios were measured.",
+                " The Cu-61 cross sections were obtained from these",
+                " ratios and the disintegration rate of Cu-64."
               ]
             }
           ],
@@ -1993,19 +2008,10 @@
             {
               "pointer": "",
               "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT",
                 "CHSEP"
               ],
               "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                ""
               ]
             }
           ],
@@ -2017,11 +2023,38 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
               },
               "free_text": [
-                "  By Kachapag."
+                " Fig. 5"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],
@@ -2153,9 +2186,9 @@
         {
           "SUBENT": {
             "N1": "B0043009",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 7,
@@ -2165,10 +2198,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "28-NI-64(P,N)29-CU-64,,SIG,,,EXP",
+                "code": "28-NI-64(P,N)29-CU-64,,SIG",
                 "code_unit": [
                   {
-                    "unit": "28-NI-64(P,N)29-CU-64,,SIG,,,EXP",
+                    "unit": "28-NI-64(P,N)29-CU-64,,SIG",
                     "field": {
                       "reaction": "28-NI-64(P,N)29-CU-64",
                       "target": "28-NI-64",
@@ -2176,29 +2209,13 @@
                       "process": "N",
                       "product": "29-CU-64",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                "  Shielded."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "29-CU-64",
-                "radiation_type": [
-                  "B+",
-                  "B-"
-                ]
               },
               "free_text": [
                 ""
@@ -2227,18 +2244,22 @@
               },
               "free_text": [
                 "",
-                "The Abundance of 0.57 Gives the Probability of B+ and",
-                "B- Emission."
+                " The abundance of 0.57 gives the probability of B+ and",
+                " B- emission."
               ]
             }
           ],
           "SAMPLE": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "nuclide": "28-NI-64",
+                "field_identifier": "NAT",
+                "value": 0.0108
+              },
               "free_text": [
-                "Metallic Foils of Natural Nickel Containing 1.08%",
-                "Ni-64, Thickness 2 to 5 Mg/Cm**2."
+                " Metallic foils of 64Ni of",
+                " thickness 2 to 5 mg/cm2."
               ]
             }
           ],
@@ -2257,19 +2278,10 @@
             {
               "pointer": "",
               "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "BCINT",
                 "CHSEP"
               ],
               "free_text": [
-                "",
-                "The Energy Loss in Aluminium was Calculated from the",
-                "Range-Energy Curve of W.A.Aron Et Al., Aecu-663(1949).",
-                "The Energy Loss in Other Foils was Calculated from",
-                "The Stopping Power Formula of H.A.Bethe, Rev.Mod.Phys.",
-                "9,245(1937)."
+                ""
               ]
             }
           ],
@@ -2281,11 +2293,38 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "S.Tanaka+",
+                "reference": {
+                  "code": "J,JPJ,14,1269,1959",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "JPJ",
+                      "number": null,
+                      "volume": "14",
+                      "part": null,
+                      "issue": null,
+                      "page": "1269"
+                    },
+                    "date": 1959
+                  }
+                }
               },
               "free_text": [
-                " By Kachapag."
+                " Fig. 5"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted. STATUS and",
+                " SAMPLE updated."
               ]
             }
           ],

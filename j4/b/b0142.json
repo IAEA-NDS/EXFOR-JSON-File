@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:17:20+0000",
+  "time_stamp": "2026-12-22T12:04:58+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0142",
-        "N2": 20011220,
+        "N2": 20260720,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0142001",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 9,
+            "N1": 12,
             "N2": 0
           },
           "TITLE": [
@@ -26,9 +26,9 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Production of be-7, Na-22, Na-24 and Mg-28 by",
-                "Irradiation of Al-27 with 52 MeV Deuterons and 104 MeV",
-                "Alpha Particles"
+                "Production of Be-7, Na-22, Na-24 and Mg-28 by",
+                " irradiation of Al-27 with 52 MeV deuterons and 104 MeV",
+                " alpha particles"
               ]
             }
           ],
@@ -36,8 +36,8 @@
             {
               "pointer": "",
               "coded_information": [
-                "U.MARTENS",
-                "G.W.SCHWEIMER"
+                "U.Martens",
+                "G.W.Schweimer"
               ],
               "free_text": [
                 ""
@@ -51,7 +51,7 @@
                 "2GERKFK"
               ],
               "free_text": [
-                ". Zyklotron Laboratorium"
+                ""
               ]
             }
           ],
@@ -109,7 +109,36 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Numerical Data."
+                " Numerical data."
+              ]
+            }
+          ],
+          "REL-REF": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "code": "M",
+                "subentry_number": null,
+                "author": "C.F.Williamson+",
+                "reference": {
+                  "code": "R,CEA-R-3042,1966",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "CEA-R-",
+                      "number": "3042",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1966
+                  }
+                }
+              },
+              "free_text": [
+                "",
+                " Method information"
               ]
             }
           ],
@@ -123,9 +152,28 @@
                 "institute": "2GERKFK"
               },
               "free_text": [
-                "",
-                "Primary Beam-Energy is 52 MeV For Deuterons and 104 MeV",
-                "For Alpha-Particles, Current was About 1 Microamp."
+                ""
+              ]
+            }
+          ],
+          "INC-SOURCE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Primary beam-energy is 52 MeV for deuterons and 104 MeV",
+                " for alpha-particles, current was about 1 uA."
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Aluminium foil (99.99% purity). Foil thickness were",
+                " 100 and 200 um for deuteron irradiation and 50 and",
+                " 100 um for alpha particle irradiation."
               ]
             }
           ],
@@ -140,10 +188,8 @@
               ],
               "free_text": [
                 "",
-                "Energy Degradation in the Stack was Calculated",
-                "According to C.F.Williamson Et Al., Cea-R3042(1966).",
-                "Shorter-Lived Activities were Counted a Few Days,",
-                "Longer-Lived a Few Weeks After Irradiation."
+                "Shorter-lived activities were counted a few days,",
+                " longer-lived a few weeks after irradiation."
               ]
             }
           ],
@@ -152,30 +198,73 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The Charge Collected by the Faraday Cup was Corrected",
-                "For the Dark Current Due to the Water Cooling of the",
-                "Target and the Radio Frequency Pick Up. Corrections",
-                "For the Energy Spread in the Target Foils Which were",
-                "Small in Comparison to the Energy Uncertainty were not",
-                "Applied. No Corrections For Beam Particle Losses",
-                "Were Applied."
+                "The Faraday cup charge was corrected for dark current",
+                " and radio-frequency pickup. Corrections for target",
+                " foil energy spread and beam particle losses were not",
+                " applied."
               ]
             }
           ],
           "ERR-ANALYS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "heading": "ERR-S",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
               "free_text": [
-                "1. The Overall Systematic Error in the Cross Section",
-                "Scale was 2.5% Containing Uncertainties in Target",
-                "Thickness (0.6%), Current Integration (1%), Detector",
-                "Efficiency (1 TO 2%).",
-                "2.   The  (NOT  LINEAR)  Error  in  the Energy Scale is",
-                "Delta-E(E)=12.5 MeV**2/E and 50 MeV**2/E For  Deuterons",
-                "And Alphas, Respectively.  The Losses of Beam Particles",
-                "Due to Reactions in the Target Amount Up to 5%, But",
-                "Were not Corrected."
+                " Statistical uncertainty",
+                "The systematic uncertainty 2.5% are propagated due to:"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-1",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Target thickness 0.6%"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-2",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Current integration 1%"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-3",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Gamma-ray detection efficiency 2%"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": "ERR-4",
+                "minimum_value": null,
+                "maximum_value": null,
+                "correlation_property": null
+              },
+              "free_text": [
+                " Change of counting distance 2%"
               ]
             }
           ],
@@ -197,7 +286,7 @@
                 "history": "A"
               },
               "free_text": [
-                " Some Corrections have Been Included by",
+                " Some corrections have been included by",
                 " CAJAD"
               ]
             },
@@ -208,18 +297,18 @@
                 "history": "A"
               },
               "free_text": [
-                " Reaction Lines are Corrected. Data Headings",
-                "Are Changed.  Converted to Lower Case."
+                " Reaction lines are corrected. Data headings",
+                "are changed.  Converted to lower case."
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011108,
-                "history": "U"
+                "date": 20260720,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised"
               ]
             }
           ],
@@ -227,7 +316,35 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 4,
+            "N2": 0,
+            "pointer": [
+              "",
+              "",
+              "",
+              ""
+            ],
+            "heading": [
+              "ERR-1",
+              "ERR-2",
+              "ERR-3",
+              "ERR-4"
+            ],
+            "unit": [
+              "PER-CENT",
+              "PER-CENT",
+              "PER-CENT",
+              "PER-CENT"
+            ],
+            "value": [
+              0.6,
+              1.0,
+              2.0,
+              2.0
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -239,22 +356,22 @@
         {
           "SUBENT": {
             "N1": "B0142002",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(D,X)4-BE-7,,SIG,,,EXP",
+                "code": "13-AL-27(D,X)4-BE-7,,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(D,X)4-BE-7,,SIG,,,EXP",
+                    "unit": "13-AL-27(D,X)4-BE-7,,SIG",
                     "field": {
                       "reaction": "13-AL-27(D,X)4-BE-7",
                       "target": "13-AL-27",
@@ -262,28 +379,13 @@
                       "process": "X",
                       "product": "4-BE-7",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Shielded"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "4-BE-7",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -317,18 +419,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 100 and 200",
-                "Micrometer, Purity 99.999%.  The Individual Thickness",
-                "Of Each Foil was Measured After Irradiation by Weighing",
-                "And Area Determination."
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -340,17 +430,45 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Statistical Error."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated. RAD-DET deleted."
               ]
             }
           ],
@@ -358,7 +476,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "MEV"
+            ],
+            "value": [
+              0.25
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -565,22 +699,22 @@
         {
           "SUBENT": {
             "N1": "B0142003",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(D,X)11-NA-22,CUM,SIG,,,EXP",
+                "code": "13-AL-27(D,X)11-NA-22,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(D,X)11-NA-22,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(D,X)11-NA-22,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(D,X)11-NA-22",
                       "target": "13-AL-27",
@@ -588,28 +722,13 @@
                       "process": "X",
                       "product": "11-NA-22",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-22",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -643,18 +762,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 100 and 200",
-                "Micrometer, Purity 99.999%.  The Individual Thickness",
-                "Of Each Foil was Measured After Irradiation by Weighing",
-                "And Area Determination."
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -675,18 +782,45 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Standard Deviation",
-                "Between Different Measurements of the Cross Sections."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated. RAD-DET deleted."
               ]
             }
           ],
@@ -694,7 +828,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "MEV"
+            ],
+            "value": [
+              0.25
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -911,22 +1061,22 @@
         {
           "SUBENT": {
             "N1": "B0142004",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(D,X)11-NA-24,CUM,SIG,,,EXP",
+                "code": "13-AL-27(D,X)11-NA-24,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(D,X)11-NA-24,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(D,X)11-NA-24,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(D,X)11-NA-24",
                       "target": "13-AL-27",
@@ -934,7 +1084,7 @@
                       "process": "X",
                       "product": "11-NA-24",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
@@ -947,27 +1097,12 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.05,
                   "unit": "HR"
@@ -996,22 +1131,6 @@
               "free_text": [
                 ""
               ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.02,
-                  "unit": "SEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                " ~100% Isomeric Transition;",
-                "Comment by the Compiler by Kachapag."
-              ]
             }
           ],
           "CORRECTION": [
@@ -1019,20 +1138,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Corrections were Applied For Na-24 Produced by the",
-                " (N,ALPHA)-Reaction."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 100 and 200",
-                "Micrometer, Purity 99.999%.  The Individual Thickness",
-                "Of Each Foil was Measured After Irradiation by Weighing",
-                "And Area Determination."
+                "Corrections were applied for Na-24 produced by the",
+                " (N,alpha)-reaction."
               ]
             }
           ],
@@ -1056,18 +1163,46 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Standard Deviation",
-                "Between Results from the Two Gamma-Rays of the Nuclide."
+                " Table 3"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: NA-24-G->NA-24 replaced.",
+                "  RAD-DET deletted. STATUS updated"
               ]
             }
           ],
@@ -1075,7 +1210,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "MEV"
+            ],
+            "value": [
+              0.25
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -1297,22 +1448,22 @@
         {
           "SUBENT": {
             "N1": "B0142005",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(A,X)4-BE-7,,SIG,,,EXP",
+                "code": "13-AL-27(A,X)4-BE-7,,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(A,X)4-BE-7,,SIG,,,EXP",
+                    "unit": "13-AL-27(A,X)4-BE-7,,SIG",
                     "field": {
                       "reaction": "13-AL-27(A,X)4-BE-7",
                       "target": "13-AL-27",
@@ -1320,28 +1471,13 @@
                       "process": "X",
                       "product": "4-BE-7",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Shielded"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "4-BE-7",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1375,18 +1511,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 50 and 100",
-                "Micrometer, Purity 99.999%.  The Individual Thickness",
-                "Of Each Foil was Measured After Irradiation by Weighing",
-                "And Area Determination."
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -1398,17 +1522,45 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Statistical Error."
+                " Table 4"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated. RAD-DET deleted."
               ]
             }
           ],
@@ -1416,7 +1568,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "PER-CENT"
+            ],
+            "value": [
+              0.5
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -1813,22 +1981,22 @@
         {
           "SUBENT": {
             "N1": "B0142006",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(A,X)11-NA-22,CUM,SIG,,,EXP",
+                "code": "13-AL-27(A,X)11-NA-22,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(A,X)11-NA-22,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(A,X)11-NA-22,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(A,X)11-NA-22",
                       "target": "13-AL-27",
@@ -1836,28 +2004,13 @@
                       "process": "X",
                       "product": "11-NA-22",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-22",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1891,18 +2044,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 50 and 100",
-                "Micrometer, Purity 99.999%.  The Individual Thickness",
-                "Of Each Foil was Measured After Irradiation by Weighing",
-                "And Area Determination."
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -1923,17 +2064,45 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Statistical Error."
+                " Table 4"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. STATUS updated. RAD-DET deleted."
               ]
             }
           ],
@@ -1941,7 +2110,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "MEV"
+            ],
+            "value": [
+              0.5
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -2353,22 +2538,22 @@
         {
           "SUBENT": {
             "N1": "B0142007",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(A,X)11-NA-24,CUM,SIG,,,EXP",
+                "code": "13-AL-27(A,X)11-NA-24,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(A,X)11-NA-24,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(A,X)11-NA-24,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(A,X)11-NA-24",
                       "target": "13-AL-27",
@@ -2376,7 +2561,7 @@
                       "process": "X",
                       "product": "11-NA-24",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
@@ -2389,27 +2574,12 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.05,
                   "unit": "HR"
@@ -2438,34 +2608,6 @@
               "free_text": [
                 ""
               ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.02,
-                  "unit": "SEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                " ~100% Isomeric Transition;",
-                "Comment by the Compiler by Kachapag."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 50 and 100",
-                "Micrometer, Purity 99.999 Per Cent. The Individual",
-                "Thickness of Each Foil was Measured After Irradiation",
-                "By Weighing and Area Determination."
-              ]
             }
           ],
           "CORRECTION": [
@@ -2473,8 +2615,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Corrections were Applied For Na-24 Produced by the",
-                " (N,ALPHA)-Reaction."
+                "Corrections were applied for Na-24 produced by the",
+                " (N,alpha)-reaction."
               ]
             }
           ],
@@ -2498,18 +2640,46 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Standard Deviation",
-                "Between Results from the Two Gamma-Rays of the Nuclide."
+                " Table 4"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. DECAY-DATA: SF4: -G deleted. STATUS",
+                " updated"
               ]
             }
           ],
@@ -2517,7 +2687,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "MEV"
+            ],
+            "value": [
+              0.5
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -2924,22 +3110,22 @@
         {
           "SUBENT": {
             "N1": "B0142008",
-            "N2": 20011220,
+            "N2": 20260720,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(A,3P)12-MG-28,,SIG,,,EXP",
+                "code": "13-AL-27(A,3P)12-MG-28,,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(A,3P)12-MG-28,,SIG,,,EXP",
+                    "unit": "13-AL-27(A,3P)12-MG-28,,SIG",
                     "field": {
                       "reaction": "13-AL-27(A,3P)12-MG-28",
                       "target": "13-AL-27",
@@ -2947,41 +3133,13 @@
                       "process": "3P",
                       "product": "12-MG-28",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "12-MG-28",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "13-AL-28",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -3033,19 +3191,7 @@
                 ]
               },
               "free_text": [
-                " In Equilibrium with Mg-28"
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Al-Foils, Thickness 50 and 100",
-                "Micrometer, Purity 99.999%.  The Individual Thickness",
-                "Of Each Foil was Measured After Irradiation by Weighing",
-                "And Area Determination."
+                " In equilibrium with Mg-28"
               ]
             }
           ],
@@ -3060,19 +3206,45 @@
               ]
             }
           ],
-          "ERR-ANALYS": [
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-S",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "U.Martens+",
+                "reference": {
+                  "code": "R,KFK-1083,1969",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "KFK-",
+                      "number": "1083",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1969
+                  }
+                }
               },
               "free_text": [
-                " The Error Listed is the Standard Deviation",
-                "Between Results from 400 and 1779 KeV Gamma-Rays of the",
-                "Nuclide."
+                " Table 4"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260925,
+                "history": "U"
+              },
+              "free_text": [
+                " STATUS updated."
               ]
             }
           ],
@@ -3080,7 +3252,23 @@
             "N1": 0,
             "N2": 0
           },
-          "NOCOMMON": {
+          "COMMON": {
+            "N1": 1,
+            "N2": 0,
+            "pointer": [
+              ""
+            ],
+            "heading": [
+              "EN-ERR"
+            ],
+            "unit": [
+              "MEV"
+            ],
+            "value": [
+              0.5
+            ]
+          },
+          "ENDCOMMON": {
             "N1": 0,
             "N2": 0
           },

@@ -1,21 +1,21 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:45+0000",
+  "time_stamp": "2026-12-22T12:04:53+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0094",
-        "N2": 20110607,
+        "N2": 20260717,
         "alteration_flag": " ",
-        "transmission_identification": "B023"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0094001",
-            "N2": 20110607,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "B023"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 8,
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The C-12(P,PN)C-11 and Al-27(P,3PN)Na-24 cross sections",
-                "at 591 MeV."
+                "The 12C(p,pn)11C and 27Al(p,3pn)24Na cross sections",
+                " at 591 MeV"
               ]
             }
           ],
@@ -35,11 +35,11 @@
             {
               "pointer": "",
               "coded_information": [
-                "K.GOEBEL",
-                "D.HARTING",
-                "J.C.KLUYVER",
-                "A.KUSUMEGI",
-                "H.SCHULTES"
+                "K.Goebel",
+                "D.Harting",
+                "J.C.Kluyver",
+                "A.Kusumegi",
+                "H.Schultes"
               ],
               "free_text": [
                 ""
@@ -111,7 +111,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Data  for Al-27(p,x)Na-24"
+                " Data for 27AL(p,x)24Na"
               ]
             },
             {
@@ -139,7 +139,7 @@
                 "unit_combination": "(%)"
               },
               "free_text": [
-                " Data for C-12(p,x)C-11"
+                " Data for 12C(p,x)11C"
               ]
             }
           ],
@@ -157,41 +157,30 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "SITA",
-                "BCINT"
-              ],
-              "free_text": [
-                "",
-                "The beam current was measured externally using a",
-                "secondary emission chamber (see G.W.TAUTFEST et al.,",
-                "Rev.Sci.Instr.26,229(1955)) through which the beam",
-                "traversed before hitting the target.",
-                "This chamber was calibrated before each irradiation by",
-                "comparison with an ionization chamber. The sensitivity",
-                "was found to be constant within 2%."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "ACTIV"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "INC-SOURCE": [
+          "SAMPLE": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                " The energy resolution was better than 1%."
+                "Polyethylene plates (0.3 mg/cm2 thickness, 18 x 12 cm2)",
+                " and aluminum foils (10 mg/cm2 thickness,",
+                " 15 cm diameter) were used as target."
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "ACTIV",
+                "SITA"
+              ],
+              "free_text": [
+                "",
+                "The beam current was measured using a secondary",
+                " emission chamber calibrated against an ionization",
+                " chamber before each irradiation, with a stability",
+                " within 2%"
               ]
             }
           ],
@@ -203,7 +192,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Lakw"
+                " Lakw"
               ]
             },
             {
@@ -225,6 +214,16 @@
               },
               "free_text": [
                 " New Reference has been added."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260717,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Entry revised."
               ]
             }
           ],
@@ -260,9 +259,9 @@
         {
           "SUBENT": {
             "N1": "B0094002",
-            "N2": 20011220,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 8,
@@ -272,10 +271,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(P,X)11-NA-24,CUM,SIG,,,EXP",
+                "code": "13-AL-27(P,X)11-NA-24,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(P,X)11-NA-24,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(P,X)11-NA-24,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(P,X)11-NA-24",
                       "target": "13-AL-27",
@@ -283,7 +282,7 @@
                       "process": "X",
                       "product": "11-NA-24",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
@@ -296,80 +295,20 @@
               ]
             }
           ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "B-",
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
               "coded_information": {
                 "flag": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.0,
                   "unit": "HR"
                 },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "B-"
-                    ],
-                    "energy": [
-                      1394.0
-                    ],
-                    "intensity": 1.0
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      2756.0
-                    ],
-                    "intensity": 1.0
-                  },
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      1368.0
-                    ],
-                    "intensity": 1.0
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.015,
-                  "unit": "SEC"
-                },
                 "radiation": []
               },
               "free_text": [
-                " About 100% Isomeric Transition",
-                " (COMMENT BY THE COMPILER OF KACHAPAG)"
+                ""
               ]
             }
           ],
@@ -381,8 +320,8 @@
               ],
               "free_text": [
                 "",
-                "The Counting Efficiency was Determined by Calibration",
-                "With Na-24 Standard Sources."
+                "The counting efficiency was determined by calibration",
+                " with 24Na standard sources."
               ]
             },
             {
@@ -394,22 +333,9 @@
               ],
               "free_text": [
                 "",
-                "A Plastic Scintillator was Used. In Addition to the",
-                "Beta-Counting the Most Active Foils were Measured by",
-                "Beta-Gamma-Coincidence Counting."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Mostly Two Al-Foils, Each 10 Mg/Cm**2 +-0.5%",
-                "Thick, Determined by Absorption Measurement and",
-                "Weighing, Purity 99.99%.  The Recoil Loss of About 1 to",
-                "3% in the Second Foil Used For Na-24 Determination was",
-                "Compensated by the Recoil from the Front Foil."
+                "A plastic scintillator was used. In addition to the",
+                " beta-counting the most active foils were measured by",
+                " beta-gamma-coincidence counting."
               ]
             }
           ],
@@ -418,8 +344,19 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The Cross Section Given is the Average of Seven",
-                "Independent Determinations."
+                "The cross section given is the average of seven",
+                " independent determinations."
+              ]
+            }
+          ],
+          "ADD-RES": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "From analyzing the decay of the activated Al-foils",
+                " an estimate of 1 mb for the 27Al(P,3N+3P)22Na",
+                " reaction was obtained."
               ]
             }
           ],
@@ -433,21 +370,58 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Error Given Depends Mainly on an",
-                "Uncertainty of 3% in the Absolute Beam Calibration and",
-                "Of 2.9% Mainly Resulting from the Calibration of the",
-                "Na-24 Standard. The Statistical Error was Less Than 1%."
+                " The reported uncertainty is 3% relative to",
+                " the 24Na cross section. The uncertainty includes",
+                " contributions from:",
+                ". beam flux,",
+                ". activity counting,",
+                ". irradiation time,",
+                ". target atom density,",
+                ". decay data"
               ]
             }
           ],
-          "ADD-RES": [
+          "STATUS": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "K.Goebel+",
+                "reference": {
+                  "code": "J,NP,24,28,1961",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP",
+                      "number": null,
+                      "volume": "24",
+                      "part": null,
+                      "issue": null,
+                      "page": "28"
+                    },
+                    "date": 1961
+                  }
+                }
+              },
               "free_text": [
-                "From Analyzing the Decay of the Activated Al-Foils",
-                "An Estimate of 1 Mb For the Al-27(P,3N+3P)Na-22",
-                "Reaction was Obtained."
+                " Text (abstract)"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260717,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9:EXP deleted.",
+                " DECAY-DATA: SF4: -G deleted. RAD-DET deleted. STATUS",
+                " added."
               ]
             }
           ],
@@ -493,9 +467,9 @@
         {
           "SUBENT": {
             "N1": "B0094003",
-            "N2": 20011220,
+            "N2": 20260717,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 7,
@@ -505,39 +479,24 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "6-C-12(P,X)6-C-11,IND,SIG,,,EXP",
+                "code": "6-C-12(P,X)6-C-11,,SIG",
                 "code_unit": [
                   {
-                    "unit": "6-C-12(P,X)6-C-11,IND,SIG,,,EXP",
+                    "unit": "6-C-12(P,X)6-C-11,,SIG",
                     "field": {
                       "reaction": "6-C-12(P,X)6-C-11",
                       "target": "6-C-12",
                       "projectile": "P",
                       "process": "X",
                       "product": "6-C-11",
-                      "quantity": "IND,SIG",
-                      "data_type": "EXP",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "6-C-11",
-                "radiation_type": [
-                  "AR"
-                ]
               },
               "free_text": [
                 ""
@@ -577,17 +536,8 @@
               ],
               "free_text": [
                 "",
-                "The Detector had Been Calibrated with a Na-22 Standard",
-                "Source of 2% Accuracy."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Polyethylene Plate of 0.3 G/Cm**2 Thickness"
+                "The detector had been calibrated with a 22Na standard",
+                " source of 2% accuracy."
               ]
             }
           ],
@@ -596,8 +546,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The Cross Section Given is the Average of Six",
-                "Independent Determinations."
+                "The cross section given is the average of six",
+                " independent determinations."
               ]
             }
           ],
@@ -611,10 +561,57 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Error Given Includes Uncertainties of",
-                "The Beam Flux, the Activity Counted, the Irradiation",
-                "Time, the Number of Target Atoms Irradiated and the",
-                "Decay Data."
+                " The reported uncertainty is 3% relative to",
+                " the 24Na cross section. The uncertainty includes",
+                " contributions from:",
+                ". beam flux,",
+                ". activity counting,",
+                ". irradiation time,",
+                ". target atom density,",
+                ". decay data"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "K.Goebel+",
+                "reference": {
+                  "code": "J,NP,24,28,1961",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP",
+                      "number": null,
+                      "volume": "24",
+                      "part": null,
+                      "issue": null,
+                      "page": "28"
+                    },
+                    "date": 1961
+                  }
+                }
+              },
+              "free_text": [
+                " Text (abstract)"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260717,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP deleted. RAD-DET",
+                " deleted. STATUS added."
               ]
             }
           ],
@@ -660,22 +657,22 @@
         {
           "SUBENT": {
             "N1": "B0094004",
-            "N2": 20011220,
+            "N2": 20260924,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 7,
+            "N1": 8,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(P,X)9-F-18,CUM,SIG,,,EXP",
+                "code": "13-AL-27(P,X)9-F-18,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(P,X)9-F-18,CUM,SIG,,,EXP",
+                    "unit": "13-AL-27(P,X)9-F-18,CUM,SIG",
                     "field": {
                       "reaction": "13-AL-27(P,X)9-F-18",
                       "target": "13-AL-27",
@@ -683,28 +680,13 @@
                       "process": "X",
                       "product": "9-F-18",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "9-F-18",
-                "radiation_type": [
-                  "B+"
-                ]
               },
               "free_text": [
                 ""
@@ -744,8 +726,8 @@
               ],
               "free_text": [
                 "",
-                "The Counting Efficiency was Determined by Calibration",
-                "With Na-24 Standard Sources"
+                "The counting efficiency was determined by calibration",
+                " with Na-24 standard sources"
               ]
             }
           ],
@@ -754,9 +736,9 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The F-18 Cross Section was a by-Product of the Accurate",
-                "Na-24 Cross Section Determination and was Obtained",
-                "From the Same Irradiations (SEE SUBENTRY B0094002)."
+                "The F-18 cross section was a by-product of the accurate",
+                " Na-24 cross section determination and was obtained",
+                "from the same irradiations (see B0094002)."
               ]
             }
           ],
@@ -765,8 +747,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Al-Foils, Thickness 10 Mg/Cm**2 +-0.5% Determined by",
-                "Absorption Measurement and Weighing, Purity 99.99%."
+                "Al-foils, thickness 10 Mg/Cm**2 +/-0.5% determined by",
+                " absorption measurement and weighing, purity 99.99%."
               ]
             }
           ],
@@ -775,9 +757,52 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "The Error is Only 3% Relative to That of the Na-24",
-                "Cross Section Which has an Accuracy of 5% or 0.5 Mb",
-                "-See B0094002."
+                "The error is only 3% relative to that of the Na-24",
+                " cross section which has an accuracy of 5% or 0.5 mb",
+                "-see B0094002."
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "K.Goebel+",
+                "reference": {
+                  "code": "R,CERN-60-3,1960",
+                  "field": {
+                    "reference_type": "R",
+                    "reference": {
+                      "code": "CERN-",
+                      "number": "60-3",
+                      "volume": null,
+                      "part": null,
+                      "issue": null,
+                      "page": null
+                    },
+                    "date": 1960
+                  }
+                }
+              },
+              "free_text": [
+                " Text(p.8)"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260924,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP deleted. RAD-DET",
+                " deleted. STATUS added"
               ]
             }
           ],

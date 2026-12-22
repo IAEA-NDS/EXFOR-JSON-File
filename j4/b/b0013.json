@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:15:48+0000",
+  "time_stamp": "2026-12-22T12:04:46+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0013",
-        "N2": 20011220,
+        "N2": 20260715,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0013001",
-            "N2": 20011220,
+            "N2": 20260715,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 9,
+            "N1": 10,
             "N2": 0
           },
           "TITLE": [
@@ -26,10 +26,10 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Determination De L'Intensite D'Un Faisceau De Deutons",
-                "Extrait D'Un Synchrotron Et Mesure Des Sections",
-                "Efficaces Des Reactions C-12(D,P2N)C-11 Et",
-                "Al-27(D,3P2N)Na-24 a 2.33 GeV"
+                "Determination of the intensity of a deuteron beam",
+                " extracted from a synchrotron and measurement of the",
+                " cross sections of the reactions 12C(d,p2n)11C and",
+                " 27Al(d,3p2n)24Na at 2.33 GeV"
               ]
             }
           ],
@@ -37,15 +37,15 @@
             {
               "pointer": "",
               "coded_information": [
-                "J.BANAIGS",
-                "J.BERGER",
-                "J.DUFLO",
-                "L.GOLDZAHL",
-                "O.HARFF",
-                "M.COTTEREAU",
-                "F.LEFEBVRES",
-                "H.QUECHON",
-                "P.TARDY-JOUBERT"
+                "J.Banaigs",
+                "J.Berger",
+                "J.Duflo",
+                "L.Goldzahl",
+                "O.Harff",
+                "M.Cottereau",
+                "F.Lefebvres",
+                "H.Quechon",
+                "P.Tardy-Joubert"
               ],
               "free_text": [
                 ""
@@ -56,10 +56,20 @@
             {
               "pointer": "",
               "coded_information": [
-                "2FR SAC"
+                "2FR SAC",
+                "2FR CAE"
               ],
               "free_text": [
                 ""
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                "2FR FR"
+              ],
+              "free_text": [
+                " Radiation protection service, Saclary"
               ]
             }
           ],
@@ -107,18 +117,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "SITA",
-                "EXTB"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -127,6 +125,49 @@
               ],
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "ACTIV",
+                "SITA",
+                "EXTB"
+              ],
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "TABLE"
+                ],
+                "subentry_number": null,
+                "author": "J.Banaigs+",
+                "reference": {
+                  "code": "J,NIM,95,307,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NIM",
+                      "number": null,
+                      "volume": "95",
+                      "part": null,
+                      "issue": null,
+                      "page": "307"
+                    },
+                    "date": 1971
+                  }
+                }
+              },
+              "free_text": [
+                " Table 2"
               ]
             }
           ],
@@ -140,8 +181,8 @@
                 "correlation_property": null
               },
               "free_text": [
-                " The Uncertainty of the Monitor Cross Section",
-                "And the Counting Statistic was Taken Into Account."
+                " The uncertainty of the monitor cross section",
+                " and the counting statistic was taken into account."
               ]
             }
           ],
@@ -153,7 +194,7 @@
                 "history": "C"
               },
               "free_text": [
-                "Pfmz"
+                " Pfmz"
               ]
             },
             {
@@ -163,7 +204,7 @@
                 "history": "A"
               },
               "free_text": [
-                " Some Corrections have Been Included by",
+                " Some corrections have been included by",
                 " CAJAD"
               ]
             },
@@ -174,17 +215,19 @@
                 "history": "A"
               },
               "free_text": [
-                " Lower Case. Bib Section is Corrected."
+                " Lower Case. Bib section is corrected."
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011010,
-                "history": "U"
+                "date": 20260715,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised. INSTITUTE code,",
+                " ERR-ANALYS and STATUS updated. METHOD: ACTIV added",
+                " in 001"
               ]
             }
           ],
@@ -204,125 +247,36 @@
         {
           "SUBENT": {
             "N1": "B0013002",
-            "N2": 20011220,
+            "N2": 20260715,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "6-C-12(D,2N+P)6-C-11,,SIG,,,EXP",
+                "code": "6-C-12(D,X)6-C-11,,SIG",
                 "code_unit": [
                   {
-                    "unit": "6-C-12(D,2N+P)6-C-11,,SIG,,,EXP",
+                    "unit": "6-C-12(D,X)6-C-11,,SIG",
                     "field": {
-                      "reaction": "6-C-12(D,2N+P)6-C-11",
+                      "reaction": "6-C-12(D,X)6-C-11",
                       "target": "6-C-12",
                       "projectile": "D",
-                      "process": "2N+P",
+                      "process": "X",
                       "product": "6-C-11",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Graphite Foil of Nuclear Purity, Thickness 5 mm"
-              ]
-            }
-          ],
-          "MONITOR": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "reaction": {
-                  "code": "6-C-12(P,X)6-C-11,,SIG,,,EVAL",
-                  "code_unit": [
-                    {
-                      "unit": "6-C-12(P,X)6-C-11,,SIG,,,EVAL",
-                      "field": {
-                        "reaction": "6-C-12(P,X)6-C-11",
-                        "target": "6-C-12",
-                        "projectile": "P",
-                        "process": "X",
-                        "product": "6-C-11",
-                        "quantity": ",SIG",
-                        "data_type": "EVAL",
-                        "general_quantity_modifier": null,
-                        "quantity_236": ",SIG"
-                      }
-                    }
-                  ],
-                  "unit_combination": "(%)"
-                }
-              },
-              "free_text": [
-                "",
-                "A Value of 28+-1.4 Mb at 1.16 GeV is Used.  The",
-                "Measurement is Based on the Fact That a Proton Beam and",
-                "A Deuteron Beam of the Same Velocity Produce the Same",
-                "Cerenkov Light."
-              ]
-            }
-          ],
-          "MONIT-REF": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": null,
-                "subentry_number": "B0022002",
-                "author": "J.B.CUMMING",
-                "reference": {
-                  "code": "J,ARN,13,261,1963",
-                  "field": {
-                    "reference_type": "J",
-                    "reference": {
-                      "code": "ARN",
-                      "number": null,
-                      "volume": "13",
-                      "part": null,
-                      "issue": null,
-                      "page": "261",
-                      "version": null,
-                      "material_number": null
-                    },
-                    "date": 1963
-                  }
-                }
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "6-C-11",
-                "radiation_type": [
-                  "B+"
-                ]
               },
               "free_text": [
                 ""
@@ -353,6 +307,119 @@
               },
               "free_text": [
                 ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Graphite foil of thickness 5 mm."
+              ]
+            }
+          ],
+          "MONITOR": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "reaction": {
+                  "code": "6-C-12(P,X)6-C-11,,SIG",
+                  "code_unit": [
+                    {
+                      "unit": "6-C-12(P,X)6-C-11,,SIG",
+                      "field": {
+                        "reaction": "6-C-12(P,X)6-C-11",
+                        "target": "6-C-12",
+                        "projectile": "P",
+                        "process": "X",
+                        "product": "6-C-11",
+                        "quantity": ",SIG",
+                        "data_type": null,
+                        "general_quantity_modifier": null,
+                        "quantity_236": ",SIG"
+                      }
+                    }
+                  ],
+                  "unit_combination": "(%)"
+                }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "6-C-11",
+                "half-life": {
+                  "value": 20.4,
+                  "unit": "MIN"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "B+"
+                    ],
+                    "energy": [
+                      970.0
+                    ],
+                    "intensity": 1.0
+                  }
+                ]
+              },
+              "free_text": [
+                "",
+                "Monitor cross section of 28. +/- 01.4 mb at 1.16 GeV",
+                " was adopted, based on equal Cherenkov light from",
+                " proton and deuteron beams with the same velocity."
+              ]
+            }
+          ],
+          "MONIT-REF": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "subentry_number": "B0022002",
+                "author": "J.B.Cumming",
+                "reference": {
+                  "code": "J,ARN,13,261,1963",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ARN",
+                      "number": null,
+                      "volume": "13",
+                      "part": null,
+                      "issue": null,
+                      "page": "261",
+                      "version": null,
+                      "material_number": null
+                    },
+                    "date": 1963
+                  }
+                }
+              },
+              "free_text": [
+                ""
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260715,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION, MONITOR: SF9: EXP, EVAL",
+                " deleted and SF3: 2N+P->X replaced."
               ]
             }
           ],
@@ -402,22 +469,22 @@
         {
           "SUBENT": {
             "N1": "B0013003",
-            "N2": 20011220,
+            "N2": 20260715,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 6,
+            "N1": 7,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "13-AL-27(D,X)11-NA-24,,SIG,,,EXP",
+                "code": "13-AL-27(D,X)11-NA-24,,SIG",
                 "code_unit": [
                   {
-                    "unit": "13-AL-27(D,X)11-NA-24,,SIG,,,EXP",
+                    "unit": "13-AL-27(D,X)11-NA-24,,SIG",
                     "field": {
                       "reaction": "13-AL-27(D,X)11-NA-24",
                       "target": "13-AL-27",
@@ -425,7 +492,7 @@
                       "process": "X",
                       "product": "11-NA-24",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
@@ -443,7 +510,52 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Aluminium Foil, Purity 99.99 %, Thickness 1.5 mm."
+                "Aluminum foil (99.99% Purity, 1.5 mm thickness)."
+              ]
+            }
+          ],
+          "DECAY-DATA": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "flag": null,
+                "nuclide": "11-NA-24",
+                "half-life": {
+                  "value": 15.0,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "B-"
+                    ],
+                    "energy": [
+                      1390.0
+                    ],
+                    "intensity": 1.0
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1370.0
+                    ],
+                    "intensity": 1.0
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      2750.0
+                    ],
+                    "intensity": 1.0
+                  }
+                ]
+              },
+              "free_text": [
+                ""
               ]
             }
           ],
@@ -453,10 +565,10 @@
               "coded_information": {
                 "heading": null,
                 "reaction": {
-                  "code": "13-AL-27(P,X)11-NA-24,,SIG,,,EVAL",
+                  "code": "13-AL-27(P,X)11-NA-24,,SIG",
                   "code_unit": [
                     {
-                      "unit": "13-AL-27(P,X)11-NA-24,,SIG,,,EVAL",
+                      "unit": "13-AL-27(P,X)11-NA-24,,SIG",
                       "field": {
                         "reaction": "13-AL-27(P,X)11-NA-24",
                         "target": "13-AL-27",
@@ -464,7 +576,7 @@
                         "process": "X",
                         "product": "11-NA-24",
                         "quantity": ",SIG",
-                        "data_type": "EVAL",
+                        "data_type": null,
                         "general_quantity_modifier": null,
                         "quantity_236": ",SIG"
                       }
@@ -474,11 +586,55 @@
                 }
               },
               "free_text": [
+                ""
+              ]
+            }
+          ],
+          "DECAY-MON": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "heading": null,
+                "nuclide": "11-NA-24",
+                "half-life": {
+                  "value": 15.0,
+                  "unit": "HR"
+                },
+                "radiation": [
+                  {
+                    "radiation_type": [
+                      "B-"
+                    ],
+                    "energy": [
+                      1390.0
+                    ],
+                    "intensity": 1.0
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      1370.0
+                    ],
+                    "intensity": 1.0
+                  },
+                  {
+                    "radiation_type": [
+                      "DG"
+                    ],
+                    "energy": [
+                      2750.0
+                    ],
+                    "intensity": 1.0
+                  }
+                ]
+              },
+              "free_text": [
                 "",
-                "A Value of 10.2+-0.7 Mb at 1.16 GeV is Used.  The",
-                "Measurement is Based on the Fact That a Proton Beam and",
-                "A Deuteron Beam of the Same Velocity Produce the Same",
-                "Cerenkov Light."
+                "Monitor cross section of 10.2 +/- 0.7 mb at 1.16 GeV",
+                " was adopted, based on equal Cherenkov light from",
+                " proton and deuteron beams with the same velocity."
               ]
             }
           ],
@@ -488,7 +644,7 @@
               "coded_information": {
                 "heading": null,
                 "subentry_number": "B0022003",
-                "author": "J.B.CUMMING",
+                "author": "J.B.Cumming",
                 "reference": {
                   "code": "J,ARN,13,261,1963",
                   "field": {
@@ -512,61 +668,16 @@
               ]
             }
           ],
-          "RAD-DET": [
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "radiation_type": [
-                  "B-"
-                ]
+                "date": 20260715,
+                "history": "A"
               },
               "free_text": [
-                ""
-              ]
-            }
-          ],
-          "DECAY-DATA": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-G",
-                "half-life": {
-                  "value": 15.0,
-                  "unit": "HR"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "B-"
-                    ],
-                    "energy": [
-                      1390.0
-                    ],
-                    "intensity": 1.0
-                  }
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "11-NA-24-M",
-                "half-life": {
-                  "value": 0.02,
-                  "unit": "SEC"
-                },
-                "radiation": []
-              },
-              "free_text": [
-                " ~100 % Isomeric Transition;",
-                "Comment by the Compiler."
+                " VT. REACTION, MONITOR: SF9: EXP, EVAL",
+                " deleted. DECAY-DATA: -G deleted."
               ]
             }
           ],

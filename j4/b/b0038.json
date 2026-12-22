@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:16:04+0000",
+  "time_stamp": "2026-12-22T12:04:47+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0038",
-        "N2": 20211221,
+        "N2": 20260721,
         "alteration_flag": " ",
-        "transmission_identification": "B032"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0038001",
-            "N2": 20211221,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B032"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 10,
+            "N1": 9,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                " (p,xn) reactions induced in Tm-169, Ta-181 and Bi-209",
-                "with 20 to 45 MeV protons"
+                " (p,xn) reactions induced in 169Tm, 181Ta and 209Bi",
+                " with 20 to 45 MeV protons"
               ]
             }
           ],
@@ -102,6 +102,27 @@
               ]
             }
           ],
+          "DETECTOR": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "GELI"
+              ],
+              "free_text": [
+                " X-ray detector with 350 eV resolution at 20 keV"
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": [
+                "GELI"
+              ],
+              "free_text": [
+                " Gamma-ray detector with 2.2 keV resolution at",
+                " 600 keV."
+              ]
+            }
+          ],
           "METHOD": [
             {
               "pointer": "",
@@ -119,55 +140,18 @@
             {
               "pointer": "",
               "coded_information": {
-                "heading": "ERR-T",
+                "heading": "DATA-ERR",
                 "minimum_value": null,
                 "maximum_value": null,
                 "correlation_property": null
               },
               "free_text": [
-                " The total errors are estimated to be 10%."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "heading": "ERR-1",
-                "minimum_value": null,
-                "maximum_value": null,
-                "correlation_property": null
-              },
-              "free_text": [
-                " Relative errors in the activity measurements",
-                "resulting from statistics, target nonuniformities,",
-                "calibrations, etc. Are estimated to be of the",
-                "order of 5 %."
-              ]
-            }
-          ],
-          "ADD-RES": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "COMP"
-              ],
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "STATUS": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "status": [
-                  "CURVE"
-                ],
-                "subentry_number": null,
-                "author": null,
-                "reference": null
-              },
-              "free_text": [
-                " By KACHAPAG."
+                " The total relative uncertainty (5%) due to:",
+                ". Statistics",
+                ". Target nonuniformity",
+                ". Calibration",
+                "Estimated total relative uncertainty in X-ray/gamma-ray",
+                " intensity 10%."
               ]
             }
           ],
@@ -179,7 +163,7 @@
                 "history": "C"
               },
               "free_text": [
-                "PFLA"
+                " PFLA"
               ]
             },
             {
@@ -196,16 +180,6 @@
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011108,
-                "history": "U"
-              },
-              "free_text": [
-                " Last checking has been done."
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
                 "date": 20211220,
                 "history": "A"
               },
@@ -214,29 +188,23 @@
                 "            SF4: -G added on 004.",
                 "            DECAY-DATA corrected in 005."
               ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. Revision in 002-007"
+              ]
             }
           ],
           "ENDBIB": {
             "N1": 0,
             "N2": 0
           },
-          "COMMON": {
-            "N1": 1,
-            "N2": 0,
-            "pointer": [
-              ""
-            ],
-            "heading": [
-              "ERR-1"
-            ],
-            "unit": [
-              "PER-CENT"
-            ],
-            "value": [
-              5.0
-            ]
-          },
-          "ENDCOMMON": {
+          "NOCOMMON": {
             "N1": 0,
             "N2": 0
           },
@@ -248,22 +216,22 @@
         {
           "SUBENT": {
             "N1": "B0038002",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "69-TM-169(P,3N)70-YB-167,,SIG,,,EXP",
+                "code": "69-TM-169(P,3N)70-YB-167,,SIG",
                 "code_unit": [
                   {
-                    "unit": "69-TM-169(P,3N)70-YB-167,,SIG,,,EXP",
+                    "unit": "69-TM-169(P,3N)70-YB-167,,SIG",
                     "field": {
                       "reaction": "69-TM-169(P,3N)70-YB-167",
                       "target": "69-TM-169",
@@ -271,60 +239,13 @@
                       "process": "3N",
                       "product": "70-YB-167",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Tm-169 Foils of 20 Micrometer Thickness"
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For X-Rays,",
-                "Resolution 350 eV at 20 KeV"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For Gamma-Rays,",
-                "Resolution 2.2 KeV at 600 KeV"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "70-YB-167",
-                "radiation_type": [
-                  "DG",
-                  "XR"
-                ]
               },
               "free_text": [
                 ""
@@ -350,15 +271,81 @@
                       113.3
                     ],
                     "intensity": null
+                  },
+                  {
+                    "radiation_type": [
+                      "XR"
+                    ],
+                    "energy": null,
+                    "intensity": null
                   }
                 ]
               },
               "free_text": [
-                "",
-                "The Absolute Cross Sections are Derived from K X-Ray",
-                "Intensity Measurements Corrected For the Presence of",
-                "X-Rays Due to K-Conversion by the Factor Xk-Capture/",
-                "Xk-Total = 0.50."
+                ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Tm-169 foils having thickness 20 um"
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Correction factor applied to the measured X-ray yields",
+                " Xk-capture/Xk-totals = 0.50"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "C.Birattari+",
+                "reference": {
+                  "code": "J,NP/A,166,605,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "166",
+                      "part": null,
+                      "issue": null,
+                      "page": "605"
+                    },
+                    "date": 1971
+                  }
+                }
+              },
+              "free_text": [
+                " Fig.1 by",
+                " KaChaPaG"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. RAECTION: SF9: EXP and RAD-DET deleted",
+                " DATA: ERR-T-> DATA-ERR replaced."
               ]
             }
           ],
@@ -381,7 +368,7 @@
             "heading": [
               "EN",
               "DATA",
-              "ERR-T"
+              "DATA-ERR"
             ],
             "unit": [
               "MEV",
@@ -468,22 +455,22 @@
         {
           "SUBENT": {
             "N1": "B0038003",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "69-TM-169(P,4N)70-YB-166,,SIG,,,EXP",
+                "code": "69-TM-169(P,4N)70-YB-166,,SIG",
                 "code_unit": [
                   {
-                    "unit": "69-TM-169(P,4N)70-YB-166,,SIG,,,EXP",
+                    "unit": "69-TM-169(P,4N)70-YB-166,,SIG",
                     "field": {
                       "reaction": "69-TM-169(P,4N)70-YB-166",
                       "target": "69-TM-169",
@@ -491,49 +478,13 @@
                       "process": "4N",
                       "product": "70-YB-166",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Tm-169 Foils of 20 Micrometer Thickness"
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For X-Rays,",
-                "Resolution 350 eV at 20 KeV"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "70-YB-166",
-                "radiation_type": [
-                  "XR"
-                ]
               },
               "free_text": [
                 ""
@@ -561,11 +512,70 @@
                 ]
               },
               "free_text": [
-                "",
-                "The Absolute Cross Sections are Derived from K X-Ray",
-                "Intensity Measurements Corrected For the Presence of",
-                "X-Rays Due to K-Conversion by the Factor Xk-Capture/",
-                "Xk-Total = 0.73."
+                ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Tm-169 foils having thickness 20 um"
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Correction factor applied to the measured X-ray yields",
+                " Xk-capture/Xk-totals = 0.73"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "C.Birattari+",
+                "reference": {
+                  "code": "J,NP/A,166,605,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "166",
+                      "part": null,
+                      "issue": null,
+                      "page": "605"
+                    },
+                    "date": 1971
+                  }
+                }
+              },
+              "free_text": [
+                " Fig.2 by",
+                "  KaChaPaG"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP and RAD-DET deleted.",
+                " DATA: ERR-T-> DATA-ERR replaced."
               ]
             }
           ],
@@ -588,7 +598,7 @@
             "heading": [
               "EN",
               "DATA",
-              "ERR-T"
+              "DATA-ERR"
             ],
             "unit": [
               "MEV",
@@ -650,73 +660,39 @@
         {
           "SUBENT": {
             "N1": "B0038004",
-            "N2": 20211221,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B032"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "73-TA-181(P,3N)74-W-179-G,(M),SIG",
+                "code": "73-TA-181(P,3N)74-W-179,,SIG",
                 "code_unit": [
                   {
-                    "unit": "73-TA-181(P,3N)74-W-179-G,(M),SIG",
+                    "unit": "73-TA-181(P,3N)74-W-179,,SIG",
                     "field": {
-                      "reaction": "73-TA-181(P,3N)74-W-179-G",
+                      "reaction": "73-TA-181(P,3N)74-W-179",
                       "target": "73-TA-181",
                       "projectile": "P",
                       "process": "3N",
-                      "product": "74-W-179-G",
-                      "quantity": "(M),SIG",
+                      "product": "74-W-179",
+                      "quantity": ",SIG",
                       "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "(M),SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
               },
               "free_text": [
-                "",
-                "it is uncertain whether the contribution of W-179-M",
-                "with a half-life of 6.7 min is included or not (comment",
-                "by the compiler of KACHAPAG)."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of natural Ta, thickness 20 micrometer"
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-lithium detector for X-rays,",
-                "resolution 350 eV at 20 keV"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-lithium detector for gamma-rays,",
-                "resolution 2.2 keV at 600 keV"
+                ""
               ]
             }
           ],
@@ -745,25 +721,55 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "natTa foil of thickness 20 um"
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Correction factor applied to the measured X-ray yields",
+                " Xk-capture/Xk-totals = 0.99"
+              ]
+            }
+          ],
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "74-W-179-M",
-                "half-life": {
-                  "value": 6.4,
-                  "unit": "MIN"
-                },
-                "radiation": []
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "C.Birattari+",
+                "reference": {
+                  "code": "J,NP/A,166,605,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "166",
+                      "part": null,
+                      "issue": null,
+                      "page": "605"
+                    },
+                    "date": 1971
+                  }
+                }
               },
               "free_text": [
-                ".99.7 % isomeric transition (comment",
-                "by the compiler).",
-                "The absolute cross sections are derived from K X-ray",
-                "intensity measurements corrected for the presence of",
-                "X-rays due to K-conversion by the factor XK-capture/",
-                "XK-total = 0.99."
+                " Fig.3(a-b) by",
+                "  KaChaPaG"
               ]
             }
           ],
@@ -777,6 +783,17 @@
               "free_text": [
                 " VS. SF4: -G added. RAD-DET deleted.",
                 "                DECAY-DATA DG->XR."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4: -G; SF5:(M) deleted.",
+                " DATA: ERR-T-> DATA-ERR replaced."
               ]
             }
           ],
@@ -799,7 +816,7 @@
             "heading": [
               "EN",
               "DATA",
-              "ERR-T"
+              "DATA-ERR"
             ],
             "unit": [
               "MEV",
@@ -891,12 +908,12 @@
         {
           "SUBENT": {
             "N1": "B0038005",
-            "N2": 20211221,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "B032"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
@@ -927,37 +944,6 @@
               ]
             }
           ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Foils of natural Ta, thickness 20 micrometer"
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-lithium detector for X-rays,",
-                "resolution 350 eV at 20 keV"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-lithium detector for gamma-rays,",
-                "resolution 2.2 keV at 600 keV"
-              ]
-            }
-          ],
           "DECAY-DATA": [
             {
               "pointer": "",
@@ -973,39 +959,58 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "ANALYSIS": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "DECAY"
+              ],
+              "free_text": [
+                " The 93.2 keV gamma-ray (with K X-ray is used to",
+                " identify 178W activity through the decay of daughter",
+                " nuclide 178Ta."
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "natTa foil of thickness 20 um."
+              ]
+            }
+          ],
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "73-TA-178-M",
-                "half-life": {
-                  "value": 9.25,
-                  "unit": "MIN"
-                },
-                "radiation": [
-                  {
-                    "radiation_type": [
-                      "DG"
-                    ],
-                    "energy": [
-                      93.2
-                    ],
-                    "intensity": null
-                  },
-                  {
-                    "radiation_type": [
-                      "XR"
-                    ],
-                    "energy": null,
-                    "intensity": null
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "C.Birattari+",
+                "reference": {
+                  "code": "J,NP/A,166,605,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "166",
+                      "part": null,
+                      "issue": null,
+                      "page": "605"
+                    },
+                    "date": 1971
                   }
-                ]
+                }
               },
               "free_text": [
-                ".In equilibrium",
-                "with W-178. The absolute cross sections are derived",
-                "from K X-ray intensity measurements."
+                " Fig.4(a-b)",
+                " by KaChaPaG"
               ]
             }
           ],
@@ -1019,6 +1024,17 @@
               "free_text": [
                 " VS. SF9: EXP deleted. RAD-DET deleted.",
                 "           DECAY-DATA: (74-W-178,22.D,EC) EC deleted."
+              ]
+            },
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "U"
+              },
+              "free_text": [
+                " VT. ANALYSIS added. DATA: ERR-T-> DATA-ERR",
+                " replaced."
               ]
             }
           ],
@@ -1041,7 +1057,7 @@
             "heading": [
               "EN",
               "DATA",
-              "ERR-T"
+              "DATA-ERR"
             ],
             "unit": [
               "MEV",
@@ -1103,83 +1119,36 @@
         {
           "SUBENT": {
             "N1": "B0038006",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "83-BI-209(P,3N)84-PO-207-G,M+,SIG,,,EXP",
+                "code": "83-BI-209(P,3N)84-PO-207,,SIG",
                 "code_unit": [
                   {
-                    "unit": "83-BI-209(P,3N)84-PO-207-G,M+,SIG,,,EXP",
+                    "unit": "83-BI-209(P,3N)84-PO-207,,SIG",
                     "field": {
-                      "reaction": "83-BI-209(P,3N)84-PO-207-G",
+                      "reaction": "83-BI-209(P,3N)84-PO-207",
                       "target": "83-BI-209",
                       "projectile": "P",
                       "process": "3N",
-                      "product": "84-PO-207-G",
-                      "quantity": "M+,SIG",
-                      "data_type": "EXP",
+                      "product": "84-PO-207",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Bi-209 Foils, Thickness 30 Mg/Cm**2"
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For X-Rays,",
-                "Resolution 350 eV at 20 KeV"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For Gamma-Rays,",
-                "Resolution 2.2 KeV at 600 KeV"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "84-PO-207-G",
-                "radiation_type": [
-                  "DG",
-                  "XR"
-                ]
               },
               "free_text": [
                 ""
@@ -1205,31 +1174,81 @@
                       405.7
                     ],
                     "intensity": null
+                  },
+                  {
+                    "radiation_type": [
+                      "XR"
+                    ],
+                    "energy": null,
+                    "intensity": null
                   }
                 ]
               },
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Bi-209 foils of thickness 30 mg/cm2"
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Correction factor applied to the measured X-ray yields",
+                " Xk-capture/Xk-totals = 0.93"
+              ]
+            }
+          ],
+          "STATUS": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "84-PO-207-M",
-                "half-life": {
-                  "value": 2.8,
-                  "unit": "SEC"
-                },
-                "radiation": []
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "C.Birattari+",
+                "reference": {
+                  "code": "J,NP/A,166,605,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "166",
+                      "part": null,
+                      "issue": null,
+                      "page": "605"
+                    },
+                    "date": 1971
+                  }
+                }
               },
               "free_text": [
-                ".100 % Isomeric Transition (COMMENT",
-                "BY THE COMPILER OF KACHAPAG).",
-                "The Absolute Cross Sections are Derived from K X-Ray",
-                "Intensity Measurements Corrected For the Presence of",
-                "X-Rays Due to K-Conversion by the Factor Xk-Capture/",
-                "Xk-Total = 0.93."
+                " Fig.5 by",
+                "  KaChaPaG"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF4-SF5: -G,M+, SF9: EXP",
+                " and RAD-DET deleted. DATA: ERR-T-> DATA-ERR replaced."
               ]
             }
           ],
@@ -1252,7 +1271,7 @@
             "heading": [
               "EN",
               "DATA",
-              "ERR-T"
+              "DATA-ERR"
             ],
             "unit": [
               "MEV",
@@ -1329,22 +1348,22 @@
         {
           "SUBENT": {
             "N1": "B0038007",
-            "N2": 20011220,
+            "N2": 20260721,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 5,
+            "N1": 6,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "83-BI-209(P,4N)84-PO-206,,SIG,,,EXP",
+                "code": "83-BI-209(P,4N)84-PO-206,,SIG",
                 "code_unit": [
                   {
-                    "unit": "83-BI-209(P,4N)84-PO-206,,SIG,,,EXP",
+                    "unit": "83-BI-209(P,4N)84-PO-206,,SIG",
                     "field": {
                       "reaction": "83-BI-209(P,4N)84-PO-206",
                       "target": "83-BI-209",
@@ -1352,60 +1371,13 @@
                       "process": "4N",
                       "product": "84-PO-206",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Bi-209 Foils, Thickness 30 Mg/Cm**2"
-              ]
-            }
-          ],
-          "DETECTOR": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For X-Rays,",
-                "Resolution 350 eV at 20 KeV"
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": [
-                "GELI"
-              ],
-              "free_text": [
-                " Germanium-Lithium Detector For Gamma-Rays,",
-                "Resolution 2.2 KeV at 600 KeV"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "84-PO-206",
-                "radiation_type": [
-                  "DG",
-                  "XR"
-                ]
               },
               "free_text": [
                 ""
@@ -1431,15 +1403,81 @@
                       286.5
                     ],
                     "intensity": null
+                  },
+                  {
+                    "radiation_type": [
+                      "XR"
+                    ],
+                    "energy": null,
+                    "intensity": null
                   }
                 ]
               },
               "free_text": [
-                "",
-                "The Absolute Cross Sections are Derived from K X-Ray",
-                "Intensity Measurements Corrected For the Presence of",
-                "X-Rays Due to K-Conversion by the Factor Xk-Capture/",
-                "Xk-Total = 0.70"
+                ""
+              ]
+            }
+          ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Bi-209 foils of thickness 30 mg/cm2"
+              ]
+            }
+          ],
+          "CORRECTION": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Correction factor applied to the measured X-ray yields",
+                " Xk-capture/Xk-totals = 0.70"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "CURVE"
+                ],
+                "subentry_number": null,
+                "author": "C.Birattari+",
+                "reference": {
+                  "code": "J,NP/A,166,605,1971",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "NP/A",
+                      "number": null,
+                      "volume": "166",
+                      "part": null,
+                      "issue": null,
+                      "page": "605"
+                    },
+                    "date": 1971
+                  }
+                }
+              },
+              "free_text": [
+                " Fig.6 by",
+                "  KaChaPaG"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20260721,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP and RAD-DET",
+                " deleted. DATA: ERR-T-> DATA-ERR replaced."
               ]
             }
           ],
@@ -1462,7 +1500,7 @@
             "heading": [
               "EN",
               "DATA",
-              "ERR-T"
+              "DATA-ERR"
             ],
             "unit": [
               "MEV",

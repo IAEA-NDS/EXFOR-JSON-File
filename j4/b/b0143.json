@@ -1,24 +1,24 @@
 {
   "title": "J4 - EXFOR in JSON",
-  "time_stamp": "2026-11-24T13:17:28+0000",
+  "time_stamp": "2026-12-22T12:05:06+0000",
   "entries": [
     {
       "ENTRY": {
         "N1": "B0143",
-        "N2": 20011220,
+        "N2": 20261003,
         "alteration_flag": " ",
-        "transmission_identification": "0000"
+        "transmission_identification": "B038"
       },
       "subentries": [
         {
           "SUBENT": {
             "N1": "B0143001",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 15,
+            "N1": 16,
             "N2": 0
           },
           "TITLE": [
@@ -26,8 +26,8 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Production of I-123 Via the I-127(D,6N)Xe-123(BETA+,EC)",
-                "I-123 Process."
+                "Production of 123I via the 127I(d,6N)123Xe(beta+,EC)",
+                " 123I process"
               ]
             }
           ],
@@ -35,9 +35,9 @@
             {
               "pointer": "",
               "coded_information": [
-                "R.WEINREICH",
-                "O.SCHULT",
-                "G.STOECKLIN"
+                "R.Weinreich",
+                "O.Schult",
+                "G.Stoecklin"
               ],
               "free_text": [
                 ""
@@ -51,7 +51,7 @@
                 "2GERJUL"
               ],
               "free_text": [
-                ". Institut Fuer Nuklearchemie"
+                ""
               ]
             }
           ],
@@ -99,39 +99,6 @@
               ]
             }
           ],
-          "METHOD": [
-            {
-              "pointer": "",
-              "coded_information": [
-                "EXTB",
-                "STTA",
-                "EDEG",
-                "MOSEP"
-              ],
-              "free_text": [
-                "",
-                "Energy Degradation in the Stack was Calculated",
-                "According to C.F.Williamson Et Al.,Cea-R 3042(1966).",
-                "Experiments were Carried Out with Incident Deuteron",
-                "Energies of 53, 80 and 90 MeV. The Beam Current was",
-                "About 0.4 Nanoampere. Irradiation Time was Varied",
-                "From a Few Minutes to 2 Hours, Depending on the",
-                "Half-Life Considered."
-              ]
-            }
-          ],
-          "SAMPLE": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "Stack Consisting of Pellets of Very Pure Sodium Iodide,",
-                "Thickness 0.1 G/Cm**2, Each Pellet Encapsulated in",
-                "Polyethylene Foil of 7 Mg/Cm**2, and of Al-Foils",
-                "Thickness 0.1 mm For Beam Monitoring."
-              ]
-            }
-          ],
           "DETECTOR": [
             {
               "pointer": "",
@@ -143,24 +110,54 @@
               ]
             }
           ],
+          "SAMPLE": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "Pure NaI pellets (0.1 g/cm2), encapsulated in 7 mg/cm3",
+                " polyethylene foil, with 0.1 mm Al foils for beam",
+                " monitoring."
+              ]
+            }
+          ],
+          "METHOD": [
+            {
+              "pointer": "",
+              "coded_information": [
+                "EXTB",
+                "STTA",
+                "EDEG",
+                "MOSEP"
+              ],
+              "free_text": [
+                "",
+                "Energy degradation was calculated according to",
+                " C.F.Williamson et al.,CEA-R 3042(1966). Experiments",
+                " used deuteron energies of 53, 80, and 90 MeV, a beam",
+                " current of about 0.4 nA, and irradiation times of a",
+                " few minutes to 2 h."
+              ]
+            }
+          ],
           "MONITOR": [
             {
               "pointer": "",
               "coded_information": {
                 "heading": null,
                 "reaction": {
-                  "code": "13-AL-27(D,X)11-NA-24-G,CUM,SIG,,,EXP",
+                  "code": "13-AL-27(D,X)11-NA-24,CUM,SIG",
                   "code_unit": [
                     {
-                      "unit": "13-AL-27(D,X)11-NA-24-G,CUM,SIG,,,EXP",
+                      "unit": "13-AL-27(D,X)11-NA-24,CUM,SIG",
                       "field": {
-                        "reaction": "13-AL-27(D,X)11-NA-24-G",
+                        "reaction": "13-AL-27(D,X)11-NA-24",
                         "target": "13-AL-27",
                         "projectile": "D",
                         "process": "X",
-                        "product": "11-NA-24-G",
+                        "product": "11-NA-24",
                         "quantity": "CUM,SIG",
-                        "data_type": "EXP",
+                        "data_type": null,
                         "general_quantity_modifier": null,
                         "quantity_236": "CUM,SIG"
                       }
@@ -180,7 +177,7 @@
               "coded_information": {
                 "heading": null,
                 "subentry_number": "B0142004",
-                "author": "U.MARTENS+",
+                "author": "U.Martens+",
                 "reference": {
                   "code": "J,ZP,233,170,1970",
                   "field": {
@@ -209,7 +206,7 @@
               "pointer": "",
               "coded_information": {
                 "heading": null,
-                "nuclide": "11-NA-24-G",
+                "nuclide": "11-NA-24",
                 "half-life": {
                   "value": 15.05,
                   "unit": "HR"
@@ -236,7 +233,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Information About Errors is Missing."
+                "No information about the sources of uncertainties"
               ]
             }
           ],
@@ -245,10 +242,19 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "Besides the Measurement of Excitation Functions the",
-                "Setup and Measured Yields For Routine-Production of",
-                "I-123 are Given. The Yields are Compared with Those",
-                "Obtained from Other Reactions Producing I-123, Too."
+                "Excitation functions and i-123 production yields are",
+                " reported and compared with other production routes."
+              ]
+            }
+          ],
+          "COMMENT": [
+            {
+              "pointer": "",
+              "coded_information": null,
+              "free_text": [
+                "By Authors: Gamma abundances given in the decay data",
+                " represent transition intensities, not gamma-ray",
+                " intensities."
               ]
             }
           ],
@@ -260,11 +266,26 @@
                   "CURVE"
                 ],
                 "subentry_number": null,
-                "author": null,
-                "reference": null
+                "author": "R.Weinreich+",
+                "reference": {
+                  "code": "J,ARI,25,535,1974",
+                  "field": {
+                    "reference_type": "J",
+                    "reference": {
+                      "code": "ARI",
+                      "number": null,
+                      "volume": "25",
+                      "part": null,
+                      "issue": null,
+                      "page": "535"
+                    },
+                    "date": 1974
+                  }
+                }
               },
               "free_text": [
-                "  By Kachapag"
+                " Fig.3",
+                " By KaChaPaG"
               ]
             }
           ],
@@ -297,18 +318,19 @@
                 "history": "A"
               },
               "free_text": [
-                " Some Reaction Lines are Corrected. Authors'",
-                "Comment Regarding to Gamma-Rays Intensity is Included."
+                " Some reaction lines are corrected, and the",
+                " authors' comments on gamma-ray intensity are included."
               ]
             },
             {
               "pointer": "",
               "coded_information": {
-                "date": 20011010,
-                "history": "U"
+                "date": 20261005,
+                "history": "A"
               },
               "free_text": [
-                " Last checking has been done."
+                " VT. Entry revised. MONITOR, DECAY-MON:",
+                " NA-24-G->NA-24 replaced in 001."
               ]
             }
           ],
@@ -328,51 +350,36 @@
         {
           "SUBENT": {
             "N1": "B0143002",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,2N)54-XE-127-G,M+,SIG,,,EXP",
+                "code": "53-I-127(D,2N)54-XE-127,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,2N)54-XE-127-G,M+,SIG,,,EXP",
+                    "unit": "53-I-127(D,2N)54-XE-127,,SIG",
                     "field": {
-                      "reaction": "53-I-127(D,2N)54-XE-127-G",
+                      "reaction": "53-I-127(D,2N)54-XE-127",
                       "target": "53-I-127",
                       "projectile": "D",
                       "process": "2N",
-                      "product": "54-XE-127-G",
-                      "quantity": "M+,SIG",
-                      "data_type": "EXP",
+                      "product": "54-XE-127",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "54-XE-127-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -422,32 +429,18 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "54-XE-127-M",
-                "half-life": {
-                  "value": 70.0,
-                  "unit": "SEC"
-                },
-                "radiation": []
+                "date": 20261005,
+                "history": "A"
               },
               "free_text": [
-                " 100% Isomeric Transition; Comment",
-                "By the Compiler of Kachapag."
-              ]
-            }
-          ],
-          "COMMENT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF4-SF5: -G,M+ and SF9: EXP",
+                " deleted. RAD-DET deleted. DEACY-DATA: XE-127-M deleted"
               ]
             }
           ],
@@ -621,51 +614,36 @@
         {
           "SUBENT": {
             "N1": "B0143003",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,4N)54-XE-125-G,M+,SIG,,,EXP",
+                "code": "53-I-127(D,4N)54-XE-125,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,4N)54-XE-125-G,M+,SIG,,,EXP",
+                    "unit": "53-I-127(D,4N)54-XE-125,,SIG",
                     "field": {
-                      "reaction": "53-I-127(D,4N)54-XE-125-G",
+                      "reaction": "53-I-127(D,4N)54-XE-125",
                       "target": "53-I-127",
                       "projectile": "D",
                       "process": "4N",
-                      "product": "54-XE-125-G",
-                      "quantity": "M+,SIG",
-                      "data_type": "EXP",
+                      "product": "54-XE-125",
+                      "quantity": ",SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": "M+,SIG"
+                      "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "54-XE-125-G",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -706,32 +684,18 @@
               "free_text": [
                 ""
               ]
-            },
+            }
+          ],
+          "HISTORY": [
             {
               "pointer": "",
               "coded_information": {
-                "flag": null,
-                "nuclide": "54-XE-125-M",
-                "half-life": {
-                  "value": 57.0,
-                  "unit": "SEC"
-                },
-                "radiation": []
+                "date": 20261005,
+                "history": "A"
               },
               "free_text": [
-                " 100% Isomeric Transition; Comment",
-                "By the Compiler of Kachapag."
-              ]
-            }
-          ],
-          "COMMENT": [
-            {
-              "pointer": "",
-              "coded_information": null,
-              "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF4-SF5: -G,M+ and SF9: EXP",
+                " deleted. RAD-DET deleted. DEACY-DATA: XE-125-M deleted"
               ]
             }
           ],
@@ -885,22 +849,22 @@
         {
           "SUBENT": {
             "N1": "B0143004",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,6N)54-XE-123,,SIG,,,EXP",
+                "code": "53-I-127(D,6N)54-XE-123,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,6N)54-XE-123,,SIG,,,EXP",
+                    "unit": "53-I-127(D,6N)54-XE-123,,SIG",
                     "field": {
                       "reaction": "53-I-127(D,6N)54-XE-123",
                       "target": "53-I-127",
@@ -908,28 +872,13 @@
                       "process": "6N",
                       "product": "54-XE-123",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "54-XE-123",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -959,19 +908,22 @@
                 ]
               },
               "free_text": [
-                " According to ENSDF-97",
-                "Abundance of 149-KeV Quantum is 48.9%."
+                "",
+                "According to ENSDF-97, the abundance of the 149-keV",
+                " gamma ray is 48.9%."
               ]
             }
           ],
-          "COMMENT": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF9: EXP deleted.",
+                " RAD-DET deleted."
               ]
             }
           ],
@@ -1097,9 +1049,9 @@
         {
           "SUBENT": {
             "N1": "B0143005",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -1109,10 +1061,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,7N)54-XE-122,,SIG,,,EXP",
+                "code": "53-I-127(D,7N)54-XE-122,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,7N)54-XE-122,,SIG,,,EXP",
+                    "unit": "53-I-127(D,7N)54-XE-122,,SIG",
                     "field": {
                       "reaction": "53-I-127(D,7N)54-XE-122",
                       "target": "53-I-127",
@@ -1120,28 +1072,13 @@
                       "process": "7N",
                       "product": "54-XE-122",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                "                B01"
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-122",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1186,10 +1123,8 @@
                 ]
               },
               "free_text": [
-                " In Equilibrium with",
-                "Xe-122.",
-                "- Comment of CAJAD - According to ENSDF-97 Abundance of",
-                "564-KeV Quantum is 18%."
+                "",
+                "In equilibrium with 122Xe."
               ]
             }
           ],
@@ -1198,9 +1133,21 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                "By CAJAD - According to ENSDF-97 abundance of 564-KeV",
+                " quantum is 18%."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP deleted.",
+                " RAD-DET deleted."
               ]
             }
           ],
@@ -1302,9 +1249,9 @@
         {
           "SUBENT": {
             "N1": "B0143006",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -1314,10 +1261,10 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,8N)54-XE-121,,SIG,,,EXP",
+                "code": "53-I-127(D,8N)54-XE-121,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,8N)54-XE-121,,SIG,,,EXP",
+                    "unit": "53-I-127(D,8N)54-XE-121,,SIG",
                     "field": {
                       "reaction": "53-I-127(D,8N)54-XE-121",
                       "target": "53-I-127",
@@ -1325,28 +1272,13 @@
                       "process": "8N",
                       "product": "54-XE-121",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "54-XE-121",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1394,11 +1326,21 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "- By CAJAD - According to ENSDF-97 Abundance of 133-KeV",
-                "Quantum is 10.9% and 12.6% For 253-KeV Quantum.",
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                "By CAJAD: According to ENSDF-97 abundance of 133-KeV",
+                " quantum is 10.9% and 12.6% For 253-KeV quantum."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP deleted.",
+                " RAD-DET deleted."
               ]
             }
           ],
@@ -1476,9 +1418,9 @@
         {
           "SUBENT": {
             "N1": "B0143007",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
             "N1": 4,
@@ -1488,38 +1430,24 @@
             {
               "pointer": "",
               "coded_information": {
-                "code": "(53-I-127(D,X)53-I-120-G,CUM,SIG,,,EXP)+(53-I-127(D,X)53-I-120-M,IND,SIG,,,EXP)",
+                "code": "53-I-127(D,X)53-I-120,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,X)53-I-120-G,CUM,SIG,,,EXP",
+                    "unit": "53-I-127(D,X)53-I-120,CUM,SIG",
                     "field": {
-                      "reaction": "53-I-127(D,X)53-I-120-G",
+                      "reaction": "53-I-127(D,X)53-I-120",
                       "target": "53-I-127",
                       "projectile": "D",
                       "process": "X",
-                      "product": "53-I-120-G",
+                      "product": "53-I-120",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
-                  },
-                  {
-                    "unit": "53-I-127(D,X)53-I-120-M,IND,SIG,,,EXP",
-                    "field": {
-                      "reaction": "53-I-127(D,X)53-I-120-M",
-                      "target": "53-I-127",
-                      "projectile": "D",
-                      "process": "X",
-                      "product": "53-I-120-M",
-                      "quantity": "IND,SIG",
-                      "data_type": "EXP",
-                      "general_quantity_modifier": null,
-                      "quantity_236": "IND,SIG"
-                    }
                   }
                 ],
-                "unit_combination": "((%)+(%))"
+                "unit_combination": "(%)"
               },
               "free_text": [
                 ""
@@ -1531,38 +1459,7 @@
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "- By CAJAD - I-120-M is not Product of Xe-120 Decay.",
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-120-M",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
-              ]
-            },
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-120-G",
-                "radiation_type": [
-                  "DG"
-                ]
-              },
-              "free_text": [
-                ""
+                "By CAJAD: 120mI is not product of 120Xe decay."
               ]
             }
           ],
@@ -1589,9 +1486,10 @@
                 ]
               },
               "free_text": [
-                " According to ENSDF-97",
-                "Abundance of 560-KeV Quantum is 86.7%. Isomer",
-                "Transition Ia Absent."
+                "",
+                "According to ENSDF-97 abundance of 560-KeV quantum is",
+                " 86.7%. isomer",
+                "Transition Ia absent."
               ]
             },
             {
@@ -1616,8 +1514,21 @@
                 ]
               },
               "free_text": [
-                " According to ENSDF-97",
-                "Abundabce of 560-KeV Quantum is 73.%."
+                "",
+                "According to ENSDF-97 abundance of 560-KeV quantum is",
+                " 73%."
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION:SF5: IND, SF9: EXP deleted."
               ]
             }
           ],
@@ -1683,22 +1594,22 @@
         {
           "SUBENT": {
             "N1": "B0143008",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,X)53-I-119,CUM,SIG,,,EXP",
+                "code": "53-I-127(D,X)53-I-119,CUM,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,X)53-I-119,CUM,SIG,,,EXP",
+                    "unit": "53-I-127(D,X)53-I-119,CUM,SIG",
                     "field": {
                       "reaction": "53-I-127(D,X)53-I-119",
                       "target": "53-I-127",
@@ -1706,28 +1617,13 @@
                       "process": "X",
                       "product": "53-I-119",
                       "quantity": "CUM,SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": "CUM,SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-119",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1761,14 +1657,16 @@
               ]
             }
           ],
-          "COMMENT": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF9: EXP deleted. RAD-DET",
+                " deleted."
               ]
             }
           ],
@@ -1818,22 +1716,22 @@
         {
           "SUBENT": {
             "N1": "B0143009",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,X)53-I-126,,SIG,,,EXP",
+                "code": "53-I-127(D,X)53-I-126,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,X)53-I-126,,SIG,,,EXP",
+                    "unit": "53-I-127(D,X)53-I-126,,SIG",
                     "field": {
                       "reaction": "53-I-127(D,X)53-I-126",
                       "target": "53-I-127",
@@ -1841,28 +1739,13 @@
                       "process": "X",
                       "product": "53-I-126",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Shielded."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-126",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -1905,14 +1788,16 @@
               ]
             }
           ],
-          "COMMENT": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF9: EXP deleted. RAD-DET",
+                " deleted."
               ]
             }
           ],
@@ -2070,22 +1955,22 @@
         {
           "SUBENT": {
             "N1": "B0143010",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,X)53-I-124,,SIG,,,EXP",
+                "code": "53-I-127(D,X)53-I-124,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,X)53-I-124,,SIG,,,EXP",
+                    "unit": "53-I-127(D,X)53-I-124,,SIG",
                     "field": {
                       "reaction": "53-I-127(D,X)53-I-124",
                       "target": "53-I-127",
@@ -2093,28 +1978,13 @@
                       "process": "X",
                       "product": "53-I-124",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                " Shielded."
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-124",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -2144,19 +2014,22 @@
                 ]
               },
               "free_text": [
-                " According to ENSDF-97",
-                "Abundance of 603-KeV Quantum is 60.5%."
+                "",
+                "According to ENSDF-97 abundance of 603-KeV quantum is",
+                " 60.5%."
               ]
             }
           ],
-          "COMMENT": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF9: EXP deleted. RAD-DET",
+                " deleted."
               ]
             }
           ],
@@ -2290,22 +2163,22 @@
         {
           "SUBENT": {
             "N1": "B0143011",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 5,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,X)53-I-123,,SIG,,,EXP",
+                "code": "53-I-127(D,X)53-I-123,,SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,X)53-I-123,,SIG,,,EXP",
+                    "unit": "53-I-127(D,X)53-I-123,,SIG",
                     "field": {
                       "reaction": "53-I-127(D,X)53-I-123",
                       "target": "53-I-127",
@@ -2313,28 +2186,13 @@
                       "process": "X",
                       "product": "53-I-123",
                       "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "data_type": null,
                       "general_quantity_modifier": null,
                       "quantity_236": ",SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-123",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -2368,18 +2226,41 @@
               ]
             }
           ],
-          "COMMENT": [
+          "CORRECTION": [
             {
               "pointer": "",
               "coded_information": null,
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity.",
-                "- By Compiler of Kachapag -",
-                "Obviously, the Contribution of the Precursor Xe-123,",
-                "Which Shows Higher Cross Sections Than the Present Ones",
-                " (SEE SUBENTRY B0143004), has Been Corrected For."
+                "The contribution of the precursor decay is subtracted"
+              ]
+            }
+          ],
+          "STATUS": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "status": [
+                  "DEP"
+                ],
+                "subentry_number": "B0143004",
+                "author": null,
+                "reference": null
+              },
+              "free_text": [
+                " 123Xe production cross section"
+              ]
+            }
+          ],
+          "HISTORY": [
+            {
+              "pointer": "",
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
+              "free_text": [
+                " VT. REACTION: SF9: EXP deleted. RAD-DET",
+                " deleted. CORRECTION, STATUS added."
               ]
             }
           ],
@@ -2477,51 +2358,36 @@
         {
           "SUBENT": {
             "N1": "B0143012",
-            "N2": 20011220,
+            "N2": 20261003,
             "alteration_flag": " ",
-            "transmission_identification": "0000"
+            "transmission_identification": "B038"
           },
           "BIB": {
-            "N1": 4,
+            "N1": 3,
             "N2": 0
           },
           "REACTION": [
             {
               "pointer": "",
               "coded_information": {
-                "code": "53-I-127(D,X)53-I-121,,SIG,,,EXP",
+                "code": "53-I-127(D,X)53-I-121,(CUM),SIG",
                 "code_unit": [
                   {
-                    "unit": "53-I-127(D,X)53-I-121,,SIG,,,EXP",
+                    "unit": "53-I-127(D,X)53-I-121,(CUM),SIG",
                     "field": {
                       "reaction": "53-I-127(D,X)53-I-121",
                       "target": "53-I-127",
                       "projectile": "D",
                       "process": "X",
                       "product": "53-I-121",
-                      "quantity": ",SIG",
-                      "data_type": "EXP",
+                      "quantity": "(CUM),SIG",
+                      "data_type": null,
                       "general_quantity_modifier": null,
-                      "quantity_236": ",SIG"
+                      "quantity_236": "(CUM),SIG"
                     }
                   }
                 ],
                 "unit_combination": "(%)"
-              },
-              "free_text": [
-                ""
-              ]
-            }
-          ],
-          "RAD-DET": [
-            {
-              "pointer": "",
-              "coded_information": {
-                "flag": null,
-                "nuclide": "53-I-121",
-                "radiation_type": [
-                  "DG"
-                ]
               },
               "free_text": [
                 ""
@@ -2555,14 +2421,16 @@
               ]
             }
           ],
-          "COMMENT": [
+          "HISTORY": [
             {
               "pointer": "",
-              "coded_information": null,
+              "coded_information": {
+                "date": 20261005,
+                "history": "A"
+              },
               "free_text": [
-                "- By Authors - Gamma Abundances Which are Given in",
-                "Decay-Data is Transition Intensity, But not Gamma-Rays",
-                "Intensity."
+                " VT. REACTION: SF9: EXP deleted,and",
+                " SF5: (CUM) added. RAD-DET deleted"
               ]
             }
           ],
